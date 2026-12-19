@@ -1,122 +1,460 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Northline Plumbing and Heating | Concept demo</title>
-<meta name="description" content="Labelled concept demo of a plumbing and HVAC landing page. Not a real business.">
+<title>Northline Plumbing and Heating | Concept demo by Saripalli</title>
+<meta name="description" content="Concept demo of an urgent plumbing and HVAC landing page. Northline is a fictional business. Phone numbers are fictional and the form does not send.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b1f33">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1f33'/%3E%3Cpath d='M18 44V20l28 24V20' fill='none' stroke='%23ffc531' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#0c1b2a;--muted:#475467;--line:#dbe4ee;--blue:#0b4a8f;--blue2:#175cd3;--orange:#dc6803;--bg:#f6f9fc;--radius:16px}
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;padding-bottom:76px}
-.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
-.concept-bar{background:#fffaeb;color:#93370d;border-bottom:1px solid #fedf89;text-align:center;font-weight:700;font-size:13.5px;padding:9px 16px}
-header{background:#fff;border-bottom:1px solid var(--line)}
-.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:15px 0}
-.logo{font-weight:900;letter-spacing:-.02em;font-size:20px}.logo span{color:var(--orange)}
-.call{font-weight:800;color:var(--blue);text-decoration:none;white-space:nowrap}
-.hero{background:linear-gradient(135deg,#082f57,#0b4a8f 55%,#175cd3);color:#fff;padding:56px 0 64px}
-.eyebrow{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:999px;font-weight:700;font-size:13px;margin-bottom:16px}
-h1{font-size:clamp(32px,5vw,50px);line-height:1.08;letter-spacing:-.03em;margin:0 0 14px;max-width:680px}
-.lede{color:#d6e4f5;font-size:18px;max-width:620px;margin:0 0 24px}
-.hero-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:32px;align-items:start}
-.badges{display:flex;flex-wrap:wrap;gap:10px}.badge{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:7px 13px;font-size:13.5px;font-weight:700}
-.form-card{background:#fff;color:var(--ink);border-radius:var(--radius);padding:24px;box-shadow:0 20px 44px rgba(4,32,61,.28)}
-.form-card h2{margin:0 0 6px;font-size:21px;letter-spacing:-.02em}.form-card p{margin:0 0 16px;color:var(--muted);font-size:14.5px}
-label{display:block;font-weight:700;font-size:13.5px;margin:0 0 6px}
-input,select{width:100%;padding:13px 14px;border:1px solid #cfd8e3;border-radius:10px;font:inherit;margin-bottom:14px;background:#fff}
-.btn{display:block;width:100%;text-align:center;background:var(--orange);color:#fff;border:0;padding:15px 20px;border-radius:999px;font-weight:800;font-size:16px;cursor:pointer}
-.fine{font-size:12.5px;color:var(--muted);text-align:center;margin:10px 0 0}
-section{padding:44px 0}h2.sec{font-size:clamp(24px,3.4vw,34px);letter-spacing:-.02em;margin:0 0 8px}.sub{color:var(--muted);max-width:680px;margin:0 0 24px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
-.card h3{margin:0 0 8px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:14.5px}
-.icon{width:42px;height:42px;border-radius:12px;background:#eff4ff;color:var(--blue);display:flex;align-items:center;justify-content:center;font-weight:900;margin-bottom:14px}
-.stars{color:#f79009;letter-spacing:2px;margin-bottom:10px}
-.areas{display:flex;flex-wrap:wrap;gap:10px}.area{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:600;font-size:14px;color:var(--muted)}
-.cta{background:#082f57;color:#fff;border-radius:20px;padding:34px;display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
-.cta h2{margin:0 0 8px;letter-spacing:-.02em}.cta p{margin:0;color:#c7d9ee}
-.cta a{background:#fff;color:var(--blue);font-weight:800;padding:14px 22px;border-radius:999px;text-decoration:none;white-space:nowrap}
-footer{padding:28px 0 40px;color:var(--muted);font-size:13.5px;border-top:1px solid var(--line);background:#fff}
-.sticky-call{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 16px;display:none;gap:10px;z-index:20}
-.sticky-call a{flex:1;text-align:center;padding:14px;border-radius:999px;font-weight:800;text-decoration:none}
-.sticky-call .a{background:var(--orange);color:#fff}.sticky-call .b{border:1px solid var(--line);color:var(--ink)}
-@media(max-width:860px){.hero-grid,.grid{grid-template-columns:1fr}.sticky-call{display:flex}.call{display:none}}
+@font-face{font-family:"Cond Fallback";src:local("Arial Narrow"),local("Roboto Condensed"),local("Arial");size-adjust:86%;ascent-override:104%;descent-override:26%}
+@font-face{font-family:"Barlow Fallback";src:local("Arial"),local("Helvetica");size-adjust:96%;ascent-override:100%;descent-override:20%}
+:root{
+  --navy:#0b1f33;--navy-2:#11304d;--navy-3:#183d60;--steel:#5d7189;--ink:#0b1f33;--text:#28394c;--muted:#5a6b7e;
+  --line:#dbe2ea;--bg:#f4f6f9;--white:#fff;--yellow:#ffc531;--yellow-2:#f5b400;--red:#e5484d;
+  --cond:"Barlow Condensed","Cond Fallback","Arial Narrow",Arial,sans-serif;
+  --sans:"Barlow","Barlow Fallback",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --pad:20px;--wrap:1200px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;font-family:var(--sans);font-size:17px;line-height:1.55;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:76px}
+a{color:inherit}
+p{margin:0}
+h1,h2,h3{text-wrap:balance;margin:0;font-family:var(--cond);font-weight:800;text-transform:uppercase;line-height:.95;letter-spacing:-.005em;color:var(--ink)}
+svg{display:block}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:12px;top:-60px;background:var(--yellow);color:var(--navy);padding:10px 14px;border-radius:8px;z-index:200;font-weight:700}
+.skip:focus{top:12px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+
+/* Concept banner */
+.concept-bar{background:#fff7dc;color:#5c4300;border-bottom:1px solid #f1dc9b;font-size:14px;line-height:1.45}
+.concept-bar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding-top:10px;padding-bottom:10px}
+.concept-pill{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.08em;background:#5c4300;color:#fff7dc;padding:3px 8px;border-radius:4px}
+.concept-bar p{flex:1 1 260px}
+.back{font-weight:700;color:#5c4300;text-underline-offset:3px;white-space:nowrap}
+
+/* Emergency + header */
+.alert{background:var(--yellow);color:var(--navy);font-weight:700;font-size:15px}
+.alert .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:40px}
+.live{display:inline-flex;align-items:center;gap:8px;font-family:var(--cond);font-size:17px;letter-spacing:.04em;text-transform:uppercase}
+.live i{width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 0 0 rgba(229,72,77,.6);animation:ping 1.8s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(229,72,77,.55)}80%,100%{box-shadow:0 0 0 9px rgba(229,72,77,0)}}
+.alert a{text-decoration:none;font-family:var(--cond);font-size:19px;letter-spacing:.02em}
+header.site{position:sticky;top:0;z-index:60;background:rgba(11,31,51,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{display:flex;align-items:center;gap:20px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;margin-right:auto}
+.logo-mark{width:36px;height:36px;border-radius:9px;background:var(--yellow);display:grid;place-items:center}
+.logo-mark svg{width:20px;height:20px}
+.logo b{font-family:var(--cond);font-size:24px;letter-spacing:.05em;text-transform:uppercase;line-height:1}
+.logo small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#9fb1c6;font-weight:600;margin-top:2px}
+.links{display:none;gap:4px}
+.links a{color:#c9d5e3;text-decoration:none;font-weight:600;font-size:15px;padding:8px 12px;border-radius:8px}
+.links a:hover{background:rgba(255,255,255,.07);color:#fff}
+.call{display:inline-flex;align-items:center;gap:10px;background:var(--yellow);color:var(--navy);text-decoration:none;font-family:var(--cond);font-weight:800;font-size:19px;letter-spacing:.03em;text-transform:uppercase;padding:0 16px;min-height:46px;border-radius:10px;transition:background .15s ease,transform .15s ease}
+.call:hover{background:var(--yellow-2);transform:translateY(-1px)}
+.call svg{width:18px;height:18px}
+.call .num{display:none}
+
+/* Hero */
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+  linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px,
+  linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px;
+  -webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.hero::after{content:"";position:absolute;right:-20%;top:-30%;width:70%;height:120%;background:radial-gradient(closest-side,rgba(255,197,49,.14),transparent);pointer-events:none}
+.hero-grid{position:relative;z-index:1;display:grid;gap:32px;padding-top:40px;padding-bottom:56px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;color:#c9d5e3;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);padding:6px 12px;border-radius:999px}
+.eyebrow svg{width:15px;height:15px;color:var(--yellow)}
+.hero h1{color:#fff;font-size:clamp(48px,12.5vw,80px);margin:18px 0 18px}
+.hero h1 em{font-style:normal;color:var(--yellow);display:block}
+.hero-sub{font-size:19px;color:#c9d5e3;max-width:32rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 26px}
+.btn-out{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:10px;border:1.5px solid rgba(255,255,255,.35);color:#fff;text-decoration:none;font-family:var(--cond);font-weight:700;font-size:19px;letter-spacing:.03em;text-transform:uppercase}
+.btn-out:hover{border-color:#fff}
+.badges{display:grid;grid-template-columns:1fr 1fr;gap:10px;list-style:none;padding:0;margin:0;max-width:520px}
+.badges li{display:flex;align-items:center;gap:10px;border:1.5px dashed rgba(255,255,255,.28);border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.25;color:#dbe4ee}
+.badges svg{width:22px;height:22px;color:var(--yellow);flex:none}
+.badges small{display:block;color:#8ea3ba;font-size:11.5px;font-family:var(--mono);letter-spacing:.02em;margin-top:2px}
+
+/* Quote form */
+.quote{background:#fff;color:var(--ink);border-radius:18px;padding:22px;box-shadow:0 30px 60px -20px rgba(0,0,0,.55);position:relative}
+.quote::before{content:"";position:absolute;left:22px;right:22px;top:0;height:4px;background:var(--yellow);border-radius:0 0 4px 4px}
+.quote h2{font-size:34px;margin-top:6px}
+.quote .lead{color:var(--muted);font-size:15px;margin:6px 0 16px}
+fieldset{border:0;padding:0;margin:0 0 14px}
+legend,.lbl{display:block;font-weight:700;font-size:14px;color:var(--ink);margin-bottom:8px;padding:0}
+.issues{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.issue input{position:absolute;opacity:0;pointer-events:none}
+.issue span{display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:10px;padding:10px;font-size:14.5px;font-weight:600;cursor:pointer;transition:border-color .15s ease,background .15s ease;min-height:46px}
+.issue span svg{width:18px;height:18px;color:var(--steel);flex:none}
+.issue input:checked+span{border-color:var(--navy);background:#eef3f8;box-shadow:inset 0 0 0 1px var(--navy)}
+.issue input:checked+span svg{color:var(--navy)}
+.issue input:focus-visible+span{outline:3px solid var(--yellow);outline-offset:2px}
+.row{display:grid;gap:12px;margin-bottom:12px}
+input[type=text],input[type=tel]{width:100%;font:inherit;font-size:16px;color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:0 14px;height:50px;background:#fff;transition:border-color .15s ease}
+input[type=text]:focus,input[type=tel]:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(11,31,51,.12)}
+.when{display:flex;gap:8px}
+.when .issue{flex:1}
+.when .issue span{justify-content:center;white-space:nowrap;padding:10px 6px}
+.submit{width:100%;margin-top:6px;border:0;cursor:pointer;background:var(--yellow);color:var(--navy);font-family:var(--cond);font-weight:800;font-size:22px;letter-spacing:.03em;text-transform:uppercase;height:56px;border-radius:12px;display:flex;align-items:center;justify-content:center;gap:10px;transition:background .15s ease}
+.submit:hover{background:var(--yellow-2)}
+.submit svg{width:20px;height:20px}
+.form-note{display:flex;gap:8px;align-items:flex-start;margin-top:12px;font-size:13px;color:#7a5a00;background:#fff7dc;border:1px solid #f1dc9b;border-radius:8px;padding:9px 11px;line-height:1.4}
+.form-note svg{width:16px;height:16px;flex:none;margin-top:1px}
+.form-status{margin-top:10px;font-weight:700;color:var(--navy);font-size:14.5px}
+.form-status:empty{display:none}
+
+/* Steps strip */
+.strip{background:#fff;border-bottom:1px solid var(--line)}
+.strip-grid{display:grid}
+.sstep{display:flex;gap:14px;align-items:flex-start;padding:22px 0;border-bottom:1px solid var(--line)}
+.sstep:last-child{border-bottom:0}
+.sstep .n{flex:none;width:40px;height:40px;border-radius:10px;background:var(--navy);color:var(--yellow);font-family:var(--cond);font-weight:800;font-size:22px;display:grid;place-items:center}
+.sstep h3{font-size:22px}
+.sstep p{font-size:15px;color:var(--muted);margin-top:4px}
+
+/* Sections */
+.sec{padding:72px 0}
+.sec-head{max-width:40rem;margin-bottom:34px}
+.tag{display:inline-block;font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--steel);margin-bottom:12px}
+.sec-head h2{font-size:clamp(42px,9vw,64px)}
+.sec-head p{margin-top:14px;color:var(--muted);font-size:18px}
+
+.services{display:grid;gap:14px}
+.svc{position:relative;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start;transition:border-color .2s ease,transform .2s ease,box-shadow .2s ease;text-decoration:none}
+.svc:hover{border-color:var(--navy);transform:translateY(-2px);box-shadow:0 16px 30px -18px rgba(11,31,51,.4)}
+.svc .ic{width:52px;height:52px;border-radius:12px;background:#eef3f8;display:grid;place-items:center;color:var(--navy)}
+.svc .ic svg{width:26px;height:26px}
+.svc h3{font-size:25px}
+.svc p{font-size:15px;color:var(--muted);margin-top:6px}
+.svc .urgent{display:inline-block;margin-bottom:8px;font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.08em;color:#b4272c;background:#fdecec;padding:3px 7px;border-radius:4px}
+
+/* Pricing promise */
+.promise{background:var(--navy);color:#fff;border-radius:22px;padding:30px 24px;display:grid;gap:24px;position:relative;overflow:hidden}
+.promise::after{content:"";position:absolute;right:-60px;bottom:-60px;width:220px;height:220px;border-radius:50%;border:40px solid rgba(255,197,49,.12)}
+.promise h2{color:#fff;font-size:clamp(38px,8vw,56px)}
+.promise h2 span{color:var(--yellow)}
+.promise p{color:#c9d5e3;margin-top:12px;max-width:32rem}
+.price-card{position:relative;z-index:1;background:#fff;color:var(--ink);border-radius:14px;padding:18px;font-size:15px}
+.price-card .pc-row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.price-card .pc-row:last-of-type{border-bottom:0}
+.price-card b{font-family:var(--cond);font-size:20px;text-transform:uppercase}
+.price-card .ph{font-family:var(--mono);font-size:12px;color:#7a5a00;background:#fff7dc;padding:2px 6px;border-radius:4px;white-space:nowrap;align-self:center}
+.price-card .cap{font-size:12.5px;color:var(--muted);margin-top:8px}
+
+/* Area */
+.area{display:grid;gap:22px;align-items:start}
+.map{position:relative;aspect-ratio:4/3;border-radius:20px;overflow:hidden;background:#e7edf3;border:1px solid var(--line)}
+.map svg{width:100%;height:100%}
+.map .lbl-map{position:absolute;left:14px;bottom:14px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;background:#fff;border:1px solid var(--line);padding:5px 8px;border-radius:6px;color:var(--muted)}
+.towns{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:18px 0 22px}
+.towns li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-weight:600;font-size:15px;color:var(--ink)}
+.zip{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.zip-row{display:flex;gap:8px}
+.zip-row input{flex:1;min-width:0}
+.zip-row button{flex:none;border:0;cursor:pointer;background:var(--navy);color:#fff;font-family:var(--cond);font-weight:700;font-size:18px;letter-spacing:.04em;text-transform:uppercase;padding:0 18px;border-radius:10px;height:50px}
+.zip-out{margin-top:10px;font-size:14px;color:var(--muted);min-height:1.4em}
+
+/* Reviews slots */
+.slots{display:grid;gap:14px}
+.slot{border:2px dashed #c3ceda;border-radius:16px;padding:22px;background:rgba(255,255,255,.55)}
+.slot .top{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.slot .av{width:40px;height:40px;border-radius:50%;background:#dfe6ee}
+.slot .bars i{display:block;height:9px;border-radius:5px;background:#dfe6ee;margin:6px 0}
+.slot .bars i:nth-child(1){width:120px}.slot .bars i:nth-child(2){width:80px}
+.slot p{font-size:15px;color:var(--muted)}
+.slot .lbl2{display:inline-block;margin-top:14px;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#7a5a00;background:#fff7dc;padding:3px 7px;border-radius:4px}
+
+/* FAQ */
+.faq{max-width:820px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:10px}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 20px;font-weight:700;font-size:17px;color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary svg{width:18px;height:18px;flex:none;transition:transform .2s ease}
+.faq details[open] summary svg{transform:rotate(180deg)}
+.faq .a{padding:0 20px 18px;color:var(--muted);font-size:16px}
+
+/* Final */
+.final{background:var(--yellow);color:var(--navy)}
+.final .wrap{padding-top:60px;padding-bottom:60px;display:grid;gap:22px}
+.final h2{font-size:clamp(46px,11vw,88px)}
+.final p{font-size:19px;max-width:34rem;font-weight:500}
+.final .call{background:var(--navy);color:var(--yellow);min-height:60px;font-size:24px;padding:0 24px;justify-self:start}
+.final .call:hover{background:var(--navy-2)}
+
+footer{background:var(--navy);color:#9fb1c6;font-size:14px}
+footer .wrap{padding-top:34px;padding-bottom:34px;display:grid;gap:14px}
+footer a{color:#fff;text-underline-offset:3px}
+
+/* Mobile action bar */
+.actionbar{position:fixed;left:0;right:0;bottom:0;z-index:80;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(11,31,51,.97);border-top:1px solid rgba(255,255,255,.1)}
+.actionbar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:12px;text-decoration:none;font-family:var(--cond);font-weight:800;font-size:20px;text-transform:uppercase;letter-spacing:.03em}
+.actionbar a svg{width:18px;height:18px}
+.actionbar .ab-call{background:var(--yellow);color:var(--navy)}
+.actionbar .ab-quote{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.2)}
+
+@media (min-width:560px){
+  .row.two{grid-template-columns:1fr 1fr}
+  .services{grid-template-columns:1fr 1fr}
+  .slots{grid-template-columns:1fr 1fr}
+}
+@media (min-width:900px){
+  :root{--pad:32px}
+  body{padding-bottom:0}
+  .actionbar{display:none}
+  .links{display:flex}
+  .call .num{display:inline}
+  .hero-grid{grid-template-columns:1.15fr .85fr;align-items:center;gap:56px;padding-top:72px;padding-bottom:88px}
+  .strip-grid{grid-template-columns:repeat(3,1fr)}
+  .sstep{padding:26px 24px;border-bottom:0;border-right:1px solid var(--line)}
+  .sstep:first-child{padding-left:0}
+  .sstep:last-child{border-right:0}
+  .services{grid-template-columns:repeat(3,1fr)}
+  .promise{grid-template-columns:1.2fr .8fr;align-items:center;padding:48px}
+  .area{grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .slots{grid-template-columns:repeat(3,1fr)}
+  .final .wrap{grid-template-columns:1.3fr auto;align-items:center}
+  .final .call{justify-self:end}
+  .sec{padding:100px 0}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="concept-bar">Concept demo built by Saripalli for agency partners. Northline is a fictional example business. No real reviews, prices, or results are claimed.</div>
-<header><div class="wrap nav">
-  <div class="logo">Northline<span>.</span> Plumbing and Heating</div>
-  <a class="call" href="tel:+15550000000">Call (555) 000-0000</a>
-</div></header>
+<a class="skip" href="#main">Skip to content</a>
 
-<div class="hero"><div class="wrap hero-grid">
-  <div>
-    <div class="eyebrow">Same-week appointments in the example service area</div>
-    <h1>Plumbing and heating help without the runaround.</h1>
-    <p class="lede">Clear pricing before work starts, tidy engineers, and a quote form that takes under a minute. This page shows how a trades client page can turn mobile visitors into calls.</p>
-    <div class="badges">
-      <span class="badge">Licensed and insured placeholder</span>
-      <span class="badge">Upfront pricing</span>
-      <span class="badge">Tap to call on mobile</span>
+<div class="concept-bar" role="note" aria-label="Concept demo notice">
+  <div class="wrap">
+    <span class="concept-pill">CONCEPT DEMO</span>
+    <p>Northline is a fictional business. This page was built by Saripalli to show agency partners a trades build. Phone numbers are fictional 555 numbers and the forms do not send.</p>
+    <a class="back" href="index.html">Back to the proof page</a>
+  </div>
+</div>
+
+<div class="alert">
+  <div class="wrap">
+    <span class="live"><i aria-hidden="true"></i>24/7 emergency line</span>
+    <a href="tel:+15550100147" aria-label="Call the fictional emergency line, 555 010 0147">(555) 010-0147</a>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Northline Plumbing and Heating, concept">
+      <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#0b1f33" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3 4 6 7.2 6 10.5A6 6 0 0 1 6 13.5C6 10.2 9 7 12 3z"/></svg></span>
+      <span><b>Northline</b><small>Plumbing and Heating</small></span>
+    </a>
+    <nav class="links" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#area">Service area</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="call" href="tel:+15550100147"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call<span class="num">(555) 010-0147</span></a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Same day callouts in the example service area</span>
+      <h1>Burst pipe? No heat? <em>A plumber today.</em></h1>
+      <p class="hero-sub">Upfront price before any work starts. Tidy engineers who protect your floors. One tap to call, or a 30 second quote form.</p>
+      <div class="hero-ctas">
+        <a class="call" href="tel:+15550100147"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call now</a>
+        <a class="btn-out" href="#quote">Get a quote</a>
+      </div>
+      <ul class="badges" aria-label="Trust badge placeholders">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg><span>Licensed<small>licence no. placeholder</small></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg><span>Insured<small>policy placeholder</small></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.6-4.6 4.1 1.3 6L12 16.3 6.6 19.3l1.3-6L3.3 9.2l6.1-.6L12 3z"/></svg><span>Review score<small>live rating placeholder</small></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Workmanship<small>guarantee placeholder</small></span></li>
+      </ul>
+    </div>
+
+    <form class="quote" id="quote" data-concept aria-labelledby="quote-title" novalidate>
+      <h2 id="quote-title">Get a fast quote</h2>
+      <p class="lead">Three quick details. A real build alerts the office by text and email the moment you send.</p>
+      <fieldset>
+        <legend>What is going on?</legend>
+        <div class="issues">
+          <label class="issue"><input type="radio" name="issue" value="leak" checked><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c3 4 6 7.2 6 10.5A6 6 0 0 1 6 13.5C6 10.2 9 7 12 3z"/></svg>Leak or burst</span></label>
+          <label class="issue"><input type="radio" name="issue" value="heat"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s5 4 5 9a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3 1-5.5 1-7.5z"/></svg>No heat</span></label>
+          <label class="issue"><input type="radio" name="issue" value="water-heater"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="3"/><path d="M10 15h4M12 7v4"/></svg>Water heater</span></label>
+          <label class="issue"><input type="radio" name="issue" value="drain"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M8 12h8M12 8v8"/></svg>Blocked drain</span></label>
+        </div>
+      </fieldset>
+      <div class="row two">
+        <div><label class="lbl" for="t-name">Name</label><input id="t-name" type="text" name="name" autocomplete="name" placeholder="Your name"></div>
+        <div><label class="lbl" for="t-phone">Phone</label><input id="t-phone" type="tel" name="phone" autocomplete="tel" placeholder="(555) 010-0100"></div>
+      </div>
+      <fieldset>
+        <legend>How soon?</legend>
+        <div class="when">
+          <label class="issue"><input type="radio" name="when" value="today" checked><span>Today</span></label>
+          <label class="issue"><input type="radio" name="when" value="week"><span>This week</span></label>
+          <label class="issue"><input type="radio" name="when" value="quote"><span>Price only</span></label>
+        </div>
+      </fieldset>
+      <button class="submit" type="submit">Request my quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="form-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span>Concept form. Nothing is sent from this demo page.</span></p>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<section class="strip" aria-label="How it works">
+  <div class="wrap strip-grid">
+    <div class="sstep"><span class="n">1</span><div><h3>Call or tap the form</h3><p>A real person answers in a live build, day or night.</p></div></div>
+    <div class="sstep"><span class="n">2</span><div><h3>Price agreed first</h3><p>You hear the price before a single tool comes out.</p></div></div>
+    <div class="sstep"><span class="n">3</span><div><h3>Fixed and cleaned up</h3><p>Shoe covers, dust sheets, and the mess leaves with us.</p></div></div>
+  </div>
+</section>
+
+<section class="sec" id="services" aria-labelledby="svc-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Services</span>
+      <h2 id="svc-title">Most calls are one of these.</h2>
+      <p>Short cards that scan on a phone, because most urgent searches happen standing next to the problem.</p>
+    </div>
+    <div class="services">
+      <a class="svc" href="#quote"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c3 4 6 7.2 6 10.5A6 6 0 0 1 6 13.5C6 10.2 9 7 12 3z"/></svg></span><div><span class="urgent">Urgent</span><h3>Leaks and burst pipes</h3><p>Water off fast, cause found, repair priced before we start.</p></div></a>
+      <a class="svc" href="#quote"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s5 4 5 9a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3 1-5.5 1-7.5z"/></svg></span><div><span class="urgent">Urgent</span><h3>Furnace and boiler</h3><p>No heat diagnosis, repairs, and honest repair or replace advice.</p></div></a>
+      <a class="svc" href="#quote"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="3"/><path d="M10 15h4M12 7v4"/></svg></span><div><h3>Water heaters</h3><p>Repair or replacement sized to the home, not to a sales target.</p></div></a>
+      <a class="svc" href="#quote"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M8 12h8M12 8v8"/></svg></span><div><h3>Drains and sewer</h3><p>Blocked sinks, toilets and main lines cleared with camera checks.</p></div></a>
+      <a class="svc" href="#quote"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M4.5 7.5l15 9M19.5 7.5l-15 9"/></svg></span><div><h3>AC and heat pumps</h3><p>Seasonal servicing and repairs before the weather turns.</p></div></a>
+      <a class="svc" href="#quote"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-3zM6 12V5a2 2 0 0 1 4 0"/></svg></span><div><h3>Kitchens and baths</h3><p>Fixtures, faucets and fit outs, quoted to a fixed price.</p></div></a>
     </div>
   </div>
-  <form class="form-card" action="#" method="get" aria-label="Concept quote form">
-    <h2>Get a fast quote</h2>
-    <p>Three fields only. In a live build this sends an instant alert to the business by email and text.</p>
-    <label for="name">Name</label>
-    <input id="name" name="name" autocomplete="name" placeholder="Your name">
-    <label for="phone">Phone</label>
-    <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Best number to reach you">
-    <label for="job">What do you need?</label>
-    <select id="job" name="job">
-      <option>Leak or repair</option><option>Water heater</option><option>Furnace or heating</option><option>Drain cleaning</option><option>Something else</option>
-    </select>
-    <button class="btn" type="submit">Request my quote</button>
-    <p class="fine">Concept form only. Nothing is sent from this demo page.</p>
-  </form>
-</div></div>
+</section>
 
-<main class="wrap">
-  <section>
-    <h2 class="sec">Popular services</h2>
-    <p class="sub">Service cards keep the page scannable on a phone, where most urgent searches happen.</p>
-    <div class="grid">
-      <article class="card"><div class="icon">01</div><h3>Leaks and repairs</h3><p>Fast diagnosis, clear options, and pricing agreed before any work begins.</p></article>
-      <article class="card"><div class="icon">02</div><h3>Water heaters</h3><p>Repair or replacement guidance sized to the home, not the sales target.</p></article>
-      <article class="card"><div class="icon">03</div><h3>Heating service</h3><p>Seasonal checks and repairs with honest advice on repair versus replace.</p></article>
+<section class="sec" id="pricing" aria-labelledby="price-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="promise">
+      <div style="position:relative;z-index:1">
+        <span class="tag" style="color:#9fb1c6">Pricing</span>
+        <h2 id="price-title">The price comes <span>before</span> the wrench.</h2>
+        <p>Trades buyers are scared of surprise bills. This section answers that fear directly. In a live build it shows the business's real callout fee and how quotes work.</p>
+      </div>
+      <div class="price-card" aria-label="Example price layout, placeholder values">
+        <div class="pc-row"><b>Callout and diagnosis</b><span class="ph">$ placeholder</span></div>
+        <div class="pc-row"><b>Repair quote</b><span class="ph">fixed, agreed first</span></div>
+        <div class="pc-row"><b>Out of hours</b><span class="ph">$ placeholder</span></div>
+        <p class="cap">Concept layout. Real prices come from the business and are never invented.</p>
+      </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section>
-    <h2 class="sec">Review section layout</h2>
-    <p class="sub">Placeholder cards showing where real, permissioned reviews would sit in a live build. These are not customer testimonials.</p>
-    <div class="grid">
-      <article class="card"><div class="stars">★★★★★</div><p>Concept placeholder. A real review about clear pricing and tidy work would appear here.</p><p style="margin-top:12px"><strong>Example reviewer</strong><br>Concept only</p></article>
-      <article class="card"><div class="stars">★★★★★</div><p>Concept placeholder. A real review about fast response time would appear here.</p><p style="margin-top:12px"><strong>Example reviewer</strong><br>Concept only</p></article>
-      <article class="card"><div class="stars">★★★★★</div><p>Concept placeholder. A real review about a heating repair would appear here.</p><p style="margin-top:12px"><strong>Example reviewer</strong><br>Concept only</p></article>
+<section class="sec" id="area" aria-labelledby="area-title" style="padding-top:0">
+  <div class="wrap area">
+    <div class="map" aria-hidden="true">
+      <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+        <rect width="400" height="300" fill="#e7edf3"/>
+        <path d="M-10 210 C 80 180, 130 240, 210 200 S 330 150, 420 180" fill="none" stroke="#cbd9e6" stroke-width="22"/>
+        <g stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round">
+          <path d="M0 90 H400"/><path d="M120 0 V300"/><path d="M0 250 L400 120"/><path d="M280 0 L330 300"/>
+        </g>
+        <g stroke="#f7f9fb" stroke-width="2.5" fill="none"><path d="M0 40 H400 M0 150 H400 M60 0 V300 M200 0 V300 M360 0 V300"/></g>
+        <circle cx="200" cy="140" r="104" fill="rgba(11,31,51,.08)" stroke="#0b1f33" stroke-width="2" stroke-dasharray="6 6"/>
+        <g font-family="Barlow, Arial, sans-serif" font-size="11" font-weight="700" fill="#0b1f33">
+          <circle cx="200" cy="140" r="9" fill="#ffc531" stroke="#0b1f33" stroke-width="3"/>
+          <circle cx="132" cy="96" r="5" fill="#0b1f33"/><text x="140" y="92">Harlow Ridge</text>
+          <circle cx="262" cy="98" r="5" fill="#0b1f33"/><text x="270" y="94">Eastmere</text>
+          <circle cx="150" cy="196" r="5" fill="#0b1f33"/><text x="96" y="214">Cobble Fen</text>
+          <circle cx="262" cy="190" r="5" fill="#0b1f33"/><text x="270" y="194">Quarry Bend</text>
+          <circle cx="206" cy="66" r="5" fill="#0b1f33"/><text x="214" y="62">Brindle Park</text>
+        </g>
+      </svg>
+      <span class="lbl-map">ILLUSTRATIVE MAP, FICTIONAL TOWNS</span>
     </div>
-  </section>
-
-  <section>
-    <h2 class="sec">Example service area</h2>
-    <p class="sub">In a live build, towns are matched to the areas the business actually covers, with a map and directions link.</p>
-    <div class="areas"><span class="area">Example Town</span><span class="area">North Example</span><span class="area">Example Heights</span><span class="area">Example Falls</span><span class="area">Example Junction</span></div>
-  </section>
-
-  <section>
-    <div class="cta">
-      <div><h2>Need help today?</h2><p>One tap to call, or send the 3-field form and get a callback.</p></div>
-      <a href="tel:+15550000000">Call (555) 000-0000</a>
+    <div>
+      <span class="tag">Service area</span>
+      <div class="sec-head" style="margin-bottom:0"><h2 id="area-title">Are you in our patch?</h2>
+      <p>A service area block stops wasted calls from outside the region and reassures locals they are in the right place.</p></div>
+      <ul class="towns" aria-label="Example towns, fictional">
+        <li>Harlow Ridge</li><li>Eastmere</li><li>Cobble Fen</li><li>Quarry Bend</li><li>Brindle Park</li><li>Westholm</li>
+      </ul>
+      <form class="zip" data-concept-zip aria-label="ZIP checker, concept" novalidate>
+        <label class="lbl" for="t-zip">Check your ZIP code</label>
+        <div class="zip-row"><input id="t-zip" type="text" inputmode="numeric" autocomplete="postal-code" placeholder="ZIP code"><button type="submit">Check</button></div>
+        <p class="zip-out" role="status" aria-live="polite">Concept checker. A live build matches the ZIP against the real service list.</p>
+      </form>
     </div>
-  </section>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="rev-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Reviews</span>
+      <h2 id="rev-title">Real reviews go here.</h2>
+      <p>These are empty slots on purpose. A live build pulls in real, permissioned reviews from the business. Nothing here is a customer quote.</p>
+    </div>
+    <div class="slots">
+      <div class="slot"><div class="top"><span class="av"></span><span class="bars"><i></i><i></i></span></div><p>Review slot one. Best fit: a review that mentions clear pricing.</p><span class="lbl2">Concept placeholder</span></div>
+      <div class="slot"><div class="top"><span class="av"></span><span class="bars"><i></i><i></i></span></div><p>Review slot two. Best fit: a review about response time on an urgent job.</p><span class="lbl2">Concept placeholder</span></div>
+      <div class="slot"><div class="top"><span class="av"></span><span class="bars"><i></i><i></i></span></div><p>Review slot three. Best fit: a review about a heating repair and tidy work.</p><span class="lbl2">Concept placeholder</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq" aria-labelledby="faq-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><span class="tag">FAQ</span><h2 id="faq-title">Quick answers.</h2></div>
+    <div class="faq">
+      <details><summary>Do you charge to come out?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p class="a">Example answer. A live build states the real callout fee here, in plain numbers, so nobody is surprised.</p></details>
+      <details><summary>Can you come today?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p class="a">Example answer. For urgent jobs, calling is fastest. The form is best for quotes and non urgent work.</p></details>
+      <details><summary>What should I do while I wait?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p class="a">Example answer. Turn off the water at the main stop valve if you can do it safely, and keep electrics away from water.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final" aria-labelledby="final-title">
+  <div class="wrap">
+    <div>
+      <h2 id="final-title">Water where it should not be?</h2>
+      <p style="margin-top:14px">One tap gets a person on the line. Or send the three field form and get a call back.</p>
+    </div>
+    <a class="call" href="tel:+15550100147"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>(555) 010-0147</a>
+  </div>
+</section>
 </main>
 
-<footer><div class="wrap">Concept demo by Saripalli, white-label overflow builds for agencies. <a href="index.html">Back to partner proof page</a></div></footer>
+<footer>
+  <div class="wrap">
+    <p>Concept demo by Saripalli, white-label overflow builds for agencies. Northline Plumbing and Heating, its towns, badges, prices and phone numbers are fictional. No real reviews, results or business are claimed.</p>
+    <p><a href="index.html">Back to the proof page</a></p>
+  </div>
+</footer>
 
-<nav class="sticky-call" aria-label="Mobile actions">
-  <a class="a" href="tel:+15550000000">Tap to call</a>
-  <a class="b" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Get a quote</a>
+<nav class="actionbar" aria-label="Quick actions">
+  <a class="ab-call" href="tel:+15550100147"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call now</a>
+  <a class="ab-quote" href="#quote">Get a quote</a>
 </nav>
+
+<script>
+(function(){
+  document.documentElement.classList.remove('no-js');
+  document.querySelectorAll('form[data-concept]').forEach(function(f){
+    f.addEventListener('submit',function(e){e.preventDefault();
+      f.querySelector('.form-status').textContent='Concept only: nothing was sent. In a live build the office gets a text and email alert now.';});
+  });
+  var z=document.querySelector('[data-concept-zip]');
+  if(z){z.addEventListener('submit',function(e){e.preventDefault();
+    z.querySelector('.zip-out').textContent='Concept only: no ZIP data here. A live build answers yes or no from the real service list.';});}
+})();
+</script>
 </body>
 </html>

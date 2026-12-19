@@ -1,121 +1,440 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lumiere Skin Clinic | Concept demo</title>
-<meta name="description" content="Labelled concept demo of a med spa and clinic landing page. Not a real business.">
+<title>Lumière Skin Clinic | Concept demo by Saripalli</title>
+<meta name="description" content="Concept demo of a calm, premium clinic landing page. Lumière is a fictional clinic. No treatments, prices, reviews or results are claimed, and the booking form does not send.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f4efe8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%232b211c'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='32' fill='%23f4efe8'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#2a1a3a;--muted:#655a75;--line:#e9e2f2;--violet:#6941c6;--violet2:#53389e;--soft:#f4f0ff;--gold:#b54708;--radius:18px}
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fbf9ff;line-height:1.55;padding-bottom:76px}
-.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
-.concept-bar{background:#fffaeb;color:#93370d;border-bottom:1px solid #fedf89;text-align:center;font-weight:700;font-size:13.5px;padding:9px 16px}
-header{background:#fff;border-bottom:1px solid var(--line)}
-.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:15px 0}
-.logo{font-weight:900;letter-spacing:-.02em;font-size:20px}.logo span{color:var(--violet)}
-.book{font-weight:800;color:var(--violet);text-decoration:none;white-space:nowrap}
-.hero{background:linear-gradient(135deg,#3b2570,#6941c6 58%,#9e77ed);color:#fff;padding:56px 0 64px}
-.eyebrow{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:999px;font-weight:700;font-size:13px;margin-bottom:16px}
-h1{font-size:clamp(32px,5vw,50px);line-height:1.08;letter-spacing:-.03em;margin:0 0 14px;max-width:660px}
-.lede{color:#e9e2ff;font-size:18px;max-width:600px;margin:0 0 24px}
-.hero-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:32px;align-items:start}
-.badges{display:flex;flex-wrap:wrap;gap:10px}.badge{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:7px 13px;font-size:13.5px;font-weight:700}
-.form-card{background:#fff;color:var(--ink);border-radius:var(--radius);padding:24px;box-shadow:0 20px 44px rgba(43,20,90,.3)}
-.form-card h2{margin:0 0 6px;font-size:21px;letter-spacing:-.02em}.form-card p{margin:0 0 16px;color:var(--muted);font-size:14.5px}
-label{display:block;font-weight:700;font-size:13.5px;margin:0 0 6px}
-input,select{width:100%;padding:13px 14px;border:1px solid #d8cfee;border-radius:10px;font:inherit;margin-bottom:14px;background:#fff}
-.btn{display:block;width:100%;text-align:center;background:var(--violet);color:#fff;border:0;padding:15px 20px;border-radius:999px;font-weight:800;font-size:16px;cursor:pointer}
-.btn:hover{background:var(--violet2)}
-.fine{font-size:12.5px;color:var(--muted);text-align:center;margin:10px 0 0}
-section{padding:44px 0}h2.sec{font-size:clamp(24px,3.4vw,34px);letter-spacing:-.02em;margin:0 0 8px}.sub{color:var(--muted);max-width:680px;margin:0 0 24px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
-.card h3{margin:0 0 8px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:14.5px}
-.icon{width:42px;height:42px;border-radius:50%;background:var(--soft);color:var(--violet2);display:flex;align-items:center;justify-content:center;font-weight:900;margin-bottom:14px}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.note{background:var(--soft);border:1px solid #d8cfee;border-radius:var(--radius);padding:22px 24px;color:#42307a}
-.cta{background:#3b2570;color:#fff;border-radius:20px;padding:34px;display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
-.cta h2{margin:0 0 8px;letter-spacing:-.02em}.cta p{margin:0;color:#d9cffb}
-.cta a{background:#fff;color:var(--violet2);font-weight:800;padding:14px 22px;border-radius:999px;text-decoration:none;white-space:nowrap}
-footer{padding:28px 0 40px;color:var(--muted);font-size:13.5px;border-top:1px solid var(--line);background:#fff}
-.sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 16px;display:none;gap:10px;z-index:20}
-.sticky a{flex:1;text-align:center;padding:14px;border-radius:999px;font-weight:800;text-decoration:none}
-.sticky .a{background:var(--violet);color:#fff}.sticky .b{border:1px solid var(--line);color:var(--ink)}
-@media(max-width:860px){.hero-grid,.grid,.steps{grid-template-columns:1fr}.sticky{display:flex}.book{display:none}}
+@font-face{font-family:"Garamond Fallback";src:local("Garamond"),local("Georgia"),local("Times New Roman");size-adjust:92%;ascent-override:96%;descent-override:30%}
+@font-face{font-family:"Manrope Fallback";src:local("Arial"),local("Helvetica");size-adjust:103%;ascent-override:100%;descent-override:26%}
+:root{
+  --bone:#f4efe8;--cream:#fbf8f3;--sand:#e9e0d4;--line:#e2d8cb;--cocoa:#2b211c;--text:#4a3f38;--muted:#6f6259;
+  --taupe:#8b6f5a;--sage:#56695a;--sage-soft:#e4e9e2;--blush:#efe1d6;
+  --serif:"Cormorant Garamond","Garamond Fallback",Georgia,"Times New Roman",serif;
+  --sans:"Manrope","Manrope Fallback",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --pad:22px;--wrap:1180px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;font-family:var(--sans);font-size:16.5px;line-height:1.7;color:var(--text);background:var(--bone);-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:76px}
+a{color:inherit}
+p{margin:0}
+h1,h2,h3{text-wrap:balance;margin:0;font-family:var(--serif);font-weight:500;color:var(--cocoa);letter-spacing:-.01em;line-height:1.04}
+em{font-style:italic;color:var(--taupe)}
+svg{display:block}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+:focus-visible{outline:2px solid var(--cocoa);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:12px;top:-60px;background:var(--cocoa);color:var(--cream);padding:10px 14px;border-radius:999px;z-index:200;font-weight:600}
+.skip:focus{top:12px}
+.eyebrow{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--sage)}
+
+/* Concept banner */
+.concept-bar{background:var(--cocoa);color:#e9e0d4;font-size:13.5px;line-height:1.5}
+.concept-bar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding-top:10px;padding-bottom:10px}
+.concept-pill{font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.1em;border:1px solid rgba(233,224,212,.45);padding:3px 8px;border-radius:999px}
+.concept-bar p{flex:1 1 260px}
+.back{color:#fff;font-weight:600;text-underline-offset:3px;white-space:nowrap}
+
+/* Header */
+header.site{position:sticky;top:0;z-index:60;background:rgba(244,239,232,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:24px;height:72px}
+.logo{text-decoration:none;margin-right:auto;line-height:1}
+.logo b{display:block;font-family:var(--serif);font-weight:500;font-size:30px;color:var(--cocoa);letter-spacing:.01em}
+.logo small{display:block;font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+.links{display:none;gap:28px}
+.links a{text-decoration:none;font-size:14.5px;font-weight:500;color:var(--text);position:relative}
+.links a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:var(--cocoa);transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+.links a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;background:var(--cocoa);color:var(--cream);text-decoration:none;font-weight:600;font-size:15px;letter-spacing:.01em;border:1px solid var(--cocoa);transition:background .25s ease,color .25s ease,transform .25s ease;cursor:pointer;font-family:inherit}
+.btn:hover{background:#45362e;transform:translateY(-1px)}
+.btn.line{background:transparent;color:var(--cocoa)}
+.btn.line:hover{background:var(--cocoa);color:var(--cream)}
+.btn svg{width:16px;height:16px}
+.nav .btn{min-height:42px;padding:0 18px;font-size:14px}
+.nav .btn .long{display:none}
+
+/* Hero */
+.hero{padding:40px 0 64px}
+.hero-grid{display:grid;gap:40px;align-items:center}
+.hero h1{font-size:clamp(54px,14vw,104px);margin:18px 0 22px;font-weight:500}
+.hero h1 em{display:inline-block}
+.hero-sub{font-size:18px;color:var(--text);max-width:30rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 34px}
+.assure{list-style:none;padding:0;margin:0;display:grid;gap:12px;border-top:1px solid var(--line);padding-top:24px;max-width:32rem}
+.assure li{display:flex;gap:12px;align-items:flex-start;font-size:15px}
+.assure svg{width:20px;height:20px;color:var(--sage);flex:none;margin-top:3px}
+.art{position:relative;aspect-ratio:4/5;max-height:640px;width:100%;border-radius:220px 220px 28px 28px;overflow:hidden;background:
+  radial-gradient(120% 80% at 70% 15%,#fbf3ea 0%,rgba(251,243,234,0) 55%),
+  radial-gradient(90% 70% at 20% 85%,#d9c3ae 0%,rgba(217,195,174,0) 60%),
+  linear-gradient(160deg,#eadccd,#cdb49c 60%,#b8987d)}
+.art::before{content:"";position:absolute;left:18%;right:18%;top:14%;bottom:-10%;border-radius:200px 200px 0 0;background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,.08));box-shadow:inset 0 0 0 1px rgba(255,255,255,.4)}
+.art::after{content:"";position:absolute;width:46%;aspect-ratio:1;border-radius:50%;left:42%;top:52%;background:radial-gradient(circle at 35% 30%,#f7ede3,#d7bea7 60%,#c3a387);box-shadow:0 30px 60px -20px rgba(80,55,35,.45)}
+.art-tag{position:absolute;left:18px;bottom:18px;z-index:2;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;background:rgba(251,248,243,.9);color:var(--muted);padding:5px 9px;border-radius:999px}
+.art-card{position:absolute;right:14px;top:22px;z-index:2;background:rgba(251,248,243,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:18px;padding:14px 16px;box-shadow:0 20px 40px -20px rgba(43,33,28,.4);max-width:210px}
+.art-card .eyebrow{font-size:10px;letter-spacing:.18em}
+.art-card b{display:block;font-family:var(--serif);font-weight:500;font-size:22px;color:var(--cocoa);line-height:1.1;margin-top:4px}
+.art-card span{font-size:12.5px;color:var(--muted)}
+
+/* Offer band */
+.offer{background:var(--cream);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.offer-grid{display:grid;gap:28px;padding-top:56px;padding-bottom:56px}
+.offer h2{font-size:clamp(38px,8.4vw,58px)}
+.offer-list{list-style:none;padding:0;margin:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.offer-grid>*{min-width:0}
+.offer-list li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.offer-list span{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.offer-list b{font-weight:600;color:var(--cocoa)}
+.ph{font-family:var(--mono);font-size:12px;background:var(--blush);color:#7b5a44;padding:2px 7px;border-radius:999px}
+
+/* Sections */
+.sec{padding:80px 0}
+.sec-head{max-width:38rem;margin-bottom:40px}
+.sec-head h2{font-size:clamp(40px,9vw,64px);margin-top:14px}
+.sec-head p{margin-top:16px;font-size:17px;color:var(--muted)}
+.principles{display:grid;gap:0;border-top:1px solid var(--line)}
+.pr{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:28px 0;border-bottom:1px solid var(--line)}
+.pr .num{font-family:var(--serif);font-style:italic;font-size:44px;line-height:.9;color:var(--taupe)}
+.pr h3{font-size:30px}
+.pr p{margin-top:8px;color:var(--muted);font-size:15.5px;max-width:28rem}
+
+/* Visit timeline */
+.visit{background:var(--cocoa);color:#e9e0d4}
+.visit .eyebrow{color:#b9c7b8}
+.visit h2,.visit h3{color:var(--cream)}
+.visit .sec-head p{color:#c8bcb0}
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.tl{border:1px solid rgba(233,224,212,.18);border-radius:22px;padding:24px;background:rgba(255,255,255,.03)}
+.tl .when{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#b9c7b8}
+.tl h3{font-size:30px;margin:10px 0 8px}
+.tl p{font-size:15px;color:#c8bcb0}
+
+/* Practitioner */
+.prac{display:grid;gap:28px;align-items:center}
+.portrait{position:relative;aspect-ratio:1;max-width:420px;border-radius:28px;background:linear-gradient(170deg,#e9e0d4,#d8c6b4);overflow:hidden;border:1px solid var(--line)}
+.portrait::before{content:"";position:absolute;left:50%;top:24%;width:30%;aspect-ratio:1;border-radius:50%;transform:translateX(-50%);background:#c9b29c}
+.portrait::after{content:"";position:absolute;left:50%;bottom:-18%;width:70%;aspect-ratio:1.1;border-radius:50% 50% 0 0;transform:translateX(-50%);background:#c9b29c}
+.portrait span{position:absolute;left:16px;top:16px;z-index:2;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;background:rgba(251,248,243,.9);color:var(--muted);padding:5px 9px;border-radius:999px}
+.creds{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+.creds li{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+
+/* Booking */
+.book{background:var(--cream);border-top:1px solid var(--line)}
+.book-grid{display:grid;gap:36px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:28px;padding:24px;box-shadow:0 30px 60px -40px rgba(43,33,28,.35)}
+.panel h3{font-size:30px}
+.panel .sub{font-size:14.5px;color:var(--muted);margin:4px 0 20px}
+fieldset{border:0;margin:0 0 20px;padding:0}
+legend,.lbl{display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;padding:0}
+.days{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.times{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt span{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:48px;border:1px solid var(--line);border-radius:14px;font-size:14.5px;font-weight:600;color:var(--cocoa);cursor:pointer;transition:all .2s ease;padding:8px 4px;line-height:1.2;text-align:center}
+.opt span small{font-weight:500;font-size:11.5px;color:var(--muted)}
+.opt:hover span{border-color:var(--taupe)}
+.opt input:checked+span{background:var(--sage);border-color:var(--sage);color:#fff}
+.opt input:checked+span small{color:#e4e9e2}
+.opt input:focus-visible+span{outline:2px solid var(--cocoa);outline-offset:2px}
+.f{margin-bottom:14px}
+.f input,.f select{width:100%;font:inherit;font-size:16px;color:var(--cocoa);background:var(--cream);border:1px solid var(--line);border-radius:14px;height:52px;padding:0 16px;transition:border-color .2s ease,box-shadow .2s ease}
+.f select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232b211c' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:16px}
+.f input:focus,.f select:focus{outline:none;border-color:var(--cocoa);box-shadow:0 0 0 3px rgba(43,33,28,.1)}
+.two{display:grid;gap:0 12px}
+.submit{width:100%;min-height:56px;font-size:16px}
+.note{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:13px;line-height:1.5;color:#7b5a44;background:var(--blush);border-radius:14px;padding:11px 13px}
+.note svg{width:16px;height:16px;flex:none;margin-top:2px}
+.status{margin-top:12px;font-weight:600;color:var(--sage);font-size:14.5px}
+.status:empty{display:none}
+.side h2{font-size:clamp(40px,9vw,64px);margin:14px 0 16px}
+.side p{color:var(--muted);font-size:17px;max-width:28rem}
+.side .steps{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:16px;counter-reset:n}
+.side .steps li{display:grid;grid-template-columns:40px 1fr;gap:12px;font-size:15.5px}
+.side .steps li::before{counter-increment:n;content:counter(n);width:34px;height:34px;border-radius:50%;border:1px solid var(--taupe);display:grid;place-items:center;font-family:var(--serif);font-size:20px;color:var(--taupe)}
+.side .steps b{display:block;color:var(--cocoa);font-weight:600}
+
+/* Never */
+.never{display:grid;gap:14px}
+.nv{border:1px solid var(--line);border-radius:22px;padding:24px;background:var(--cream)}
+.nv h3{font-size:26px}
+.nv p{margin-top:8px;font-size:15px;color:var(--muted)}
+.compliance{margin-top:20px;border-left:2px solid var(--taupe);padding:4px 0 4px 18px;font-size:14.5px;color:var(--muted);max-width:46rem}
+
+/* FAQ */
+.faq{max-width:760px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-family:var(--serif);font-size:25px;color:var(--cocoa)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{flex:none;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);position:relative}
+.faq summary i::before,.faq summary i::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:1.5px;background:var(--cocoa);transform:translate(-50%,-50%)}
+.faq summary i::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .25s ease}
+.faq details[open] summary i::after{transform:translate(-50%,-50%) rotate(0)}
+.faq .a{padding:0 0 22px;color:var(--muted);max-width:36rem}
+
+/* Final */
+.final{text-align:center;padding:90px 0}
+.final h2{font-size:clamp(44px,10vw,80px);max-width:14ch;margin:16px auto 18px}
+.final p{color:var(--muted);max-width:30rem;margin:0 auto 30px}
+footer{border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+footer .wrap{padding-top:30px;padding-bottom:30px;display:grid;gap:10px}
+footer a{color:var(--cocoa);text-underline-offset:3px}
+
+.actionbar{position:fixed;left:0;right:0;bottom:0;z-index:80;display:grid;grid-template-columns:1.6fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,248,243,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.actionbar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+.actionbar .a1{background:var(--cocoa);color:var(--cream)}
+.actionbar .a2{border:1px solid var(--cocoa);color:var(--cocoa)}
+.actionbar svg{width:16px;height:16px}
+
+@media (min-width:600px){
+  .two{grid-template-columns:1fr 1fr}
+  .never{grid-template-columns:repeat(3,1fr)}
+  .timeline{grid-template-columns:1fr 1fr}
+  .art-card{max-width:240px}
+}
+@media (min-width:960px){
+  :root{--pad:40px}
+  body{padding-bottom:0}
+  .actionbar{display:none}
+  .links{display:flex}
+  .nav .btn .long{display:inline}
+  .nav .btn .short{display:none}
+  .hero{padding:72px 0 100px}
+  .hero-grid{grid-template-columns:1.05fr .95fr;gap:72px}
+  .offer-grid{grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center;padding-top:80px;padding-bottom:80px}
+  .principles{grid-template-columns:repeat(3,1fr);border-top:0;gap:40px}
+  .pr{grid-template-columns:1fr;border-bottom:0;border-top:1px solid var(--line);padding-top:30px}
+  .timeline{grid-template-columns:repeat(4,1fr)}
+  .prac{grid-template-columns:.8fr 1.2fr;gap:72px}
+  .book-grid{grid-template-columns:.9fr 1.1fr;gap:72px;align-items:start}
+  .side{position:sticky;top:120px}
+  .panel{padding:36px}
+  .sec{padding:120px 0}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="concept-bar">Concept demo built by Saripalli for agency partners. Lumiere is a fictional example clinic. No real treatments, prices, reviews, or results are claimed.</div>
-<header><div class="wrap nav">
-  <div class="logo">Lumiere<span>.</span> Skin Clinic</div>
-  <a class="book" href="#book">Book a consultation</a>
-</div></header>
+<a class="skip" href="#main">Skip to content</a>
 
-<div class="hero"><div class="wrap hero-grid">
-  <div>
-    <div class="eyebrow">Introductory consultation offer, example wording</div>
-    <h1>A calmer first step to healthier looking skin.</h1>
-    <p class="lede">This concept page matches an ad or social post offering an introductory consultation, then keeps the booking path short: what it is, who it suits, what happens next, and one clear form.</p>
-    <div class="badges">
-      <span class="badge">Qualified practitioner placeholder</span>
-      <span class="badge">Consultation first, no pressure</span>
-      <span class="badge">Clear pricing in clinic</span>
+<div class="concept-bar" role="note" aria-label="Concept demo notice">
+  <div class="wrap">
+    <span class="concept-pill">CONCEPT DEMO</span>
+    <p>Lumière is a fictional clinic, built by Saripalli to show agency partners a clinic page. No real treatments, prices, practitioners, reviews or results are claimed. The phone number is a fictional 555 number and the booking form does not send.</p>
+    <a class="back" href="index.html">Back to the proof page</a>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Lumière Skin Clinic, concept"><b>Lumière</b><small>Skin Clinic</small></a>
+    <nav class="links" aria-label="Primary">
+      <a href="#consultation">Consultation</a>
+      <a href="#approach">Approach</a>
+      <a href="#visit">Your visit</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn" href="#book"><span class="short">Book</span><span class="long">Book a consultation</span></a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Introductory consultation</span>
+      <h1 id="hero-title">Your skin, <em>understood</em> first.</h1>
+      <p class="hero-sub">A calm, unhurried first visit with an experienced practitioner. Honest advice, clear pricing, and no pressure to book anything at all.</p>
+      <div class="hero-ctas">
+        <a class="btn" href="#book">Book a consultation
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <a class="btn line" href="#visit">How a visit works</a>
+      </div>
+      <ul class="assure">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg><span>Every plan starts with a consultation, including honest advice when something is not right for you.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg><span>Options, downtime and pricing explained in plain language before anything is booked.</span></li>
+      </ul>
+    </div>
+    <div class="art" role="img" aria-label="Abstract placeholder where clinic photography would go">
+      <div class="art-card"><span class="eyebrow">Example offer</span><b>Introductory consultation</b><span>Price shown at booking, placeholder</span></div>
+      <span class="art-tag">PHOTOGRAPHY PLACEHOLDER</span>
     </div>
   </div>
-  <form class="form-card" id="book" action="#" method="get" aria-label="Concept booking form">
-    <h2>Request a consultation</h2>
-    <p>Short form, instant alert to the clinic in a live build, confirmation message to the client.</p>
-    <label for="name">Name</label>
-    <input id="name" name="name" autocomplete="name" placeholder="Your name">
-    <label for="contact">Phone or email</label>
-    <input id="contact" name="contact" autocomplete="email" placeholder="Best way to reach you">
-    <label for="interest">I am interested in</label>
-    <select id="interest" name="interest">
-      <option>Introductory consultation</option><option>Skin health assessment</option><option>Facial treatment enquiry</option><option>Not sure, please advise</option>
-    </select>
-    <button class="btn" type="submit">Request my consultation</button>
-    <p class="fine">Concept form only. Nothing is sent from this demo page.</p>
-  </form>
-</div></div>
+</section>
 
-<main class="wrap">
-  <section>
-    <h2 class="sec">Why people book</h2>
-    <p class="sub">Trust sections answer the quiet questions before a first visit, without medical claims or before and after promises.</p>
-    <div class="grid">
-      <article class="card"><div class="icon">01</div><h3>Consultation first</h3><p>Every plan starts with an assessment and honest advice, including when treatment is not suitable.</p></article>
-      <article class="card"><div class="icon">02</div><h3>Clear next steps</h3><p>Options, downtime, and pricing explained in plain language before any booking is confirmed.</p></article>
-      <article class="card"><div class="icon">03</div><h3>Aftercare included</h3><p>Written aftercare and a follow-up check, so clients never feel left on their own.</p></article>
+<section class="offer" id="consultation" aria-labelledby="offer-title">
+  <div class="wrap offer-grid">
+    <div>
+      <span class="eyebrow">The consultation</span>
+      <h2 id="offer-title" style="margin-top:14px">One offer. Said <em>clearly.</em></h2>
+      <p style="margin-top:16px;color:var(--muted)">This block repeats the exact offer from the ad or social post, so a visitor knows in one glance they are in the right place.</p>
     </div>
-  </section>
+    <ul class="offer-list" aria-label="Example offer details">
+      <li><span>Length</span><p><b>Around 45 minutes</b>, one to one, example timing</p></li>
+      <li><span>Includes</span><p><b>Skin assessment and conversation</b> about goals, history and lifestyle</p></li>
+      <li><span>You leave with</span><p><b>A written plan</b> of options, so you can decide at home</p></li>
+      <li><span>Price</span><p><span class="ph">placeholder, set by the clinic</span></p></li>
+      <li><span>Obligation</span><p><b>None.</b> Booking treatment is always a separate decision</p></li>
+    </ul>
+  </div>
+</section>
 
-  <section>
-    <h2 class="sec">How booking works</h2>
-    <p class="sub">Three steps, matched to the offer in the ad so visitors never wonder if they landed in the right place.</p>
-    <div class="steps">
-      <article class="card"><h3>1. Send the short form</h3><p>Name, contact, and interest only. No long intake form before trust exists.</p></article>
-      <article class="card"><h3>2. Clinic confirms</h3><p>Instant lead alert in a live build, so the clinic can reply while interest is warm.</p></article>
-      <article class="card"><h3>3. Attend consultation</h3><p>Assessment, options, and pricing in person. No obligation to proceed.</p></article>
+<section class="sec" id="approach" aria-labelledby="ap-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Our approach</span>
+      <h2 id="ap-title">Quiet answers to the <em>quiet</em> questions.</h2>
+      <p>First time clinic visitors worry about pressure, cost and being judged. These sections answer that, without a single medical claim.</p>
     </div>
-  </section>
-
-  <section>
-    <div class="note"><strong>Compliance note for live builds:</strong> clinic pages need care with health claims, imagery, and local advertising rules. In a real project, copy is checked with the clinic and kept to honest, supportable wording. This concept makes no treatment claims.</div>
-  </section>
-
-  <section>
-    <div class="cta">
-      <div><h2>Start with a consultation</h2><p>Short form, friendly confirmation, no pressure to book treatment.</p></div>
-      <a href="#book">Request a consultation</a>
+    <div class="principles">
+      <div class="pr"><span class="num">i.</span><div><h3>Consultation first</h3><p>Nothing is recommended before you have been listened to. If something is not suitable, you will hear that too.</p></div></div>
+      <div class="pr"><span class="num">ii.</span><div><h3>Plain language</h3><p>Options, downtime and cost explained simply, and written down so nothing is lost after you leave.</p></div></div>
+      <div class="pr"><span class="num">iii.</span><div><h3>Aftercare included</h3><p>Written aftercare and a follow up check, so no client ever feels left on their own.</p></div></div>
     </div>
-  </section>
+  </div>
+</section>
+
+<section class="sec visit" id="visit" aria-labelledby="visit-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Your visit</span>
+      <h2 id="visit-title">What happens, <em>step by step.</em></h2>
+      <p>Knowing the shape of the visit removes most of the nerves. Example timings.</p>
+    </div>
+    <ol class="timeline">
+      <li class="tl"><span class="when">On arrival</span><h3>A calm welcome</h3><p>A short form, a glass of water, and no waiting room rush.</p></li>
+      <li class="tl"><span class="when">First 15 minutes</span><h3>Conversation</h3><p>Your goals, routine and history, at your pace.</p></li>
+      <li class="tl"><span class="when">Next 20 minutes</span><h3>Assessment</h3><p>A careful look, with every step explained as it happens.</p></li>
+      <li class="tl"><span class="when">Before you leave</span><h3>Your plan</h3><p>Options and pricing in writing. Decide at home, or not at all.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="prac-title">
+  <div class="wrap prac">
+    <div class="portrait" role="img" aria-label="Placeholder for a practitioner portrait"><span>PORTRAIT PLACEHOLDER</span></div>
+    <div>
+      <span class="eyebrow">Who you will see</span>
+      <h2 id="prac-title" style="font-size:clamp(40px,9vw,60px);margin-top:14px">A qualified practitioner, <em>named</em> here.</h2>
+      <p style="margin-top:16px;color:var(--muted);max-width:30rem">In a live build this is a real person with real, checkable credentials. In this concept every detail is a placeholder.</p>
+      <ul class="creds" aria-label="Credential placeholders">
+        <li>Name and role <span class="ph">placeholder</span></li>
+        <li>Professional registration <span class="ph">body and number</span></li>
+        <li>Qualifications <span class="ph">placeholder</span></li>
+        <li>Clinic address and parking <span class="ph">placeholder</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec book" id="book" aria-labelledby="book-title">
+  <div class="wrap book-grid">
+    <div class="side">
+      <span class="eyebrow">Book</span>
+      <h2 id="book-title">Request your <em>consultation.</em></h2>
+      <p>A short form, before trust exists, beats a long intake form every time. The details come later, in person.</p>
+      <ol class="steps">
+        <li><span><b>Choose a time that suits you</b>Example slots, shown in the clinic's time zone.</span></li>
+        <li><span><b>The clinic confirms</b>In a live build the clinic gets an instant alert and replies while interest is warm.</span></li>
+        <li><span><b>Attend, ask anything</b>No obligation to proceed with any treatment.</span></li>
+      </ol>
+    </div>
+
+    <form class="panel" data-concept aria-labelledby="form-title" novalidate>
+      <h3 id="form-title">Choose a time</h3>
+      <p class="sub">Example availability for this concept.</p>
+      <fieldset>
+        <legend>Day</legend>
+        <div class="days">
+          <label class="opt"><input type="radio" name="day" value="tue" checked><span>Tue<small>example</small></span></label>
+          <label class="opt"><input type="radio" name="day" value="wed"><span>Wed<small>example</small></span></label>
+          <label class="opt"><input type="radio" name="day" value="thu"><span>Thu<small>example</small></span></label>
+          <label class="opt"><input type="radio" name="day" value="sat"><span>Sat<small>example</small></span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Time</legend>
+        <div class="times">
+          <label class="opt"><input type="radio" name="time" value="1000"><span>10:00</span></label>
+          <label class="opt"><input type="radio" name="time" value="1330" checked><span>13:30</span></label>
+          <label class="opt"><input type="radio" name="time" value="1615"><span>16:15</span></label>
+        </div>
+      </fieldset>
+      <div class="two">
+        <div class="f"><label class="lbl" for="c-name">Name</label><input id="c-name" type="text" autocomplete="name" placeholder="Your name"></div>
+        <div class="f"><label class="lbl" for="c-contact">Phone or email</label><input id="c-contact" type="text" autocomplete="email" placeholder="How should we reply?"></div>
+      </div>
+      <div class="f"><label class="lbl" for="c-int">I would like to talk about</label>
+        <select id="c-int"><option>Introductory consultation</option><option>Skin health assessment</option><option>Not sure yet, please advise</option></select></div>
+      <button class="btn submit" type="submit">Request my consultation</button>
+      <p class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span>Concept form. Nothing is sent from this demo page and no data is stored.</span></p>
+      <p class="status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="never-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Our promise</span>
+      <h2 id="never-title">What we will <em>never</em> do.</h2>
+    </div>
+    <div class="never">
+      <div class="nv"><h3>Promise results</h3><p>No guarantees, no before and after claims. Every person is different, and the page says so.</p></div>
+      <div class="nv"><h3>Push a package</h3><p>The consultation is not a sales pitch. You can leave with a plan and book nothing.</p></div>
+      <div class="nv"><h3>Hide the price</h3><p>Costs are explained before any booking is confirmed, in writing.</p></div>
+    </div>
+    <p class="compliance"><b style="color:var(--cocoa)">Note for live builds:</b> clinic pages need care with health claims, imagery and local advertising rules. In a real project, copy is checked with the clinic and kept to honest, supportable wording. This concept makes no treatment claims.</p>
+  </div>
+</section>
+
+<section class="sec" id="faq" aria-labelledby="faq-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Questions</span><h2 id="faq-title">Before you <em>book.</em></h2></div>
+    <div class="faq">
+      <details><summary>Do I have to book a treatment after the consultation?<i aria-hidden="true"></i></summary><p class="a">Example answer. No. The consultation stands on its own, and you leave with a written plan to consider at home.</p></details>
+      <details><summary>How much does the consultation cost?<i aria-hidden="true"></i></summary><p class="a">Example answer. A live build shows the clinic's real price here, and whether it is redeemable against later treatment.</p></details>
+      <details><summary>Can I bring someone with me?<i aria-hidden="true"></i></summary><p class="a">Example answer. Of course. Many first time visitors do.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final" aria-labelledby="final-title">
+  <div class="wrap">
+    <span class="eyebrow">Begin gently</span>
+    <h2 id="final-title">Start with a <em>conversation.</em></h2>
+    <p>Short form, friendly confirmation, and no pressure to book treatment.</p>
+    <a class="btn" href="#book">Book a consultation</a>
+  </div>
+</section>
 </main>
 
-<footer><div class="wrap">Concept demo by Saripalli, white-label overflow builds for agencies. <a href="index.html">Back to partner proof page</a></div></footer>
+<footer>
+  <div class="wrap">
+    <p>Concept demo by Saripalli, white-label overflow builds for agencies. Lumière Skin Clinic, its practitioner, slots, offer and phone number are fictional. No real treatments, reviews or results are claimed.</p>
+    <p>Phone, fictional: <a href="tel:+15550100186">(555) 010-0186</a></p>
+    <p><a href="index.html">Back to the proof page</a></p>
+  </div>
+</footer>
 
-<nav class="sticky" aria-label="Mobile actions">
-  <a class="a" href="#book">Book consultation</a>
-  <a class="b" href="tel:+15550000000">Tap to call</a>
+<nav class="actionbar" aria-label="Quick actions">
+  <a class="a1" href="#book">Book consultation</a>
+  <a class="a2" href="tel:+15550100186" aria-label="Call the fictional clinic number, 555 010 0186"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call</a>
 </nav>
+
+<script>
+(function(){
+  document.documentElement.classList.remove('no-js');
+  document.querySelectorAll('form[data-concept]').forEach(function(f){
+    f.addEventListener('submit',function(e){e.preventDefault();
+      f.querySelector('.status').textContent='Concept only: nothing was sent. In a live build the clinic is alerted and you get a confirmation message.';});
+  });
+})();
+</script>
 </body>
 </html>
