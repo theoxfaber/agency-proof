@@ -1,6 +1,6 @@
 # Saripalli: white-label overflow builds for agencies
 
-One page partner sheet. Proof page and concept demos: [proof link placeholder]
+One page partner sheet. Proof page and concept demos: https://theoxfaber.github.io/agency-proof/
 
 I help small US and UK agencies, and complementary partners such as SEO, ads, branding, copy, and GoHighLevel operators, clear website and landing page overflow without hiring. You keep the client, the margin, and the credit.
 
