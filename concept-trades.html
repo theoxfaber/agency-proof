@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northline Plumbing and Heating | Concept demo</title>
+<meta name="description" content="Labelled concept demo of a plumbing and HVAC landing page. Not a real business.">
+<style>
+:root{--ink:#0c1b2a;--muted:#475467;--line:#dbe4ee;--blue:#0b4a8f;--blue2:#175cd3;--orange:#dc6803;--bg:#f6f9fc;--radius:16px}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;padding-bottom:76px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+.concept-bar{background:#fffaeb;color:#93370d;border-bottom:1px solid #fedf89;text-align:center;font-weight:700;font-size:13.5px;padding:9px 16px}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:15px 0}
+.logo{font-weight:900;letter-spacing:-.02em;font-size:20px}.logo span{color:var(--orange)}
+.call{font-weight:800;color:var(--blue);text-decoration:none;white-space:nowrap}
+.hero{background:linear-gradient(135deg,#082f57,#0b4a8f 55%,#175cd3);color:#fff;padding:56px 0 64px}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:999px;font-weight:700;font-size:13px;margin-bottom:16px}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.08;letter-spacing:-.03em;margin:0 0 14px;max-width:680px}
+.lede{color:#d6e4f5;font-size:18px;max-width:620px;margin:0 0 24px}
+.hero-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:32px;align-items:start}
+.badges{display:flex;flex-wrap:wrap;gap:10px}.badge{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:7px 13px;font-size:13.5px;font-weight:700}
+.form-card{background:#fff;color:var(--ink);border-radius:var(--radius);padding:24px;box-shadow:0 20px 44px rgba(4,32,61,.28)}
+.form-card h2{margin:0 0 6px;font-size:21px;letter-spacing:-.02em}.form-card p{margin:0 0 16px;color:var(--muted);font-size:14.5px}
+label{display:block;font-weight:700;font-size:13.5px;margin:0 0 6px}
+input,select{width:100%;padding:13px 14px;border:1px solid #cfd8e3;border-radius:10px;font:inherit;margin-bottom:14px;background:#fff}
+.btn{display:block;width:100%;text-align:center;background:var(--orange);color:#fff;border:0;padding:15px 20px;border-radius:999px;font-weight:800;font-size:16px;cursor:pointer}
+.fine{font-size:12.5px;color:var(--muted);text-align:center;margin:10px 0 0}
+section{padding:44px 0}h2.sec{font-size:clamp(24px,3.4vw,34px);letter-spacing:-.02em;margin:0 0 8px}.sub{color:var(--muted);max-width:680px;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.card h3{margin:0 0 8px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:14.5px}
+.icon{width:42px;height:42px;border-radius:12px;background:#eff4ff;color:var(--blue);display:flex;align-items:center;justify-content:center;font-weight:900;margin-bottom:14px}
+.stars{color:#f79009;letter-spacing:2px;margin-bottom:10px}
+.areas{display:flex;flex-wrap:wrap;gap:10px}.area{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:600;font-size:14px;color:var(--muted)}
+.cta{background:#082f57;color:#fff;border-radius:20px;padding:34px;display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.cta h2{margin:0 0 8px;letter-spacing:-.02em}.cta p{margin:0;color:#c7d9ee}
+.cta a{background:#fff;color:var(--blue);font-weight:800;padding:14px 22px;border-radius:999px;text-decoration:none;white-space:nowrap}
+footer{padding:28px 0 40px;color:var(--muted);font-size:13.5px;border-top:1px solid var(--line);background:#fff}
+.sticky-call{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 16px;display:none;gap:10px;z-index:20}
+.sticky-call a{flex:1;text-align:center;padding:14px;border-radius:999px;font-weight:800;text-decoration:none}
+.sticky-call .a{background:var(--orange);color:#fff}.sticky-call .b{border:1px solid var(--line);color:var(--ink)}
+@media(max-width:860px){.hero-grid,.grid{grid-template-columns:1fr}.sticky-call{display:flex}.call{display:none}}
+</style>
+</head>
+<body>
+<div class="concept-bar">Concept demo built by Saripalli for agency partners. Northline is a fictional example business. No real reviews, prices, or results are claimed.</div>
+<header><div class="wrap nav">
+  <div class="logo">Northline<span>.</span> Plumbing and Heating</div>
+  <a class="call" href="tel:+15550000000">Call (555) 000-0000</a>
+</div></header>
+
+<div class="hero"><div class="wrap hero-grid">
+  <div>
+    <div class="eyebrow">Same-week appointments in the example service area</div>
+    <h1>Plumbing and heating help without the runaround.</h1>
+    <p class="lede">Clear pricing before work starts, tidy engineers, and a quote form that takes under a minute. This page shows how a trades client page can turn mobile visitors into calls.</p>
+    <div class="badges">
+      <span class="badge">Licensed and insured placeholder</span>
+      <span class="badge">Upfront pricing</span>
+      <span class="badge">Tap to call on mobile</span>
+    </div>
+  </div>
+  <form class="form-card" action="#" method="get" aria-label="Concept quote form">
+    <h2>Get a fast quote</h2>
+    <p>Three fields only. In a live build this sends an instant alert to the business by email and text.</p>
+    <label for="name">Name</label>
+    <input id="name" name="name" autocomplete="name" placeholder="Your name">
+    <label for="phone">Phone</label>
+    <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Best number to reach you">
+    <label for="job">What do you need?</label>
+    <select id="job" name="job">
+      <option>Leak or repair</option><option>Water heater</option><option>Furnace or heating</option><option>Drain cleaning</option><option>Something else</option>
+    </select>
+    <button class="btn" type="submit">Request my quote</button>
+    <p class="fine">Concept form only. Nothing is sent from this demo page.</p>
+  </form>
+</div></div>
+
+<main class="wrap">
+  <section>
+    <h2 class="sec">Popular services</h2>
+    <p class="sub">Service cards keep the page scannable on a phone, where most urgent searches happen.</p>
+    <div class="grid">
+      <article class="card"><div class="icon">01</div><h3>Leaks and repairs</h3><p>Fast diagnosis, clear options, and pricing agreed before any work begins.</p></article>
+      <article class="card"><div class="icon">02</div><h3>Water heaters</h3><p>Repair or replacement guidance sized to the home, not the sales target.</p></article>
+      <article class="card"><div class="icon">03</div><h3>Heating service</h3><p>Seasonal checks and repairs with honest advice on repair versus replace.</p></article>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec">Review section layout</h2>
+    <p class="sub">Placeholder cards showing where real, permissioned reviews would sit in a live build. These are not customer testimonials.</p>
+    <div class="grid">
+      <article class="card"><div class="stars">★★★★★</div><p>Concept placeholder. A real review about clear pricing and tidy work would appear here.</p><p style="margin-top:12px"><strong>Example reviewer</strong><br>Concept only</p></article>
+      <article class="card"><div class="stars">★★★★★</div><p>Concept placeholder. A real review about fast response time would appear here.</p><p style="margin-top:12px"><strong>Example reviewer</strong><br>Concept only</p></article>
+      <article class="card"><div class="stars">★★★★★</div><p>Concept placeholder. A real review about a heating repair would appear here.</p><p style="margin-top:12px"><strong>Example reviewer</strong><br>Concept only</p></article>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec">Example service area</h2>
+    <p class="sub">In a live build, towns are matched to the areas the business actually covers, with a map and directions link.</p>
+    <div class="areas"><span class="area">Example Town</span><span class="area">North Example</span><span class="area">Example Heights</span><span class="area">Example Falls</span><span class="area">Example Junction</span></div>
+  </section>
+
+  <section>
+    <div class="cta">
+      <div><h2>Need help today?</h2><p>One tap to call, or send the 3-field form and get a callback.</p></div>
+      <a href="tel:+15550000000">Call (555) 000-0000</a>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">Concept demo by Saripalli, white-label overflow builds for agencies. <a href="index.html">Back to partner proof page</a></div></footer>
+
+<nav class="sticky-call" aria-label="Mobile actions">
+  <a class="a" href="tel:+15550000000">Tap to call</a>
+  <a class="b" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Get a quote</a>
+</nav>
+</body>
+</html>

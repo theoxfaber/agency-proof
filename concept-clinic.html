@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumiere Skin Clinic | Concept demo</title>
+<meta name="description" content="Labelled concept demo of a med spa and clinic landing page. Not a real business.">
+<style>
+:root{--ink:#2a1a3a;--muted:#655a75;--line:#e9e2f2;--violet:#6941c6;--violet2:#53389e;--soft:#f4f0ff;--gold:#b54708;--radius:18px}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fbf9ff;line-height:1.55;padding-bottom:76px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+.concept-bar{background:#fffaeb;color:#93370d;border-bottom:1px solid #fedf89;text-align:center;font-weight:700;font-size:13.5px;padding:9px 16px}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:15px 0}
+.logo{font-weight:900;letter-spacing:-.02em;font-size:20px}.logo span{color:var(--violet)}
+.book{font-weight:800;color:var(--violet);text-decoration:none;white-space:nowrap}
+.hero{background:linear-gradient(135deg,#3b2570,#6941c6 58%,#9e77ed);color:#fff;padding:56px 0 64px}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:999px;font-weight:700;font-size:13px;margin-bottom:16px}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.08;letter-spacing:-.03em;margin:0 0 14px;max-width:660px}
+.lede{color:#e9e2ff;font-size:18px;max-width:600px;margin:0 0 24px}
+.hero-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:32px;align-items:start}
+.badges{display:flex;flex-wrap:wrap;gap:10px}.badge{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:7px 13px;font-size:13.5px;font-weight:700}
+.form-card{background:#fff;color:var(--ink);border-radius:var(--radius);padding:24px;box-shadow:0 20px 44px rgba(43,20,90,.3)}
+.form-card h2{margin:0 0 6px;font-size:21px;letter-spacing:-.02em}.form-card p{margin:0 0 16px;color:var(--muted);font-size:14.5px}
+label{display:block;font-weight:700;font-size:13.5px;margin:0 0 6px}
+input,select{width:100%;padding:13px 14px;border:1px solid #d8cfee;border-radius:10px;font:inherit;margin-bottom:14px;background:#fff}
+.btn{display:block;width:100%;text-align:center;background:var(--violet);color:#fff;border:0;padding:15px 20px;border-radius:999px;font-weight:800;font-size:16px;cursor:pointer}
+.btn:hover{background:var(--violet2)}
+.fine{font-size:12.5px;color:var(--muted);text-align:center;margin:10px 0 0}
+section{padding:44px 0}h2.sec{font-size:clamp(24px,3.4vw,34px);letter-spacing:-.02em;margin:0 0 8px}.sub{color:var(--muted);max-width:680px;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.card h3{margin:0 0 8px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:14.5px}
+.icon{width:42px;height:42px;border-radius:50%;background:var(--soft);color:var(--violet2);display:flex;align-items:center;justify-content:center;font-weight:900;margin-bottom:14px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.note{background:var(--soft);border:1px solid #d8cfee;border-radius:var(--radius);padding:22px 24px;color:#42307a}
+.cta{background:#3b2570;color:#fff;border-radius:20px;padding:34px;display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.cta h2{margin:0 0 8px;letter-spacing:-.02em}.cta p{margin:0;color:#d9cffb}
+.cta a{background:#fff;color:var(--violet2);font-weight:800;padding:14px 22px;border-radius:999px;text-decoration:none;white-space:nowrap}
+footer{padding:28px 0 40px;color:var(--muted);font-size:13.5px;border-top:1px solid var(--line);background:#fff}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 16px;display:none;gap:10px;z-index:20}
+.sticky a{flex:1;text-align:center;padding:14px;border-radius:999px;font-weight:800;text-decoration:none}
+.sticky .a{background:var(--violet);color:#fff}.sticky .b{border:1px solid var(--line);color:var(--ink)}
+@media(max-width:860px){.hero-grid,.grid,.steps{grid-template-columns:1fr}.sticky{display:flex}.book{display:none}}
+</style>
+</head>
+<body>
+<div class="concept-bar">Concept demo built by Saripalli for agency partners. Lumiere is a fictional example clinic. No real treatments, prices, reviews, or results are claimed.</div>
+<header><div class="wrap nav">
+  <div class="logo">Lumiere<span>.</span> Skin Clinic</div>
+  <a class="book" href="#book">Book a consultation</a>
+</div></header>
+
+<div class="hero"><div class="wrap hero-grid">
+  <div>
+    <div class="eyebrow">Introductory consultation offer, example wording</div>
+    <h1>A calmer first step to healthier looking skin.</h1>
+    <p class="lede">This concept page matches an ad or social post offering an introductory consultation, then keeps the booking path short: what it is, who it suits, what happens next, and one clear form.</p>
+    <div class="badges">
+      <span class="badge">Qualified practitioner placeholder</span>
+      <span class="badge">Consultation first, no pressure</span>
+      <span class="badge">Clear pricing in clinic</span>
+    </div>
+  </div>
+  <form class="form-card" id="book" action="#" method="get" aria-label="Concept booking form">
+    <h2>Request a consultation</h2>
+    <p>Short form, instant alert to the clinic in a live build, confirmation message to the client.</p>
+    <label for="name">Name</label>
+    <input id="name" name="name" autocomplete="name" placeholder="Your name">
+    <label for="contact">Phone or email</label>
+    <input id="contact" name="contact" autocomplete="email" placeholder="Best way to reach you">
+    <label for="interest">I am interested in</label>
+    <select id="interest" name="interest">
+      <option>Introductory consultation</option><option>Skin health assessment</option><option>Facial treatment enquiry</option><option>Not sure, please advise</option>
+    </select>
+    <button class="btn" type="submit">Request my consultation</button>
+    <p class="fine">Concept form only. Nothing is sent from this demo page.</p>
+  </form>
+</div></div>
+
+<main class="wrap">
+  <section>
+    <h2 class="sec">Why people book</h2>
+    <p class="sub">Trust sections answer the quiet questions before a first visit, without medical claims or before and after promises.</p>
+    <div class="grid">
+      <article class="card"><div class="icon">01</div><h3>Consultation first</h3><p>Every plan starts with an assessment and honest advice, including when treatment is not suitable.</p></article>
+      <article class="card"><div class="icon">02</div><h3>Clear next steps</h3><p>Options, downtime, and pricing explained in plain language before any booking is confirmed.</p></article>
+      <article class="card"><div class="icon">03</div><h3>Aftercare included</h3><p>Written aftercare and a follow-up check, so clients never feel left on their own.</p></article>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec">How booking works</h2>
+    <p class="sub">Three steps, matched to the offer in the ad so visitors never wonder if they landed in the right place.</p>
+    <div class="steps">
+      <article class="card"><h3>1. Send the short form</h3><p>Name, contact, and interest only. No long intake form before trust exists.</p></article>
+      <article class="card"><h3>2. Clinic confirms</h3><p>Instant lead alert in a live build, so the clinic can reply while interest is warm.</p></article>
+      <article class="card"><h3>3. Attend consultation</h3><p>Assessment, options, and pricing in person. No obligation to proceed.</p></article>
+    </div>
+  </section>
+
+  <section>
+    <div class="note"><strong>Compliance note for live builds:</strong> clinic pages need care with health claims, imagery, and local advertising rules. In a real project, copy is checked with the clinic and kept to honest, supportable wording. This concept makes no treatment claims.</div>
+  </section>
+
+  <section>
+    <div class="cta">
+      <div><h2>Start with a consultation</h2><p>Short form, friendly confirmation, no pressure to book treatment.</p></div>
+      <a href="#book">Request a consultation</a>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">Concept demo by Saripalli, white-label overflow builds for agencies. <a href="index.html">Back to partner proof page</a></div></footer>
+
+<nav class="sticky" aria-label="Mobile actions">
+  <a class="a" href="#book">Book consultation</a>
+  <a class="b" href="tel:+15550000000">Tap to call</a>
+</nav>
+</body>
+</html>
