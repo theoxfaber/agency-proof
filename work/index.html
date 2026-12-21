@@ -157,6 +157,7 @@ h1 em{display:block}
 @keyframes fixin{from{opacity:0;filter:blur(6px);transform:translateY(.4em)}to{opacity:1;filter:none;transform:none}}
 .bad h3.swap .g{font-family:var(--display);font-weight:800;letter-spacing:-.04em;color:#111;font-size:1.12em;line-height:1}
 .bad h3.swap .g i{font-style:normal;color:#e8590c}
+.bad p.swap .g{font-family:var(--sans);color:#55524c}
 .bad-call.fixed{transform:none;background:#ff8a3d;border-color:transparent;color:#1a0d05;border-radius:99em;font-family:var(--sans);font-weight:600;transition:all .5s var(--ease)}
 .bad-call.fixed .g{display:inline}
 .bad-img.fixed{border:1px solid #e6e1d6;background:#fff;border-radius:1em;box-shadow:0 1em 2em -1.2em rgba(0,0,0,.25);place-items:stretch;padding:1.1em;text-align:left;transition:all .5s var(--ease)}
@@ -213,6 +214,7 @@ h1 em{display:block}
   .good-field{height:2em}
   .bad-revs,.good-revs{grid-template-columns:1fr;padding:0 1.4em}
   .bad-rev:nth-child(n+2),.good-rev:nth-child(n+2){display:none}
+  .good-revs{display:none}
   .good-card{padding:1em}
   .good-field:nth-of-type(2){display:none}
   .bad-foot,.good-foot{padding:.9em 1.4em}
@@ -445,7 +447,7 @@ footer a{text-decoration-color:rgba(18,18,18,.3)}
                 <div class="bad-hero">
                   <div>
                     <h3 class="swap"><span class="b">Lorem ipsum dolor sit amet consectetur</span><span class="g">Power out? <i>Sorted today.</i></span></h3>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. We are your trusted partner for all your needs since 2009 2011.</p>
+                    <p class="swap swap-0"><span class="b">Lorem ipsum dolor sit amet, consectetur adipiscing elit. We are your trusted partner for all your needs since 2009 2011.</span><span class="g">Licensed electricians, a fixed price before we start, and we tidy up after.</span></p>
                     <span class="bad-btn">Button</span><span class="bad-btn">Learn More</span>
                   </div>
                   <div class="bad-img swap"><div class="b"><span>&#9634;</span>hero-final-v2-USE-THIS.jpg<br>(image not found)</div><div class="g qcard"><small>Next free slot</small><strong>Today, 2:30 PM</strong><em>What's the problem?</em><em>Your phone number</em><b>Get my price</b></div></div>
@@ -777,7 +779,7 @@ footer a{text-decoration-color:rgba(18,18,18,.3)}
     var idle = now - lastMove > 1600;
     if (!idle && full < .02 && mode === 'auto'){ pos = { x: tx*W, y: ty*H, r: wander.r }; }
 
-    if (fixed !== lastFixed){ lastFixed = fixed; targets.forEach(function(t, j){ t.classList.toggle('fixed', j < fixed); }); measure(); }
+    if (fixed !== lastFixed){ lastFixed = fixed; targets.forEach(function(t, j){ t.classList.toggle('fixed', j < fixed); view.querySelectorAll('.swap-' + j).forEach(function(x){ x.classList.toggle('fixed', j < fixed); }); }); measure(); }
     var sm = reduce ? 1 : .16;
     lx = lerp(lx, pos.x, sm); ly = lerp(ly, pos.y, sm); lr = lerp(lr, pos.r, sm);
     var reveal = (mode === 'auto' && p >= T0 && full <= 0 && idle) ? 0 : lr;
