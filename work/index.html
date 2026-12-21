@@ -202,7 +202,7 @@ h1 em{display:block}
 .good-foot span:last-child{margin-left:auto}
 
 @container (max-width:560px){
-  .m{font-size:3cqi}
+  .m{font-size:2.65cqi}
   .bad-hero p,.good-hero p,.good-kicker{display:none}
   .bad-links,.good-links{display:none}
   .bad-nav,.good-nav{padding:1.1em 1.4em;gap:1em}
@@ -482,7 +482,7 @@ footer a{text-decoration-color:rgba(18,18,18,.3)}
                 </div>
                 <div class="good-foot"><span>Services</span><span>Service area</span><span>Privacy</span><span>Concept, fictional business</span></div>
               </div>
-              <div class="lens" id="lens" aria-hidden="true"><span class="lens-tag">Fixed</span></div>
+              <div class="lens" id="lens" aria-hidden="true"><span class="lens-tag" id="lenstag">After</span></div>
               <div class="stamp" id="stamp" aria-hidden="true">All fixed &middot; 48h &middot; $99</div>
               <div class="progress-pill" id="pill" aria-hidden="true"><i></i><span>0 of 4 fixed</span></div>
             </div>
@@ -709,6 +709,7 @@ footer a{text-decoration-color:rgba(18,18,18,.3)}
   var view = document.getElementById('view');
   var after = document.getElementById('after');
   var lens = document.getElementById('lens');
+  var lenstag = document.getElementById('lenstag');
   var stamp = document.getElementById('stamp');
   var pill = document.getElementById('pill').querySelector('span');
   var rig = document.getElementById('rig');
@@ -719,7 +720,7 @@ footer a{text-decoration-color:rgba(18,18,18,.3)}
   var targets = ['.bad h3', '.bad-call', '.bad-img', '.bad-revs'].map(function(q){ return view.querySelector(q); });
   var tags = targets.map(function(){ var t = document.createElement('span'); t.className = 'patch-tag'; t.setAttribute('aria-hidden','true'); t.textContent = 'Fixed'; view.appendChild(t); return t; });
   var mode = 'auto', visible = true;
-  var W = 0, H = 0, spots = [], lastFixed = -1;
+  var W = 0, H = 0, spots = [], lastFixed = -1, rr = 0;
   var tx = .5, ty = .5, lastMove = -1e9, lx = 0, ly = 0, lr = 0, tiltX = 0, tiltY = 0, mx = 0, my = 0;
 
   function measure(){
@@ -779,8 +780,10 @@ footer a{text-decoration-color:rgba(18,18,18,.3)}
     if (fixed !== lastFixed){ lastFixed = fixed; targets.forEach(function(t, j){ t.classList.toggle('fixed', j < fixed); }); measure(); }
     var sm = reduce ? 1 : .16;
     lx = lerp(lx, pos.x, sm); ly = lerp(ly, pos.y, sm); lr = lerp(lr, pos.r, sm);
+    var reveal = (mode === 'auto' && p >= T0 && full <= 0 && idle) ? 0 : lr;
+    rr = lerp(rr, reveal, sm);
     var layers = [];
-    if (lr > .5) layers.push(circle(lr, lx, ly));
+    if (rr > .5) layers.push(circle(rr, lx, ly));
     spots.forEach(function(s, j){
       var tg = tags[j];
       var on = j < fixed && full < .5;
@@ -796,6 +799,7 @@ footer a{text-decoration-color:rgba(18,18,18,.3)}
     lens.style.width = lens.style.height = (lr*2).toFixed(1) + 'px';
     lens.style.transform = 'translate(' + (lx - lr).toFixed(1) + 'px,' + (ly - lr).toFixed(1) + 'px)';
     lens.classList.toggle('full', full > .9 || mode === 'before');
+    lenstag.textContent = reveal ? 'After' : 'Fixing';
 
     lis.forEach(function(li, i){ li.classList.toggle('on', i < fixed); });
     pill.textContent = fixed + ' of 4 fixed';
