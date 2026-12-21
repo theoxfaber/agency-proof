@@ -131,7 +131,7 @@ h1 em{display:block}
 /* ---------- the mock site (fictional) ---------- */
 .m{position:absolute;inset:0;font-size:1.78cqi;line-height:1.35;overflow:hidden}
 /* BEFORE: the broken version */
-.bad{background:#fbfbfb;color:#333;font-family:"Times New Roman",Times,serif;filter:saturate(.2)}
+.bad{background:#fbfbfb;color:#333;font-family:"Times New Roman",Times,serif}
 .bad-nav{display:flex;align-items:center;gap:2.4em;padding:1.4em 2.6em;border-bottom:1px solid #ddd}
 .bad-logo{border:1px dashed #999;padding:.5em 1em;font-size:.85em;color:#888;letter-spacing:.06em}
 .bad-links{display:flex;gap:1.6em;color:#00e;text-decoration:underline;font-size:.95em}
@@ -148,6 +148,26 @@ h1 em{display:block}
 .bad-rev i{display:block;margin-top:.5em;font-size:.9em;color:#999}
 .bad-foot{position:absolute;left:0;right:0;bottom:0;padding:1.1em 2.6em;border-top:1px solid #ddd;display:flex;gap:1.8em;font-size:.85em;color:#00e;text-decoration:underline;background:#f4f4f4}
 .bad-foot span:last-child{margin-left:auto;color:#999;text-decoration:none}
+
+
+/* in-place fixes on the broken page */
+.swap .g{display:none}
+.swap.fixed .b{display:none}
+.swap.fixed .g{display:block;animation:fixin .6s var(--ease) both}
+@keyframes fixin{from{opacity:0;filter:blur(6px);transform:translateY(.4em)}to{opacity:1;filter:none;transform:none}}
+.bad h3.swap .g{font-family:var(--display);font-weight:800;letter-spacing:-.04em;color:#111;font-size:1.12em;line-height:1}
+.bad h3.swap .g i{font-style:normal;color:#e8590c}
+.bad-call.fixed{transform:none;background:#ff8a3d;border-color:transparent;color:#1a0d05;border-radius:99em;font-family:var(--sans);font-weight:600;transition:all .5s var(--ease)}
+.bad-call.fixed .g{display:inline}
+.bad-img.fixed{border:1px solid #e6e1d6;background:#fff;border-radius:1em;box-shadow:0 1em 2em -1.2em rgba(0,0,0,.25);place-items:stretch;padding:1.1em;text-align:left;transition:all .5s var(--ease)}
+.qcard{font-family:var(--sans);color:#111}
+.qcard small{display:block;font-size:.72em;color:#76706a}
+.qcard strong{display:block;font-family:var(--display);font-size:1.4em;letter-spacing:-.02em;margin:.2em 0 .6em}
+.qcard em{display:flex;align-items:center;height:2.2em;border:1px solid #e6e1d6;border-radius:.55em;padding:0 .7em;font-style:normal;font-size:.8em;color:#9a948a;margin-bottom:.45em;background:#faf8f4}
+.qcard b{display:grid;place-items:center;height:2.4em;border-radius:.55em;background:#111;color:#fff;font-size:.82em;font-weight:600}
+.bad-revs.fixed .bad-rev{border-color:#ece6da;border-radius:.8em;background:#fff;font-family:var(--sans);color:#36332e;transition:all .5s var(--ease)}
+.bad-revs .g s{display:block;text-decoration:none;color:#f59f00;letter-spacing:.12em;margin-bottom:.3em}
+@container (max-width:560px){ .qcard em:nth-of-type(2){display:none} .bad-img.fixed{padding:.8em} }
 
 /* AFTER: the fixed version */
 .good{background:#0f1a17;color:#eef3ef;font-family:var(--sans)}
@@ -421,19 +441,19 @@ footer a{text-decoration-color:rgba(18,18,18,.3)}
             <div class="view" id="view" role="img" aria-label="Example of a fictional electrician's website. The broken version has lorem ipsum text, grey placeholder buttons, a missing image and reviews from John Doe. The fixed version has a clear headline, a working call button, a quote form and a real reviews section.">
               <!-- BEFORE -->
               <div class="layer m bad" aria-hidden="true">
-                <div class="bad-nav"><span class="bad-logo">LOGO HERE</span><span class="bad-links"><span>Home</span><span>Servises</span><span>About</span><span>Contact</span></span><span class="bad-call">Button</span></div>
+                <div class="bad-nav"><span class="bad-logo">LOGO HERE</span><span class="bad-links"><span>Home</span><span>Servises</span><span>About</span><span>Contact</span></span><span class="bad-call swap"><span class="b">Button</span><span class="g">Call (555) 010-0199</span></span></div>
                 <div class="bad-hero">
                   <div>
-                    <h3>Lorem ipsum dolor sit amet consectetur</h3>
+                    <h3 class="swap"><span class="b">Lorem ipsum dolor sit amet consectetur</span><span class="g">Power out? <i>Sorted today.</i></span></h3>
                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. We are your trusted partner for all your needs since 2009 2011.</p>
                     <span class="bad-btn">Button</span><span class="bad-btn">Learn More</span>
                   </div>
-                  <div class="bad-img"><div><span>&#9634;</span>hero-final-v2-USE-THIS.jpg<br>(image not found)</div></div>
+                  <div class="bad-img swap"><div class="b"><span>&#9634;</span>hero-final-v2-USE-THIS.jpg<br>(image not found)</div><div class="g qcard"><small>Next free slot</small><strong>Today, 2:30 PM</strong><em>What's the problem?</em><em>Your phone number</em><b>Get my price</b></div></div>
                 </div>
-                <div class="bad-revs">
-                  <div class="bad-rev">"Great service!!" <i>John Doe, CEO</i></div>
-                  <div class="bad-rev">"Lorem ipsum dolor sit amet." <i>Jane Doe, CEO</i></div>
-                  <div class="bad-rev">"Great service!!" <i>John Doe, CEO</i></div>
+                <div class="bad-revs swap">
+                  <div class="bad-rev"><span class="b">"Great service!!" <i>John Doe, CEO</i></span><span class="g"><s>&#9733;&#9733;&#9733;&#9733;&#9733;</s>Your real Google reviews, pulled in live.</span></div>
+                  <div class="bad-rev"><span class="b">"Lorem ipsum dolor sit amet." <i>Jane Doe, CEO</i></span><span class="g"><s>&#9733;&#9733;&#9733;&#9733;&#9733;</s>Real names, real suburbs, real jobs.</span></div>
+                  <div class="bad-rev"><span class="b">"Great service!!" <i>John Doe, CEO</i></span><span class="g"><s>&#9733;&#9733;&#9733;&#9733;&#9733;</s>No John Doe. Not one.</span></div>
                 </div>
                 <div class="bad-foot"><span>Services</span><span>Privacy</span><span>Contact</span><span>&copy; 2019 Your Company Name</span></div>
               </div>
@@ -699,7 +719,7 @@ footer a{text-decoration-color:rgba(18,18,18,.3)}
   var targets = ['.bad h3', '.bad-call', '.bad-img', '.bad-revs'].map(function(q){ return view.querySelector(q); });
   var tags = targets.map(function(){ var t = document.createElement('span'); t.className = 'patch-tag'; t.setAttribute('aria-hidden','true'); t.textContent = 'Fixed'; view.appendChild(t); return t; });
   var mode = 'auto', visible = true;
-  var W = 0, H = 0, spots = [];
+  var W = 0, H = 0, spots = [], lastFixed = -1;
   var tx = .5, ty = .5, lastMove = -1e9, lx = 0, ly = 0, lr = 0, tiltX = 0, tiltY = 0, mx = 0, my = 0;
 
   function measure(){
@@ -756,15 +776,19 @@ footer a{text-decoration-color:rgba(18,18,18,.3)}
     var idle = now - lastMove > 1600;
     if (!idle && full < .02 && mode === 'auto'){ pos = { x: tx*W, y: ty*H, r: wander.r }; }
 
+    if (fixed !== lastFixed){ lastFixed = fixed; targets.forEach(function(t, j){ t.classList.toggle('fixed', j < fixed); }); measure(); }
     var sm = reduce ? 1 : .16;
     lx = lerp(lx, pos.x, sm); ly = lerp(ly, pos.y, sm); lr = lerp(lr, pos.r, sm);
     var layers = [];
     if (lr > .5) layers.push(circle(lr, lx, ly));
     spots.forEach(function(s, j){
       var tg = tags[j];
-      var ty2 = j === 1 ? s.y + s.h/2 + 8 : s.y - s.h/2 - 12;
-      tg.style.transform = 'translate(' + Math.min(W - 76, s.x + s.w/2 - 40).toFixed(1) + 'px,' + Math.max(4, ty2).toFixed(1) + 'px)';
-      tg.classList.toggle('on', j < fixed && full < .5);
+      var on = j < fixed && full < .5;
+      targets[j].classList.toggle('fixed', j < fixed);
+      var tx2 = j === 1 ? s.x - s.w/2 - 78 : s.x - s.w/2;
+      var ty2 = j === 1 ? s.y - 11 : s.y - s.h/2 - 24;
+      tg.style.transform = 'translate(' + Math.max(4, tx2).toFixed(1) + 'px,' + Math.max(4, ty2).toFixed(1) + 'px)';
+      tg.classList.toggle('on', on);
     });
     var m = layers.length ? layers.join(',') : 'linear-gradient(transparent,transparent)';
     after.style.webkitMaskImage = m; after.style.maskImage = m;
