@@ -1,4 +1,4 @@
-# Saripalli: white-label overflow builds for agencies
+# unposed.ads: white-label overflow builds for agencies
 
 One page partner sheet. Proof page and concept demos: https://theoxfaber.github.io/agency-proof/
 

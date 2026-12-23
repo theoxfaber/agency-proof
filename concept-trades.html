@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Northline Plumbing and Heating | Concept demo by Saripalli</title>
+<title>Northline Plumbing and Heating | Concept demo by unposed.ads</title>
+<script>document.documentElement.classList.add('js')</script>
 <meta name="description" content="Concept demo of an urgent plumbing and HVAC landing page. Northline is a fictional business. Phone numbers are fictional and the form does not send.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0b1f33">
@@ -122,6 +123,42 @@ input[type=text]:focus,input[type=tel]:focus{outline:none;border-color:var(--nav
 .sstep h3{font-size:22px}
 .sstep p{font-size:15px;color:var(--muted);margin-top:4px}
 
+
+/* signature: the pipe */
+.pipe{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;display:none}
+.pipe .wall{fill:none;stroke:rgba(255,255,255,.2);stroke-width:18;stroke-linecap:butt;stroke-linejoin:round}
+.pipe .bore{fill:none;stroke:var(--navy);stroke-width:12;stroke-linejoin:round}
+.pipe .flow{fill:none;stroke:var(--yellow);stroke-width:5;filter:drop-shadow(0 0 6px rgba(255,197,49,.7));stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:.06 .94;stroke-dashoffset:1;opacity:0}
+.pipe .joint{fill:var(--navy-2);stroke:rgba(255,255,255,.2);stroke-width:1.5}
+.pipe .draw{stroke-dasharray:1 1;stroke-dashoffset:1;transition:stroke-dashoffset 1.9s cubic-bezier(.65,0,.35,1) .35s}
+.pipe .joint{opacity:0;transition:opacity .4s ease}
+.ready .pipe .draw{stroke-dashoffset:0}
+.ready .pipe .joint{opacity:1;transition-delay:1.2s}
+.ready .pipe .flow{opacity:.95;animation:flow 3.6s linear 2.2s infinite}
+@keyframes flow{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.gauge{position:absolute;display:none;font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:#9fb3c8;text-transform:uppercase}
+.hero h1 .ln{display:block;overflow:hidden;padding:.02em 0 .06em;margin:-.02em 0 -.06em}
+.hero h1 .ln>span{display:inline-block}
+.js .hero h1 .ln>span{transform:translateY(105%);transition:transform 1s cubic-bezier(.2,.75,.1,1)}
+.js .hero h1 .ln:nth-child(2)>span{transition-delay:.09s}
+.js .hero h1 .ln:nth-child(3)>span{transition-delay:.18s}
+.js.ready .hero h1 .ln>span{transform:none}
+.js .rise{opacity:0;transform:translateY(14px);transition:opacity .8s cubic-bezier(.2,.75,.1,1),transform .8s cubic-bezier(.2,.75,.1,1)}
+.js .rise.in,.js.ready .hero .rise{opacity:1;transform:none}
+.js.ready .hero .rise{transition-delay:.45s}
+.js.ready .hero .quote.rise{transition-delay:.6s}
+/* strip: the pressure line fills as you scroll */
+.strip-grid{position:relative}
+.strip-grid::before{content:"";position:absolute;left:var(--pad,20px);right:var(--pad,20px);top:0;height:3px;background:var(--yellow);transform-origin:left;transform:scaleX(var(--fill,0))}
+.sstep .n{transition:background .35s ease,color .35s ease,transform .35s cubic-bezier(.2,.75,.1,1)}
+.sstep.lit .n{background:var(--yellow);color:var(--navy);transform:scale(1.06)}
+/* map: radius and pins */
+.map .radius{stroke-dasharray:6 6}
+.js .map .pin{transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.js .map.in .pin{transform:none}
+.js .map .ring{transform-box:fill-box;transform-origin:center;transform:scale(.2);opacity:0;transition:transform 1.2s cubic-bezier(.2,.75,.1,1),opacity .6s ease}
+.js .map.in .ring{transform:none;opacity:1}
+
 /* Sections */
 .sec{padding:72px 0}
 .sec-head{max-width:40rem;margin-bottom:34px}
@@ -213,6 +250,7 @@ footer a{color:#fff;text-underline-offset:3px}
   .actionbar{display:none}
   .links{display:flex}
   .call .num{display:inline}
+  .pipe{display:block}
   .hero-grid{grid-template-columns:1.15fr .85fr;align-items:center;gap:56px;padding-top:72px;padding-bottom:88px}
   .strip-grid{grid-template-columns:repeat(3,1fr)}
   .sstep{padding:26px 24px;border-bottom:0;border-right:1px solid var(--line)}
@@ -226,7 +264,7 @@ footer a{color:#fff;text-underline-offset:3px}
   .final .call{justify-self:end}
   .sec{padding:100px 0}
 }
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .hero h1 .ln>span,.js .rise,.js .map .pin,.js .map .ring{transform:none!important;opacity:1!important}.pipe .draw{stroke-dashoffset:0!important}.pipe .joint{opacity:1!important}.pipe .flow{display:none}.strip-grid::before{transform:scaleX(1)}}
 </style>
 </head>
 <body>
@@ -235,7 +273,7 @@ footer a{color:#fff;text-underline-offset:3px}
 <div class="concept-bar" role="note" aria-label="Concept demo notice">
   <div class="wrap">
     <span class="concept-pill">CONCEPT DEMO</span>
-    <p>Northline is a fictional business. This page was built by Saripalli to show agency partners a trades build. Phone numbers are fictional 555 numbers and the forms do not send.</p>
+    <p>Northline is a fictional business. This page was built by unposed.ads to show agency partners a trades build. Phone numbers are fictional 555 numbers and the forms do not send.</p>
     <a class="back" href="index.html">Back to the proof page</a>
   </div>
 </div>
@@ -265,16 +303,20 @@ footer a{color:#fff;text-underline-offset:3px}
 
 <main id="main">
 <section class="hero" id="top">
+  <svg class="pipe" aria-hidden="true">
+    <path class="wall draw" pathLength="1"/><path class="bore draw" pathLength="1"/><path class="flow" pathLength="1"/>
+    <rect class="joint" width="24" height="16" rx="3"/><rect class="joint" width="16" height="24" rx="3"/>
+  </svg>
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Same day callouts in the example service area</span>
-      <h1>Burst pipe? No heat? <em>A plumber today.</em></h1>
-      <p class="hero-sub">Upfront price before any work starts. Tidy engineers who protect your floors. One tap to call, or a 30 second quote form.</p>
-      <div class="hero-ctas">
+      <span class="eyebrow rise"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Same day callouts in the example service area</span>
+      <h1><span class="ln"><span>Burst pipe?</span></span> <span class="ln"><span>No heat?</span></span> <em class="ln"><span>A plumber today.</span></em></h1>
+      <p class="hero-sub rise">Upfront price before any work starts. Tidy engineers who protect your floors. One tap to call, or a 30 second quote form.</p>
+      <div class="hero-ctas rise">
         <a class="call" href="tel:+15550100147"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call now</a>
         <a class="btn-out" href="#quote">Get a quote</a>
       </div>
-      <ul class="badges" aria-label="Trust badge placeholders">
+      <ul class="badges rise" aria-label="Trust badge placeholders">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg><span>Licensed<small>licence no. placeholder</small></span></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg><span>Insured<small>policy placeholder</small></span></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.6-4.6 4.1 1.3 6L12 16.3 6.6 19.3l1.3-6L3.3 9.2l6.1-.6L12 3z"/></svg><span>Review score<small>live rating placeholder</small></span></li>
@@ -282,7 +324,7 @@ footer a{color:#fff;text-underline-offset:3px}
       </ul>
     </div>
 
-    <form class="quote" id="quote" data-concept aria-labelledby="quote-title" novalidate>
+    <form class="quote rise" id="quote" data-concept aria-labelledby="quote-title" novalidate>
       <h2 id="quote-title">Get a fast quote</h2>
       <p class="lead">Three quick details. A real build alerts the office by text and email the moment you send.</p>
       <fieldset>
@@ -367,14 +409,14 @@ footer a{color:#fff;text-underline-offset:3px}
           <path d="M0 90 H400"/><path d="M120 0 V300"/><path d="M0 250 L400 120"/><path d="M280 0 L330 300"/>
         </g>
         <g stroke="#f7f9fb" stroke-width="2.5" fill="none"><path d="M0 40 H400 M0 150 H400 M60 0 V300 M200 0 V300 M360 0 V300"/></g>
-        <circle cx="200" cy="140" r="104" fill="rgba(11,31,51,.08)" stroke="#0b1f33" stroke-width="2" stroke-dasharray="6 6"/>
+        <circle class="ring radius" cx="200" cy="140" r="104" fill="rgba(11,31,51,.08)" stroke="#0b1f33" stroke-width="2"/>
         <g font-family="Barlow, Arial, sans-serif" font-size="11" font-weight="700" fill="#0b1f33">
-          <circle cx="200" cy="140" r="9" fill="#ffc531" stroke="#0b1f33" stroke-width="3"/>
-          <circle cx="132" cy="96" r="5" fill="#0b1f33"/><text x="140" y="92">Harlow Ridge</text>
-          <circle cx="262" cy="98" r="5" fill="#0b1f33"/><text x="270" y="94">Eastmere</text>
-          <circle cx="150" cy="196" r="5" fill="#0b1f33"/><text x="96" y="214">Cobble Fen</text>
-          <circle cx="262" cy="190" r="5" fill="#0b1f33"/><text x="270" y="194">Quarry Bend</text>
-          <circle cx="206" cy="66" r="5" fill="#0b1f33"/><text x="214" y="62">Brindle Park</text>
+          <circle class="pin" style="transition-delay:.2s" cx="200" cy="140" r="9" fill="#ffc531" stroke="#0b1f33" stroke-width="3"/>
+          <circle class="pin" style="transition-delay:0.45s" cx="132" cy="96" r="5" fill="#0b1f33"/><text x="140" y="92">Harlow Ridge</text>
+          <circle class="pin" style="transition-delay:0.54s" cx="262" cy="98" r="5" fill="#0b1f33"/><text x="270" y="94">Eastmere</text>
+          <circle class="pin" style="transition-delay:0.63s" cx="150" cy="196" r="5" fill="#0b1f33"/><text x="96" y="214">Cobble Fen</text>
+          <circle class="pin" style="transition-delay:0.72s" cx="262" cy="190" r="5" fill="#0b1f33"/><text x="270" y="194">Quarry Bend</text>
+          <circle class="pin" style="transition-delay:0.81s" cx="206" cy="66" r="5" fill="#0b1f33"/><text x="214" y="62">Brindle Park</text>
         </g>
       </svg>
       <span class="lbl-map">ILLUSTRATIVE MAP, FICTIONAL TOWNS</span>
@@ -434,7 +476,7 @@ footer a{color:#fff;text-underline-offset:3px}
 
 <footer>
   <div class="wrap">
-    <p>Concept demo by Saripalli, white-label overflow builds for agencies. Northline Plumbing and Heating, its towns, badges, prices and phone numbers are fictional. No real reviews, results or business are claimed.</p>
+    <p>Concept demo by unposed.ads, white-label overflow builds for agencies. Northline Plumbing and Heating, its towns, badges, prices and phone numbers are fictional. No real reviews, results or business are claimed.</p>
     <p><a href="index.html">Back to the proof page</a></p>
   </div>
 </footer>
@@ -447,6 +489,28 @@ footer a{color:#fff;text-underline-offset:3px}
 <script>
 (function(){
   document.documentElement.classList.remove('no-js');
+  var root=document.documentElement; root.classList.add('js');
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  requestAnimationFrame(function(){requestAnimationFrame(function(){root.classList.add('ready');});});
+
+  var pipe=document.querySelector('.pipe');
+  function lay(){ if(!pipe||getComputedStyle(pipe).display==='none') return;
+    var hero=pipe.parentNode.getBoundingClientRect(), txt=document.querySelector('.hero-grid > div').getBoundingClientRect(), f=document.getElementById('quote').getBoundingClientRect();
+    var W=hero.width,H=hero.height,x=Math.round((txt.right+f.left)/2-hero.left),y=Math.min(H-28,Math.round(f.bottom-hero.top+34)),r=34;
+    pipe.setAttribute('viewBox','0 0 '+W+' '+H);
+    var d='M'+x+' -20 V '+(y-r)+' Q '+x+' '+y+' '+(x+r)+' '+y+' H '+(W+30);
+    pipe.querySelectorAll('path').forEach(function(p){p.setAttribute('d',d);});
+    var j=pipe.querySelectorAll('.joint'); j[0].setAttribute('x',x-12); j[0].setAttribute('y',Math.round(y*.32));
+    j[1].setAttribute('x',Math.round((f.left+f.right)/2-hero.left)); j[1].setAttribute('y',y-12); }
+  lay(); addEventListener('resize',lay); if(document.fonts) document.fonts.ready.then(lay);
+  var strip=document.querySelector('.strip-grid'), steps=document.querySelectorAll('.sstep');
+  function fill(){ if(!strip) return; var r=strip.getBoundingClientRect(); var p=reduce?1:Math.min(1,Math.max(0,(innerHeight*.92-r.top)/(innerHeight*.55)));
+    strip.style.setProperty('--fill',p.toFixed(3)); steps.forEach(function(s,i){s.classList.toggle('lit',p>=(i+.5)/steps.length);}); }
+  addEventListener('scroll',fill,{passive:true}); addEventListener('resize',fill); fill();
+  var ins=document.querySelectorAll('.map,.sec .rise');
+  if('IntersectionObserver' in window && !reduce){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -12% 0px'});ins.forEach(function(e){io.observe(e);});}
+  else ins.forEach(function(e){e.classList.add('in');});
+
   document.querySelectorAll('form[data-concept]').forEach(function(f){
     f.addEventListener('submit',function(e){e.preventDefault();
       f.querySelector('.form-status').textContent='Concept only: nothing was sent. In a live build the office gets a text and email alert now.';});

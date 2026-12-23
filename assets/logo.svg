@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="unposed.ads logo">
+  <defs><clipPath id="uc"><circle cx="50" cy="50" r="50"/></clipPath></defs>
+  <circle cx="50" cy="50" r="50" fill="#EEE9DF"/>
+  <rect x="63.8" y="7.6" width="34" height="12" fill="#D7CCAE" clip-path="url(#uc)"/>
+  <path d="M25 37.6H38.5V60C38.5 66.5 41.5 69.5 46.5 69.5C51 69.5 53.5 66.5 53.5 60V37.6H67V79.6H54.6V74.2C52.2 78.2 48.2 80.5 42.6 80.5C31.6 80.5 25 73.6 25 61.6Z" fill="#141414"/>
+  <circle cx="75" cy="75" r="4.7" fill="#D0402C"/>
+</svg>
