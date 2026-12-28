@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Milez's Cleaning Services | Mount Vernon, Benton &amp; Southern Illinois</title>
+<meta name="description" content="Milez's Cleaning Services: regular cleaning from $50, deep cleaning $100, move in/out $150, plus office and small business cleaning in Mount Vernon, Summersville, Benton and Bluford, IL. Call (730) 239-9503.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1257d6">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{--blue:#1257d6;--blue-d:#0c3e9e;--blue-l:#eaf1ff;--sun:#ffd24a;--wh:#fff;--bg:#f6f9ff;--ink:#10203d;--mut:#56647f;--line:#dce5f5;--f:'Outfit',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font-family:var(--f);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font-weight:800;font-size:22px;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+.logo b{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--blue);color:#fff;font-size:20px}
+.nav ul{display:flex;gap:26px;list-style:none;font-weight:600;color:var(--mut);font-size:15.5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 26px;border-radius:14px;font-weight:700;font-size:16px;transition:.15s}
+.btn-blue{background:var(--blue);color:#fff}.btn-blue:hover{background:var(--blue-d)}
+.btn-sun{background:var(--sun);color:var(--ink)}.btn-sun:hover{background:#ffe07a}
+.btn-line{border:2px solid var(--line);background:#fff}.btn-line:hover{border-color:var(--blue)}
+.hero{background:var(--blue);color:#fff;padding:70px 0 80px;position:relative;overflow:hidden}
+.bubbles span{position:absolute;border-radius:50%;border:2px solid rgba(255,255,255,.18)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;position:relative}
+.loc{display:inline-block;background:rgba(255,255,255,.14);border-radius:99px;padding:7px 16px;font-size:14px;font-weight:600}
+h1{font-size:clamp(44px,6.4vw,80px);line-height:1;letter-spacing:-.03em;font-weight:800;margin:20px 0 20px}
+h1 span{color:var(--sun)}
+.hero p{font-size:19.5px;opacity:.9;max-width:500px;margin-bottom:30px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.price-stack{display:grid;gap:12px}
+.ps{background:#fff;color:var(--ink);border-radius:20px;padding:22px 24px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 20px 40px -24px rgba(0,0,0,.5)}
+.ps small{display:block;color:var(--mut);font-size:14.5px}
+.ps strong{font-size:20px}
+.ps .p{font-size:34px;font-weight:800;color:var(--blue)}
+section{padding:86px 0}
+.lab{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);font-weight:800}
+h2{font-size:clamp(34px,4.4vw,52px);line-height:1.05;letter-spacing:-.025em;font-weight:800;margin:10px 0 14px}
+.sub{color:var(--mut);max-width:560px;margin-bottom:40px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column}
+.card .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:16px}
+.card h3{font-size:22px;font-weight:800}
+.card .pr{font-size:30px;font-weight:800;color:var(--blue);white-space:nowrap}
+.card .pr small{font-size:14px;color:var(--mut);font-weight:600}
+.card ul{list-style:none;display:grid;gap:9px;margin-bottom:22px}
+.card li{display:flex;gap:10px;color:var(--mut);font-size:15.5px}
+.card li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--blue-l) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231257d6' stroke-width='3'%3E%3Cpath d='M6 12l4 4 8-8'/%3E%3C/svg%3E") center/12px no-repeat}
+.card .btn{margin-top:auto}
+.card.pop{border:2px solid var(--blue)}
+.comm{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cards.two{grid-template-columns:1fr 1fr}
+.info{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
+.ib{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px}
+.ib h3{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+.ib ul{list-style:none}
+.ib li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.ib li:last-child{border:0}
+.ib .big{font-size:28px;font-weight:800;display:block;margin-bottom:6px}
+.callout{background:var(--ink);color:#fff;border-radius:28px;padding:50px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.callout h2{margin:0}
+.callout p{opacity:.75;margin-top:6px}
+footer{padding:40px 0 120px;color:var(--mut);font-size:14px}
+.concept{border:1px dashed var(--blue);background:#fff;border-radius:12px;padding:14px;text-align:center;margin-bottom:22px;color:var(--ink)}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mbar{display:none}
+@media(max-width:920px){
+ header .nav>.btn{display:none}
+ .nav ul{display:none}.nav .btn{padding:11px 16px}
+ .hero-grid,.cards,.cards.two,.info{grid-template-columns:1fr}
+ .hero{padding:44px 0 60px}section{padding:66px 0}.callout{padding:32px}
+ .mbar{display:grid;grid-template-columns:1fr;position:fixed;bottom:0;left:0;right:0;z-index:30;padding:12px 4vw calc(12px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line)}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+ <a class="logo" href="#top"><b aria-hidden="true">M</b>Milez's Cleaning</a>
+ <nav aria-label="Main"><ul><li><a href="#residential">Home cleaning</a></li><li><a href="#commercial">Commercial</a></li><li><a href="#hours">Hours &amp; areas</a></li></ul></nav>
+ <a class="btn btn-blue" href="tel:+17302399503">Call (730) 239-9503</a>
+</div></header>
+<main>
+<section class="hero" id="top">
+ <div class="bubbles" aria-hidden="true"><span style="width:340px;height:340px;right:-80px;top:-90px"></span><span style="width:160px;height:160px;right:30%;bottom:-60px"></span><span style="width:70px;height:70px;left:46%;top:40px"></span></div>
+ <div class="wrap hero-grid">
+  <div>
+   <span class="loc">Mount Vernon &middot; Summersville &middot; Benton &middot; Bluford, IL</span>
+   <h1>Clean homes, <span>clear prices.</span></h1>
+   <p>Residential and commercial cleaning across Mount Vernon, Summersville, Benton and Bluford, Illinois. Call to book and get a quote for your space.</p>
+   <div class="ctas"><a class="btn btn-sun" href="tel:+17302399503">Call to book</a><a class="btn btn-line" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.4)" href="#residential">See prices</a></div>
+  </div>
+  <div class="price-stack" aria-label="Prices at a glance">
+   <div class="ps"><div><strong>Regular cleaning</strong><small>Dusting, floors, kitchen, bathrooms</small></div><span class="p">$50</span></div>
+   <div class="ps"><div><strong>Deep cleaning</strong><small>Cabinets, baseboards, behind furniture</small></div><span class="p">$100</span></div>
+   <div class="ps"><div><strong>Move in/out</strong><small>Every room, appliances, garage sweep</small></div><span class="p">$150</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="residential"><div class="wrap">
+ <p class="lab">Residential</p><h2>Home cleaning</h2><p class="sub">Three clear options. Call (730) 239-9503 to book, and we'll talk through your space.</p>
+ <div class="cards">
+  <div class="card"><div class="top"><h3>Regular</h3><span class="pr">$50</span></div><ul><li>Dusting all surfaces</li><li>Vacuuming and mopping floors</li><li>Bathroom sanitization</li><li>Kitchen cleaning</li><li>Making beds</li><li>Emptying trash bins</li></ul><a class="btn btn-blue" href="tel:+17302399503">Book regular</a></div>
+  <div class="card pop"><div class="top"><h3>Deep</h3><span class="pr">$100</span></div><ul><li>Everything in regular cleaning</li><li>Inside cabinets</li><li>Baseboards and door frames</li><li>Window sills and tracks</li><li>Behind and under furniture</li><li>Detailed appliance cleaning</li></ul><a class="btn btn-blue" href="tel:+17302399503">Book deep</a></div>
+  <div class="card"><div class="top"><h3>Move in/out</h3><span class="pr">$150</span></div><ul><li>Deep cleaning of all rooms</li><li>Inside all appliances</li><li>Cabinets and drawers</li><li>Wall spot cleaning</li><li>Windows and tracks</li><li>Garage sweep and clean</li></ul><a class="btn btn-blue" href="tel:+17302399503">Book move in/out</a></div>
+ </div>
+</div></section>
+
+<section class="comm" id="commercial"><div class="wrap">
+ <p class="lab">Commercial</p><h2>Offices &amp; small businesses</h2><p class="sub">Custom quotes for commercial spaces.</p>
+ <div class="cards two">
+  <div class="card"><div class="top"><h3>Office cleaning</h3><span class="pr"><small>Custom quote by sq ft</small></span></div><ul><li>Reception and common areas</li><li>Workspace sanitization</li><li>Kitchen and break rooms</li><li>Restroom cleaning</li><li>Trash removal</li><li>Window cleaning</li></ul><a class="btn btn-blue" href="tel:+17302399503">Call for a quote</a></div>
+  <div class="card"><div class="top"><h3>Small business</h3><span class="pr"><small>from</small> $50<small>/visit</small></span></div><ul><li>Storefront cleaning</li><li>Floor maintenance</li><li>Restroom sanitization</li><li>Dusting and surfaces</li><li>Trash removal</li><li>Entry glass cleaning</li></ul><a class="btn btn-blue" href="tel:+17302399503">Call to book</a></div>
+ </div>
+</div></section>
+
+<section id="hours"><div class="wrap">
+ <div class="info">
+  <div class="ib"><h3>Business hours</h3><ul><li><span>Mon to Thu</span><b>4:00 to 8:00 pm</b></li><li><span>Saturday</span><b>8:00 am to 6:00 pm</b></li><li><span>Friday &amp; Sunday</span><b>Closed</b></li></ul></div>
+  <div class="ib"><h3>Areas we serve</h3><ul><li>Mount Vernon, IL</li><li>Summersville, IL</li><li>Benton, IL</li><li>Bluford, IL</li></ul></div>
+  <div class="ib"><h3>Book by phone</h3><a class="big" href="tel:+17302399503">(730) 239-9503</a><p style="color:var(--mut);font-size:15.5px">We'll discuss your cleaning needs and give you a detailed quote.</p></div>
+ </div>
+ <div class="callout" style="margin-top:30px"><div><h2>Ready for a cleaner space?</h2><p>Call Milez's Cleaning Services today.</p></div><a class="btn btn-sun" href="tel:+17302399503">Call (730) 239-9503</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <p class="concept">Concept preview prepared for Milez's Cleaning Services, not their official site yet.</p>
+ <div class="foot"><span>Milez's Cleaning Services &middot; Southern Illinois</span><span>(730) 239-9503</span></div>
+</div></footer>
+<nav class="mbar" aria-label="Quick contact"><a class="btn btn-blue" href="tel:+17302399503">Call to book: (730) 239-9503</a></nav>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Holly Bush, Belbroughton | Traditional Black Country pub &amp; restaurant</title>
+<meta name="description" content="The Holly Bush, 132 High Street, Belbroughton DY9 9TQ. Traditional Black Country pub with homemade food, real ales and a beer garden. Food served daily 12 to 9. Tel 01562 730 296.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1f3a2d">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{--green:#1f3a2d;--green-2:#173025;--cream:#f5efe2;--paper:#efe6d3;--brass:#b98d3e;--brass-l:#d9b56b;--ink:#1d211e;--mut:#5f665f;--line:#d9ccb2;--d:'Fraunces',Georgia,serif;--s:'Karla',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--cream);color:var(--ink);font-family:var(--s);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+header{position:sticky;top:0;z-index:20;background:var(--green);color:var(--cream);border-bottom:1px solid #2f5242}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:var(--d);font-size:24px;font-weight:700;letter-spacing:.01em}.logo span{color:var(--brass-l);font-style:italic;font-weight:500}
+.nav ul{display:flex;gap:28px;list-style:none;font-size:15px}
+.nav ul a{opacity:.85}.nav ul a:hover{opacity:1;color:var(--brass-l)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:6px;font-weight:600;font-size:15.5px;transition:.15s}
+.btn-brass{background:var(--brass);color:#1b140a}.btn-brass:hover{background:var(--brass-l)}
+.btn-line{border:1.5px solid currentColor}
+.hero{background:var(--green);color:var(--cream);padding:70px 0 0;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:60px;background:var(--cream);clip-path:polygon(0 100%,100% 100%,100% 0,0 100%)}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center;padding-bottom:110px}
+.kicker{font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--brass-l);font-weight:600}
+h1{font-family:var(--d);font-weight:500;font-size:clamp(52px,8vw,112px);line-height:.95;margin:18px 0 24px}
+h1 em{color:var(--brass-l)}
+.hero p{font-size:19px;opacity:.88;max-width:520px;margin-bottom:32px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.sign{border:2px solid var(--brass);border-radius:200px 200px 12px 12px;padding:46px 30px 34px;text-align:center;background:var(--green-2);box-shadow:inset 0 0 0 8px var(--green-2),inset 0 0 0 9px rgba(217,181,107,.5)}
+.sign .est{font-family:var(--d);font-size:15px;letter-spacing:.3em;text-transform:uppercase;color:var(--brass-l)}
+.sign svg{width:120px;margin:16px auto}
+.sign strong{display:block;font-family:var(--d);font-size:34px;font-weight:700;line-height:1.05}
+.sign small{display:block;margin-top:10px;font-size:14px;opacity:.8}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:0;background:var(--paper);border:1px solid var(--line);border-radius:10px;margin-top:-30px;position:relative;z-index:2}
+.strip div{padding:24px 26px;border-right:1px solid var(--line)}.strip div:last-child{border:0}
+.strip b{display:block;font-family:var(--d);font-size:24px;font-weight:700;color:var(--green)}
+.strip span{color:var(--mut);font-size:15px}
+section{padding:90px 0}
+h2{font-family:var(--d);font-weight:500;font-size:clamp(38px,4.6vw,58px);line-height:1.02;color:var(--green)}
+h2 em{color:var(--brass)}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.feats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.feats li{list-style:none;background:#fff8ea;border:1px solid var(--line);border-radius:8px;padding:16px 18px;font-weight:600;display:flex;gap:10px;align-items:center}
+.feats li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--brass);flex:none}
+.menu{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.menu-top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:40px}
+.menu-top p{max-width:420px;color:var(--mut)}
+.mcols{display:grid;grid-template-columns:1.25fr 1fr;gap:50px}
+.mgroup{margin-bottom:40px}
+.mgroup h3{font-family:var(--d);font-size:28px;color:var(--green);font-weight:700;display:flex;align-items:center;gap:14px;margin-bottom:8px}
+.mgroup h3::after{content:"";flex:1;height:1px;background:var(--brass)}
+.dish{display:grid;grid-template-columns:1fr auto;gap:2px 18px;padding:13px 0;border-bottom:1px dotted #c7b894}
+.dish h4{font-size:17px;font-weight:600}
+.dish .p{font-family:var(--d);font-weight:700;font-size:19px;color:var(--green)}
+.dish p{grid-column:1/-1;color:var(--mut);font-size:15px;line-height:1.45}
+.allergy{background:var(--green);color:var(--cream);border-radius:10px;padding:22px 24px;font-size:15.5px}
+.allergy b{color:var(--brass-l)}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.hours{list-style:none;margin-top:22px}
+.hours li{display:flex;justify-content:space-between;padding:15px 0;border-bottom:1px solid var(--line)}
+.hours b{font-family:var(--d);font-size:20px;color:var(--green)}
+.food{margin-top:16px;background:#fff8ea;border-left:4px solid var(--brass);padding:14px 18px;font-weight:600}
+.addr{font-family:var(--d);font-size:30px;line-height:1.25;color:var(--green);margin:20px 0}
+footer{background:var(--green);color:var(--cream);padding:44px 0 120px;font-size:14.5px}
+.concept{border:1px dashed var(--brass);border-radius:8px;padding:14px;text-align:center;margin-bottom:22px}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;opacity:.85}
+.mbar{display:none}
+@media(max-width:900px){
+ header .nav>.btn{display:none}
+ .nav ul{display:none}.nav .btn{padding:10px 16px}
+ .hero-grid,.intro,.mcols,.visit-grid{grid-template-columns:1fr;gap:40px}
+ .sign{max-width:320px;margin:0 auto}
+ .strip{grid-template-columns:1fr}.strip div{border-right:0;border-bottom:1px solid var(--line)}
+ section{padding:70px 0}
+ .mbar{display:grid;grid-template-columns:1.3fr 1fr;gap:10px;position:fixed;bottom:0;left:0;right:0;z-index:30;padding:12px 4vw calc(12px + env(safe-area-inset-bottom));background:var(--green);border-top:1px solid #2f5242;color:var(--cream)}
+}
+@media(max-width:480px){.feats{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+ <a class="logo" href="#top">The Holly Bush <span>Belbroughton</span></a>
+ <nav aria-label="Main"><ul><li><a href="#menu">Menu</a></li><li><a href="#pub">The pub</a></li><li><a href="#visit">Hours &amp; find us</a></li></ul></nav>
+ <a class="btn btn-brass" href="tel:01562730296">Call the pub</a>
+</div></header>
+<main>
+<section class="hero" id="top"><div class="wrap hero-grid">
+ <div>
+  <p class="kicker">132 High Street &middot; Belbroughton</p>
+  <h1>A proper Black Country <em>local</em></h1>
+  <p>Nestled in the heart of Belbroughton, The Holly Bush is a traditional Black Country pub serving hearty, homemade food and a fine selection of ales and wines.</p>
+  <div class="ctas"><a class="btn btn-brass" href="#menu">See the menu</a><a class="btn btn-line" href="tel:01562730296">Call 01562 730 296</a></div>
+ </div>
+ <div class="sign" aria-hidden="true">
+  <span class="est">Pub &amp; Restaurant</span>
+  <svg viewBox="0 0 120 120" fill="none"><g stroke="#d9b56b" stroke-width="2"><path d="M60 14c8 14 22 18 34 16-6 10-4 22 4 30-12 0-22 8-26 20-6-10-18-14-28-10 2-12-4-24-16-28 12-4 20-14 20-28 4 0 8 0 12 0z"/></g><circle cx="52" cy="78" r="7" fill="#b98d3e"/><circle cx="66" cy="84" r="7" fill="#b98d3e"/><circle cx="58" cy="94" r="7" fill="#b98d3e"/></svg>
+  <strong>The Holly Bush</strong>
+  <small>Traditional Black Country Pub</small>
+ </div>
+</div></section>
+<div class="wrap"><div class="strip">
+ <div><b>Food daily</b><span>Served 12:00 to 21:00</span></div>
+ <div><b>Real ales</b><span>Plus a fine selection of wines</span></div>
+ <div><b>Beer garden</b><span>Family and dog friendly</span></div>
+</div></div>
+
+<section id="pub"><div class="wrap intro">
+ <div>
+  <h2>Homemade food, <em>real ales</em>, and a warm welcome</h2>
+ </div>
+ <ul class="feats">
+  <li>Traditional Black Country pub</li><li>Home-cooked food</li><li>Real ales</li><li>Beer garden</li><li>Family friendly</li><li>Dog friendly</li>
+ </ul>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+ <div class="menu-top"><h2>The <em>menu</em></h2><p>All food is freshly prepared to order. Call the pub with any questions.</p></div>
+ <div class="mcols">
+  <div>
+   <div class="mgroup"><h3>Mains</h3>
+    <div class="dish"><h4>Ham &amp; Eggs</h4><span class="p">&pound;15.00</span><p>Hand-carved honey roasted ham, two free-range eggs, homemade chips, peas or beans.</p></div>
+    <div class="dish"><h4>Proper Black Country Faggots</h4><span class="p">&pound;15.90</span><p>Supplied by a local butcher, with homemade chips or mash, peas or mushy peas, and gravy.</p></div>
+    <div class="dish"><h4>The Holly Bush Steak &amp; Mushroom Pie</h4><span class="p">&pound;16.90</span><p>Homemade, served with homemade chips, peas or mushy peas.</p></div>
+    <div class="dish"><h4>The Farmers Chicken &amp; Mushroom Pie</h4><span class="p">&pound;15.90</span><p>Homemade chicken and mushroom pie with homemade chips, peas or mushy peas.</p></div>
+    <div class="dish"><h4>The Bells Burger</h4><span class="p">&pound;17.90</span><p>8oz beef burger topped with homemade chilli, mushrooms, onion and salad.</p></div>
+    <div class="dish"><h4>Breaded Chicken</h4><span class="p">&pound;16.90</span><p>Homemade breadcrumb available, please ask.</p></div>
+    <div class="dish"><h4>Cheese &amp; Potato Pie</h4><span class="p">&pound;15.50</span></div>
+    <div class="dish"><h4>Vegetable Lasagne</h4><span class="p">&pound;16.90</span><p>Roasted Mediterranean vegetables in a rich tomato sauce.</p></div>
+    <div class="dish"><h4>Proper Vegetable Curry</h4><span class="p">&pound;16.90</span><p>Vegetables and spices, served with rice.</p></div>
+    <div class="dish"><h4>Fish &amp; Chips</h4><span class="p">&pound;16.90</span><p>Traditional cod in Heavy Hammer beer batter, with peas, mushy peas or salad.</p></div>
+    <div class="dish"><h4>Fish Combo</h4><span class="p">&pound;15.90</span><p>Battered cod with homemade chips and peas, mushy peas or salad.</p></div>
+    <div class="dish"><h4>Whole Tail Scampi</h4><span class="p">&pound;16.00</span><p>Breaded scampi with homemade chips and peas, mushy peas or salad.</p></div>
+    <div class="dish"><h4>The Holly Bush Lunch Special</h4><span class="p">&pound;17.90</span><p>Finished with homemade chips and peas, mushy peas or salad.</p></div>
+    <div class="dish"><h4>8oz Sirloin Steak</h4><span class="p">&pound;23.00</span><p>From a local butcher, with homemade chips, mushrooms, onion rings and tomato.</p></div>
+   </div>
+  </div>
+  <div>
+   <div class="mgroup"><h3>Bostin Cobs</h3>
+    <div class="dish"><h4>Cheese, Ham or Beef</h4><span class="p">&pound;4.00</span><p>Served with salad.</p></div>
+    <div class="dish"><h4>Hot Pork &amp; Stuffing</h4><span class="p">&pound;5.00</span><p>Served with salad.</p></div>
+    <div class="dish"><h4>Add cheese, mushrooms or beef</h4><span class="p">&pound;2.00</span></div>
+    <div class="dish"><h4>Large Mixed Salad</h4><span class="p">&pound;4.00</span></div>
+    <div class="dish"><h4>Pickled onion, large / small</h4><span class="p">&pound;0.80 / &pound;0.40</span></div>
+    <div class="dish"><h4>Branston pickle, brown or red sauce</h4><span class="p">&pound;0.30</span></div>
+   </div>
+   <div class="mgroup"><h3>Sides</h3>
+    <div class="dish"><h4>Proper Homemade Chips</h4><span class="p">&pound;4.00</span></div>
+    <div class="dish"><h4>Cheesy Homemade Chips</h4><span class="p">&pound;5.00</span></div>
+    <div class="dish"><h4>Large Onion Rings</h4><span class="p">&pound;5.00</span></div>
+    <div class="dish"><h4>Halloumi Fries</h4><span class="p">&pound;5.00</span></div>
+    <div class="dish"><h4>Homemade Sausage Roll</h4><span class="p">&pound;3.50</span></div>
+    <div class="dish"><h4>Butchers Pork &amp; Egg Pie</h4><span class="p">&pound;3.00</span></div>
+    <div class="dish"><h4>Black Country Gravy, large / small jug</h4><span class="p">&pound;2.50 / &pound;1.50</span></div>
+   </div>
+   <div class="mgroup"><h3>Kids</h3>
+    <div class="dish"><h4>Kids Cheese &amp; Potato Pie</h4><span class="p">&pound;7.50</span><p>Homemade, with garlic ciabatta bread.</p></div>
+    <div class="dish"><h4>Kids Spaghetti Bolognese</h4><span class="p">&pound;8.00</span><p>Homemade, with garlic ciabatta bread.</p></div>
+    <div class="dish"><h4>Butchers Sausage</h4><span class="p">&pound;7.00</span></div>
+    <div class="dish"><h4>Chicken Nuggets</h4><span class="p">&pound;7.00</span></div>
+    <div class="dish"><h4>Mini Fish (battered cod)</h4><span class="p">&pound;8.00</span></div>
+    <div class="dish"><h4>Kids Scampi</h4><span class="p">&pound;8.00</span></div>
+   </div>
+   <p class="allergy"><b>Allergies or dietary needs?</b> All food is freshly prepared to order. Please tell our staff about any allergies or dietary requirements.</p>
+  </div>
+ </div>
+</div></section>
+
+<section id="visit"><div class="wrap visit-grid">
+ <div>
+  <h2>Opening <em>hours</em></h2>
+  <ul class="hours">
+   <li><span>Monday to Thursday</span><b>12:00 to 23:00</b></li>
+   <li><span>Friday &amp; Saturday</span><b>12:00 to 00:00</b></li>
+   <li><span>Sunday</span><b>12:00 to 22:30</b></li>
+  </ul>
+  <p class="food">Food served daily, 12:00 to 21:00</p>
+ </div>
+ <div>
+  <h2>Find <em>us</em></h2>
+  <p class="addr">The Holly Bush<br>132 High Street<br>Belbroughton DY9 9TQ</p>
+  <div class="ctas"><a class="btn btn-brass" href="tel:01562730296">Call 01562 730 296</a><a class="btn btn-line" style="color:var(--green)" href="https://www.google.com/maps/search/?api=1&amp;query=The%20Holly%20Bush%2C%20132%20High%20Street%2C%20Belbroughton%20DY9%209TQ" rel="noopener">Get directions</a></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <p class="concept">Concept preview prepared for The Holly Bush, Belbroughton, not their official site yet.</p>
+ <div class="foot"><span>The Holly Bush &middot; 132 High Street, Belbroughton DY9 9TQ</span><span>Tel 01562 730 296</span></div>
+</div></footer>
+<nav class="mbar" aria-label="Quick contact"><a class="btn btn-brass" href="tel:01562730296">Call the pub</a><a class="btn btn-line" href="#menu">Menu</a></nav>
+</body>
+</html>

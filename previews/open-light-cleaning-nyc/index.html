@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Light Cleaning LLC | Apartment &amp; home cleaning across NYC</title>
+<meta name="description" content="Open Light Cleaning LLC cleans apartments, homes and move-in/move-out spaces across all five NYC boroughs. Clear rates from $150. Available 24/7. Call (347) 474-8313.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0f2a4a">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{--navy:#0f2a4a;--navy-2:#16375e;--sky:#3ea6ff;--sky-l:#e7f4ff;--sky-2:#cfe8ff;--wh:#fff;--bg:#f7fbff;--ink:#0f2a4a;--mut:#58708c;--line:#dbe7f3;--f:'Plus Jakarta Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font-family:var(--f);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.01em}
+.logo .sun{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff 0,#bfe3ff 30%,var(--sky) 75%);box-shadow:0 0 0 5px var(--sky-l)}
+.nav ul{display:flex;gap:28px;list-style:none;font-size:15px;font-weight:600;color:var(--mut)}
+.nav ul a:hover{color:var(--navy)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:12px;font-weight:700;font-size:15.5px;transition:.15s}
+.btn-sky{background:var(--sky);color:#fff;box-shadow:0 12px 28px -12px rgba(62,166,255,.9)}.btn-sky:hover{background:#2b95f0}
+.btn-navy{background:var(--navy);color:#fff}.btn-navy:hover{background:var(--navy-2)}
+.btn-line{border:1.5px solid var(--line);background:#fff}.btn-line:hover{border-color:var(--sky)}
+.hero{padding:76px 0 90px;background:radial-gradient(60% 70% at 85% 20%,var(--sky-2),transparent 70%),linear-gradient(180deg,#fff,var(--bg))}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.chip{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:99px;padding:7px 14px;font-size:13.5px;font-weight:700;color:var(--navy)}
+.chip i{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px #dcfce7}
+h1{font-size:clamp(42px,6vw,76px);line-height:1.02;letter-spacing:-.035em;font-weight:800;margin:20px 0 22px}
+h1 span{color:var(--sky)}
+.hero p{font-size:19px;color:var(--mut);max-width:540px;margin-bottom:32px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.quote-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:30px;box-shadow:0 30px 60px -30px rgba(15,42,74,.3)}
+.quote-card h2{font-size:22px;letter-spacing:-.01em;margin-bottom:4px}
+.quote-card .s{color:var(--mut);font-size:14.5px;margin-bottom:20px}
+.qc-row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.qc-row b{font-size:17px}
+.qc-row:last-of-type{border:0}
+.quote-card .btn{width:100%;margin-top:18px}
+.boroughs{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px;color:var(--mut);font-size:14px;font-weight:600}
+.boroughs span{background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 12px}
+section{padding:90px 0}
+.sh{max-width:640px;margin-bottom:44px}
+.lab{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--sky)}
+h2.t{font-size:clamp(34px,4.4vw,52px);line-height:1.08;letter-spacing:-.03em;font-weight:800;margin-top:10px}
+.sh p{color:var(--mut);margin-top:14px;font-size:17.5px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sv{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}
+.sv .ic{width:44px;height:44px;border-radius:12px;background:var(--sky-l);display:grid;place-items:center;margin-bottom:16px}
+.sv h3{font-size:19px;font-weight:800;margin-bottom:6px}
+.sv p{color:var(--mut);font-size:15.5px}
+.sv.hl{border-color:var(--sky);box-shadow:0 0 0 3px var(--sky-l)}
+.sv .tag{display:inline-block;margin-left:8px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--sky);color:#fff;border-radius:99px;padding:2px 9px;vertical-align:middle}
+.pricing{background:var(--navy);color:#fff}
+.pricing .sh p{color:#a9bdd6}
+.ptable{width:100%;border-collapse:separate;border-spacing:0;background:var(--navy-2);border-radius:20px;overflow:hidden}
+.ptable th,.ptable td{padding:18px 22px;text-align:left;border-bottom:1px solid rgba(255,255,255,.08)}
+.ptable th{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#a9bdd6;font-weight:700}
+.ptable td{font-size:17px}.ptable td b{font-size:20px}
+.ptable td:last-child b{color:#8fd0ff}
+.ptable tr:last-child td{border:0}
+.pr-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:start}
+.addons{background:var(--navy-2);border-radius:20px;padding:26px}
+.addons h3{font-size:18px;margin-bottom:12px}
+.ad{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed rgba(255,255,255,.12);font-size:15.5px}
+.ad:last-child{border:0}
+.fine{color:#a9bdd6;font-size:14px;margin-top:18px}
+.how{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:h}
+.how div{counter-increment:h;background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
+.how div::before{content:counter(h);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;margin-bottom:14px}
+.how h3{font-size:18px;margin-bottom:4px}.how p{color:var(--mut);font-size:15px}
+.contact{background:var(--sky-l)}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.c-list{display:grid;gap:12px}
+.c-item{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.c-item small{display:block;font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--sky)}
+.c-item a,.c-item span{font-size:21px;font-weight:800;word-break:break-word}
+footer{padding:40px 0 120px;color:var(--mut);font-size:14px}
+.concept{border:1px dashed var(--sky);background:#fff;border-radius:12px;padding:14px;text-align:center;margin-bottom:22px;color:var(--navy)}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mbar{display:none}
+@media(max-width:960px){
+ header .nav>.btn{display:none}
+ .nav ul{display:none}.nav .btn{padding:10px 16px}
+ .hero-grid,.pr-grid,.c-grid{grid-template-columns:1fr}
+ .svc{grid-template-columns:1fr 1fr}.how{grid-template-columns:1fr 1fr}
+ .hero{padding:44px 0 60px}section{padding:70px 0}
+ .ptable th,.ptable td{padding:14px 14px}.ptable td{font-size:15px}.ptable td b{font-size:17px}
+ .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;bottom:0;left:0;right:0;z-index:30;padding:12px 4vw calc(12px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line)}
+}
+@media(max-width:560px){.svc,.how{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+ <a class="logo" href="#top"><span class="sun" aria-hidden="true"></span>Open Light Cleaning</a>
+ <nav aria-label="Main"><ul><li><a href="#services">Services</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#how">How it works</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+ <a class="btn btn-sky" href="tel:+13474748313">(347) 474-8313</a>
+</div></header>
+<main>
+<section class="hero" id="top"><div class="wrap hero-grid">
+ <div>
+  <span class="chip"><i></i>Available 24/7, 7 days a week</span>
+  <h1>A spotless home, <span>anywhere in NYC.</span></h1>
+  <p>Open Light Cleaning LLC provides reliable, detail-oriented cleaning for apartments, homes and move-in or move-out cleanings throughout New York City.</p>
+  <div class="ctas"><a class="btn btn-sky" href="mailto:openlightcleaning@gmail.com?subject=Free%20quote%20request&amp;body=Address%3A%0ABedrooms%2Fbathrooms%3A%0ACleaning%20type%3A%0APreferred%20date%3A">Get a free quote</a><a class="btn btn-line" href="#pricing">See rates</a></div>
+  <div class="boroughs" aria-label="Areas served"><span>Manhattan</span><span>Brooklyn</span><span>Queens</span><span>The Bronx</span><span>Staten Island</span></div>
+ </div>
+ <aside class="quote-card" aria-label="Rates at a glance">
+  <h2>Rates at a glance</h2>
+  <p class="s">Standard clean, by home size</p>
+  <div class="qc-row"><span>Studio / 1 bath</span><b>$150</b></div>
+  <div class="qc-row"><span>1 bed / 1 bath</span><b>$180</b></div>
+  <div class="qc-row"><span>2 bed / 1 bath</span><b>$240</b></div>
+  <div class="qc-row"><span>2 bed / 2 bath</span><b>$270</b></div>
+  <a class="btn btn-navy" href="tel:+13474748313">Call for a quote</a>
+ </aside>
+</div></section>
+
+<section id="services"><div class="wrap">
+ <div class="sh"><p class="lab">Services</p><h2 class="t">Cleaning for every kind of NYC space</h2><p>From studio apartments to multi-story homes, every clean is tailored to your space.</p></div>
+ <div class="svc">
+  <div class="sv"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3ea6ff" stroke-width="2"><path d="M3 11l9-7 9 7v9H3z"/></svg></div><h3>Standard cleaning</h3><p>Regular maintenance to keep your home fresh and tidy.</p></div>
+  <div class="sv"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3ea6ff" stroke-width="2"><path d="M12 3l2.5 6 6.5.5-5 4 1.5 6.5L12 16.5 6.5 20 8 13.5l-5-4 6.5-.5z"/></svg></div><h3>Deep cleaning</h3><p>A thorough, top-to-bottom scrub for every corner of your home.</p></div>
+  <div class="sv"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3ea6ff" stroke-width="2"><path d="M4 20V8l8-5 8 5v12M9 20v-6h6v6"/></svg></div><h3>Move-in cleaning</h3><p>Get your new place ready for a fresh start.</p></div>
+  <div class="sv"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3ea6ff" stroke-width="2"><path d="M3 7h13v10H3zM16 10h3l2 3v4h-5"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></div><h3>Move-out cleaning</h3><p>Help get your security deposit back with a professional clean.</p></div>
+  <div class="sv"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3ea6ff" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg></div><h3>Apartment cleaning</h3><p>Specialised cleaning for NYC apartments and condos.</p></div>
+  <div class="sv"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3ea6ff" stroke-width="2"><path d="M2 12l5-5 5 5v8H2zM12 12l5-5 5 5v8H12z"/></svg></div><h3>House cleaning</h3><p>Complete cleaning for townhouses and family homes.</p></div>
+  <div class="sv"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3ea6ff" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><h3>Weekly cleaning</h3><p>Consistent care for your home every week.</p></div>
+  <div class="sv hl"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3ea6ff" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 15h3"/></svg></div><h3>Biweekly cleaning <span class="tag">Most popular</span></h3><p>The most popular recurring service for busy families.</p></div>
+  <div class="sv"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3ea6ff" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><h3>Monthly cleaning</h3><p>A deep refresh once a month to maintain your space.</p></div>
+ </div>
+</div></section>
+
+<section class="pricing" id="pricing"><div class="wrap">
+ <div class="sh"><p class="lab">Pricing</p><h2 class="t">Simple, honest rates</h2><p>No hidden fees. Clear pricing by home size, with optional extras.</p></div>
+ <div class="pr-grid">
+  <table class="ptable">
+   <thead><tr><th scope="col">Home size</th><th scope="col">Standard</th><th scope="col">Deep clean</th></tr></thead>
+   <tbody>
+    <tr><td>Studio / 1 bath</td><td><b>$150</b></td><td><b>$200</b></td></tr>
+    <tr><td>1 bed / 1 bath</td><td><b>$180</b></td><td><b>$240</b></td></tr>
+    <tr><td>2 bed / 1 bath</td><td><b>$240</b></td><td><b>$300</b></td></tr>
+    <tr><td>2 bed / 2 bath</td><td><b>$270</b></td><td><b>$340</b></td></tr>
+    <tr><td>3 bed / 2 bath</td><td><b>$360</b></td><td><b>$430</b></td></tr>
+    <tr><td>4 bed / 3 bath</td><td><b>$460</b></td><td><b>$540</b></td></tr>
+   </tbody>
+  </table>
+  <div class="addons">
+   <h3>Add-on services</h3>
+   <div class="ad"><span>Inside oven</span><b>$45</b></div>
+   <div class="ad"><span>Interior windows</span><b>$40</b></div>
+   <div class="ad"><span>Inside refrigerator</span><b>$35</b></div>
+   <div class="ad"><span>Inside cabinets</span><b>$35</b></div>
+   <div class="ad"><span>Baseboards</span><b>$30</b></div>
+   <div class="ad"><span>Laundry fold</span><b>$25</b></div>
+   <div class="ad"><span>Extra bedroom</span><b>$50</b></div>
+   <div class="ad"><span>Extra bathroom</span><b>$40</b></div>
+  </div>
+ </div>
+ <p class="fine">Prices are estimates. The final quote is based on property size and condition.</p>
+</div></section>
+
+<section id="how"><div class="wrap">
+ <div class="sh"><p class="lab">How it works</p><h2 class="t">Four simple steps</h2></div>
+ <div class="how">
+  <div><h3>Request a quote</h3><p>Tell us about your space and what you need.</p></div>
+  <div><h3>Schedule</h3><p>Pick a date and time that works for you.</p></div>
+  <div><h3>Cleaning day</h3><p>The team arrives fully equipped.</p></div>
+  <div><h3>Enjoy</h3><p>Relax in your freshly cleaned home.</p></div>
+ </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap c-grid">
+ <div class="sh" style="margin:0"><p class="lab">Contact</p><h2 class="t">Get your free quote</h2><p>Send your address, number of bedrooms and bathrooms, and the type of clean you need. We're available 24/7.</p>
+  <div class="ctas" style="margin-top:26px"><a class="btn btn-sky" href="mailto:openlightcleaning@gmail.com?subject=Free%20quote%20request&amp;body=Address%3A%0ABedrooms%2Fbathrooms%3A%0ACleaning%20type%3A%0APreferred%20date%3A">Email for a quote</a><a class="btn btn-navy" href="tel:+13474748313">Call now</a></div>
+ </div>
+ <div class="c-list">
+  <div class="c-item"><small>Call</small><a href="tel:+13474748313">(347) 474-8313</a></div>
+  <div class="c-item"><small>Email</small><a href="mailto:openlightcleaning@gmail.com">openlightcleaning@gmail.com</a></div>
+  <div class="c-item"><small>Hours &amp; area</small><span>24/7, all five boroughs</span></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <p class="concept">Concept preview prepared for Open Light Cleaning LLC, not their official site yet.</p>
+ <div class="foot"><span>Open Light Cleaning LLC &middot; New York City</span><span>(347) 474-8313</span></div>
+</div></footer>
+<nav class="mbar" aria-label="Quick contact"><a class="btn btn-sky" href="tel:+13474748313">Call</a><a class="btn btn-navy" href="mailto:openlightcleaning@gmail.com?subject=Free%20quote%20request">Free quote</a></nav>
+</body>
+</html>
