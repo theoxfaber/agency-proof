@@ -2,187 +2,266 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Holly Bush, Belbroughton | Traditional Black Country pub &amp; restaurant</title>
-<meta name="description" content="The Holly Bush, 132 High Street, Belbroughton DY9 9TQ. Traditional Black Country pub with homemade food, real ales and a beer garden. Food served daily 12 to 9. Tel 01562 730 296.">
+<meta name="description" content="The Holly Bush, 132 High Street, Belbroughton DY9 9TQ. A traditional Black Country pub with homemade food, real ales, wines and a beer garden. Food served daily 12 to 9. Tel 01562 730 296.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#1f3a2d">
+<meta name="theme-color" content="#173226">
 <link rel="stylesheet" href="fonts.css">
 <style>
-:root{--green:#1f3a2d;--green-2:#173025;--cream:#f5efe2;--paper:#efe6d3;--brass:#b98d3e;--brass-l:#d9b56b;--ink:#1d211e;--mut:#5f665f;--line:#d9ccb2;--d:'Fraunces',Georgia,serif;--s:'Karla',system-ui,sans-serif}
+:root{--green:#173226;--green-2:#10261c;--green-3:#21432f;--cream:#f4ecdb;--paper:#fbf6ea;--brass:#c39a4b;--brass-l:#e2c27f;--ink:#1c1f1b;--mut:#5e655d;--line:#e0d3b5;--chalk:#2b2f2c;--d:'Fraunces',Georgia,serif;--s:'Karla',system-ui,sans-serif;--h:'Caveat',cursive;--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{background:var(--cream);color:var(--ink);font-family:var(--s);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1120px,92vw);margin:0 auto}
-header{position:sticky;top:0;z-index:20;background:var(--green);color:var(--cream);border-bottom:1px solid #2f5242}
-.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
-.logo{font-family:var(--d);font-size:24px;font-weight:700;letter-spacing:.01em}.logo span{color:var(--brass-l);font-style:italic;font-weight:500}
-.nav ul{display:flex;gap:28px;list-style:none;font-size:15px}
-.nav ul a{opacity:.85}.nav ul a:hover{opacity:1;color:var(--brass-l)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:6px;font-weight:600;font-size:15.5px;transition:.15s}
-.btn-brass{background:var(--brass);color:#1b140a}.btn-brass:hover{background:var(--brass-l)}
-.btn-line{border:1.5px solid currentColor}
-.hero{background:var(--green);color:var(--cream);padding:70px 0 0;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:60px;background:var(--cream);clip-path:polygon(0 100%,100% 100%,100% 0,0 100%)}
-.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center;padding-bottom:110px}
-.kicker{font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--brass-l);font-weight:600}
-h1{font-family:var(--d);font-weight:500;font-size:clamp(52px,8vw,112px);line-height:.95;margin:18px 0 24px}
-h1 em{color:var(--brass-l)}
-.hero p{font-size:19px;opacity:.88;max-width:520px;margin-bottom:32px}
-.ctas{display:flex;gap:12px;flex-wrap:wrap}
-.sign{border:2px solid var(--brass);border-radius:200px 200px 12px 12px;padding:46px 30px 34px;text-align:center;background:var(--green-2);box-shadow:inset 0 0 0 8px var(--green-2),inset 0 0 0 9px rgba(217,181,107,.5)}
-.sign .est{font-family:var(--d);font-size:15px;letter-spacing:.3em;text-transform:uppercase;color:var(--brass-l)}
-.sign svg{width:120px;margin:16px auto}
-.sign strong{display:block;font-family:var(--d);font-size:34px;font-weight:700;line-height:1.05}
-.sign small{display:block;margin-top:10px;font-size:14px;opacity:.8}
-.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:0;background:var(--paper);border:1px solid var(--line);border-radius:10px;margin-top:-30px;position:relative;z-index:2}
-.strip div{padding:24px 26px;border-right:1px solid var(--line)}.strip div:last-child{border:0}
-.strip b{display:block;font-family:var(--d);font-size:24px;font-weight:700;color:var(--green)}
-.strip span{color:var(--mut);font-size:15px}
-section{padding:90px 0}
-h2{font-family:var(--d);font-weight:500;font-size:clamp(38px,4.6vw,58px);line-height:1.02;color:var(--green)}
-h2 em{color:var(--brass)}
-.intro{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
-.feats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.feats li{list-style:none;background:#fff8ea;border:1px solid var(--line);border-radius:8px;padding:16px 18px;font-weight:600;display:flex;gap:10px;align-items:center}
-.feats li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--brass);flex:none}
-.menu{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.menu-top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:40px}
-.menu-top p{max-width:420px;color:var(--mut)}
-.mcols{display:grid;grid-template-columns:1.25fr 1fr;gap:50px}
-.mgroup{margin-bottom:40px}
-.mgroup h3{font-family:var(--d);font-size:28px;color:var(--green);font-weight:700;display:flex;align-items:center;gap:14px;margin-bottom:8px}
-.mgroup h3::after{content:"";flex:1;height:1px;background:var(--brass)}
-.dish{display:grid;grid-template-columns:1fr auto;gap:2px 18px;padding:13px 0;border-bottom:1px dotted #c7b894}
-.dish h4{font-size:17px;font-weight:600}
-.dish .p{font-family:var(--d);font-weight:700;font-size:19px;color:var(--green)}
-.dish p{grid-column:1/-1;color:var(--mut);font-size:15px;line-height:1.45}
-.allergy{background:var(--green);color:var(--cream);border-radius:10px;padding:22px 24px;font-size:15.5px}
-.allergy b{color:var(--brass-l)}
-.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}
-.hours{list-style:none;margin-top:22px}
-.hours li{display:flex;justify-content:space-between;padding:15px 0;border-bottom:1px solid var(--line)}
-.hours b{font-family:var(--d);font-size:20px;color:var(--green)}
-.food{margin-top:16px;background:#fff8ea;border-left:4px solid var(--brass);padding:14px 18px;font-weight:600}
-.addr{font-family:var(--d);font-size:30px;line-height:1.25;color:var(--green);margin:20px 0}
-footer{background:var(--green);color:var(--cream);padding:44px 0 120px;font-size:14.5px}
-.concept{border:1px dashed var(--brass);border-radius:8px;padding:14px;text-align:center;margin-bottom:22px}
-.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;opacity:.85}
+body{background:var(--cream);color:var(--ink);font-family:var(--s);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{width:min(1200px,90vw);margin:0 auto}
+.js [data-r]{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.7,.2,1) var(--rd,0ms),transform .8s cubic-bezier(.2,.7,.2,1) var(--rd,0ms)}
+.js [data-r].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+header{position:absolute;top:0;left:0;right:0;z-index:30;color:var(--cream)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:86px;border-bottom:1px solid rgba(226,194,127,.22)}
+.logo{font-family:var(--d);font-size:23px;font-weight:700;letter-spacing:.01em}.logo i{font-weight:500;color:var(--brass-l)}
+.nav ul{display:flex;gap:34px;list-style:none;font-size:14px;letter-spacing:.16em;text-transform:uppercase}
+.nav ul a{opacity:.8;transition:opacity .2s}.nav ul a:hover{opacity:1;color:var(--brass-l)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:4px;font-weight:700;font-size:15px;letter-spacing:.03em;transition:.25s var(--ease)}
+.btn-brass{background:var(--brass);color:#1d1406}.btn-brass:hover{background:var(--brass-l);transform:translateY(-2px)}
+.btn-line{border:1.5px solid rgba(244,236,219,.45);color:var(--cream)}.btn-line:hover{border-color:var(--brass-l);color:var(--brass-l)}
+.btn-dk{border:1.5px solid var(--green);color:var(--green)}.btn-dk:hover{background:var(--green);color:var(--cream)}
+/* hero */
+.hero{background:var(--green);color:var(--cream);position:relative;overflow:hidden;padding:150px 0 140px}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 78% 30%,rgba(226,194,127,.16),transparent 70%),repeating-linear-gradient(90deg,rgba(255,255,255,.018) 0 2px,transparent 2px 120px)}
+.hgrid{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center;position:relative}
+.kick{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--brass-l);font-weight:700}
+h1{font-family:var(--d);font-weight:500;font-size:clamp(58px,8.6vw,132px);line-height:.9;letter-spacing:-.02em;margin:20px 0 28px}
+h1 em{font-style:italic;color:var(--brass-l)}
+.hero p{font-size:20px;opacity:.86;max-width:540px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+/* hanging sign */
+.signwrap{position:relative;justify-self:center;width:min(400px,80vw);height:520px}
+.bracket{position:absolute;top:0;left:0;width:100%;height:60px}
+.sign{position:absolute;top:48px;left:50%;width:310px;margin-left:-155px;transform-origin:50% -10px;animation:swing 5s ease-in-out infinite}
+@keyframes swing{0%,100%{transform:rotate(2.4deg)}50%{transform:rotate(-2.4deg)}}
+.chains{display:flex;justify-content:space-between;padding:0 40px;height:44px}
+.chains i{width:2px;background:repeating-linear-gradient(var(--brass) 0 6px,transparent 6px 9px)}
+.board{background:linear-gradient(160deg,#1d3d2d,#10261c);border:3px solid var(--brass);border-radius:14px;padding:34px 22px 28px;text-align:center;box-shadow:inset 0 0 0 6px #10261c,inset 0 0 0 7px rgba(226,194,127,.5),0 40px 60px -30px rgba(0,0,0,.6)}
+.board small{display:block;font-size:11px;letter-spacing:.36em;text-transform:uppercase;color:var(--brass-l)}
+.board strong{display:block;font-family:var(--d);font-size:46px;line-height:1;margin:14px 0 6px}
+.board em{font-family:var(--d);font-style:italic;color:var(--brass-l);font-size:20px}
+.board svg{width:96px;margin:16px auto 10px;display:block}
+.board .est{font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;opacity:.7}
+.wave{position:absolute;left:0;right:0;bottom:-1px;height:70px;color:var(--cream)}
+/* today strip */
+.today{position:relative;z-index:3;margin-top:-62px}
+.tgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;background:var(--paper);border:1px solid var(--line);border-radius:10px;box-shadow:0 30px 60px -40px rgba(23,50,38,.6);overflow:hidden}
+.tgrid>div{padding:26px 28px;border-right:1px solid var(--line)}.tgrid>div:last-child{border:0}
+.tgrid small{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);font-weight:700}
+.tgrid b{display:block;font-family:var(--d);font-size:25px;color:var(--green);margin-top:6px;line-height:1.15}
+.tgrid .live{display:flex;align-items:center;gap:10px}
+.lamp{width:12px;height:12px;border-radius:50%;background:#b9ae95;flex:none}
+.lamp.on{background:#e0a72c;box-shadow:0 0 0 5px rgba(224,167,44,.18),0 0 18px rgba(224,167,44,.8)}
+section{padding:120px 0}
+h2{font-family:var(--d);font-weight:500;font-size:clamp(44px,5.6vw,80px);line-height:.98;letter-spacing:-.015em;color:var(--green)}
+h2 em{font-style:italic;color:var(--brass)}
+/* intro */
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:end}
+.intro p{color:var(--mut);font-size:18.5px;max-width:520px}
+.feats{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin-top:70px;border-top:2px solid var(--green);border-bottom:1px solid var(--line)}
+.feat{padding:28px 16px 24px;text-align:center;border-right:1px solid var(--line)}.feat:last-child{border:0}
+.feat svg{width:40px;height:40px;margin-bottom:14px;color:var(--brass)}
+.feat b{display:block;font-family:var(--d);font-size:19px;color:var(--green);line-height:1.2;font-weight:500}
+/* menu */
+.menu{background:var(--green);color:var(--cream);position:relative}
+.menu h2{color:var(--cream)}.menu h2 em{color:var(--brass-l)}
+.mtop{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.mtop p{max-width:400px;opacity:.8}
+.tabs{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:-1px;position:relative;z-index:2}
+.tabs button{padding:14px 24px;border-radius:8px 8px 0 0;font-family:var(--d);font-size:19px;color:rgba(244,236,219,.7);border:1px solid transparent;transition:.2s}
+.tabs button:hover{color:var(--cream)}
+.tabs button[aria-selected=true]{background:var(--paper);color:var(--green);border-color:var(--paper)}
+.card{background:var(--paper);color:var(--ink);border-radius:0 10px 10px 10px;padding:50px 54px;position:relative;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+.card::before{content:"";position:absolute;inset:12px;border:1px solid var(--line);border-radius:6px;pointer-events:none}
+.pane{display:none}.pane.on{display:grid;grid-template-columns:1fr 1fr;gap:4px 60px;animation:fade .5s var(--ease)}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+.dish{padding:16px 0;border-bottom:1px dotted #cdbd98;break-inside:avoid}
+.dish .row{display:flex;align-items:baseline;gap:12px}
+.dish h4{font-family:var(--d);font-size:20.5px;font-weight:600;color:var(--green)}
+.dish .row::after{content:"";flex:1;order:2;border-bottom:1.5px dotted #b7a57f;transform:translateY(-5px)}
+.dish .p{order:3;font-family:var(--d);font-weight:700;font-size:20px;color:var(--ink)}
+.dish p{color:var(--mut);font-size:15px;line-height:1.45;margin-top:4px}
+.allergy{margin-top:30px;display:flex;gap:16px;align-items:center;background:var(--cream);border-radius:8px;padding:16px 20px;font-size:15px;color:var(--mut)}
+.allergy b{color:var(--green)}
+/* chalkboard */
+.chalk{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.board2{background:radial-gradient(120% 120% at 30% 20%,#363b37,var(--chalk));border:14px solid #6d4a2b;border-radius:6px;padding:40px 44px;color:#f2efe6;font-family:var(--h);box-shadow:inset 0 0 40px rgba(0,0,0,.5),0 30px 60px -30px rgba(0,0,0,.5);transform:rotate(-1deg)}
+.board2 h3{font-family:var(--h);font-size:48px;font-weight:600;line-height:1;margin-bottom:16px;color:#fff}
+.board2 li{list-style:none;font-size:30px;line-height:1.4;display:flex;justify-content:space-between;gap:20px;border-bottom:1px dashed rgba(242,239,230,.2)}
+.board2 li span:last-child{color:#f5d28a}
+.board2 p{font-size:24px;margin-top:16px;color:#d6d2c6}
+/* visit */
+.visit{background:var(--paper);border-top:1px solid var(--line)}
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+.hours{list-style:none;margin-top:40px}
+.hours li{display:flex;justify-content:space-between;align-items:center;padding:17px 0;border-bottom:1px solid var(--line)}
+.hours b{font-family:var(--d);font-size:22px;color:var(--green);font-weight:600}
+.hours li.today span::after{content:"Today";margin-left:10px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;background:var(--green);color:var(--cream);padding:3px 9px;border-radius:4px}
+.food{margin-top:20px;display:flex;align-items:center;gap:12px;background:var(--cream);border-left:4px solid var(--brass);padding:16px 18px;font-weight:700;color:var(--green)}
+.addr{font-family:var(--d);font-size:clamp(32px,3.4vw,46px);line-height:1.15;color:var(--green);margin:24px 0 10px}
+.tel{display:block;font-family:var(--d);font-style:italic;font-size:clamp(30px,3vw,40px);color:var(--brass);margin-bottom:26px}
+footer{background:var(--green-2);color:var(--cream);padding:46px 0 130px;font-size:14.5px}
+.concept{border:1px dashed var(--brass);border-radius:8px;padding:15px;text-align:center;margin-bottom:22px}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;opacity:.8}
 .mbar{display:none}
-@media(max-width:900px){
- header .nav>.btn{display:none}
- .nav ul{display:none}.nav .btn{padding:10px 16px}
- .hero-grid,.intro,.mcols,.visit-grid{grid-template-columns:1fr;gap:40px}
- .sign{max-width:320px;margin:0 auto}
- .strip{grid-template-columns:1fr}.strip div{border-right:0;border-bottom:1px solid var(--line)}
- section{padding:70px 0}
- .mbar{display:grid;grid-template-columns:1.3fr 1fr;gap:10px;position:fixed;bottom:0;left:0;right:0;z-index:30;padding:12px 4vw calc(12px + env(safe-area-inset-bottom));background:var(--green);border-top:1px solid #2f5242;color:var(--cream)}
+@media(max-width:960px){
+ .nav ul,header .nav>.btn{display:none}.nav{height:70px}
+ .hero{padding:110px 0 120px}
+ .hgrid,.intro,.vgrid,.chalk{grid-template-columns:1fr;gap:40px}
+ .signwrap{height:400px;width:300px}.sign{width:240px;margin-left:-120px}
+ .tgrid{grid-template-columns:1fr 1fr}.tgrid>div:nth-child(2){border-right:0}.tgrid>div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+ .feats{grid-template-columns:repeat(3,1fr)}.feat:nth-child(3){border-right:0}.feat:nth-child(-n+3){border-bottom:1px solid var(--line)}
+ section{padding:84px 0}
+ .card{padding:30px 22px}.pane.on{grid-template-columns:1fr}
+ .board2{padding:28px 24px}.board2 li{font-size:25px}
+ .mbar{display:grid;grid-template-columns:1.3fr 1fr;gap:10px;position:fixed;bottom:0;left:0;right:0;z-index:50;padding:12px 4vw calc(12px + env(safe-area-inset-bottom));background:rgba(23,50,38,.97);border-top:1px solid #2f5242}
 }
-@media(max-width:480px){.feats{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
- <a class="logo" href="#top">The Holly Bush <span>Belbroughton</span></a>
- <nav aria-label="Main"><ul><li><a href="#menu">Menu</a></li><li><a href="#pub">The pub</a></li><li><a href="#visit">Hours &amp; find us</a></li></ul></nav>
- <a class="btn btn-brass" href="tel:01562730296">Call the pub</a>
+ <a class="logo" href="#top">The Holly Bush <i>Belbroughton</i></a>
+ <nav aria-label="Main"><ul><li><a href="#menu">Menu</a></li><li><a href="#pub">The pub</a></li><li><a href="#visit">Find us</a></li></ul></nav>
+ <a class="btn btn-brass" href="tel:01562730296">Call 01562 730 296</a>
 </div></header>
-<main>
-<section class="hero" id="top"><div class="wrap hero-grid">
- <div>
-  <p class="kicker">132 High Street &middot; Belbroughton</p>
-  <h1>A proper Black Country <em>local</em></h1>
-  <p>Nestled in the heart of Belbroughton, The Holly Bush is a traditional Black Country pub serving hearty, homemade food and a fine selection of ales and wines.</p>
-  <div class="ctas"><a class="btn btn-brass" href="#menu">See the menu</a><a class="btn btn-line" href="tel:01562730296">Call 01562 730 296</a></div>
+<main id="top">
+<section class="hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kick">Pub &amp; restaurant &middot; Belbroughton</p>
+   <h1>Homemade food <span style="white-space:nowrap">&amp; <em>real ales.</em></span></h1>
+   <p>Nestled in the heart of Belbroughton, The Holly Bush is a traditional Black Country pub serving hearty, homemade food and a fine selection of ales and wines.</p>
+   <div class="ctas"><a class="btn btn-brass" href="#menu">See the menu</a><a class="btn btn-line" href="tel:01562730296">Call the pub</a></div>
+  </div>
+  <div class="signwrap" aria-hidden="true">
+   <svg class="bracket" viewBox="0 0 360 60"><path d="M20 10h320" stroke="#c39a4b" stroke-width="6" stroke-linecap="round"/><path d="M20 10c0 30 20 40 50 40" stroke="#c39a4b" stroke-width="3" fill="none"/><circle cx="20" cy="10" r="9" fill="#c39a4b"/></svg>
+   <div class="sign">
+    <div class="chains"><i></i><i></i></div>
+    <div class="board">
+     <small>Pub &amp; Restaurant</small>
+     <svg viewBox="0 0 100 80"><path d="M50 8c6 10 16 13 26 11-4 8-3 17 3 23-9 0-17 6-20 15-5-8-14-11-22-8 2-9-3-18-12-21 9-3 15-11 15-20z" fill="none" stroke="#e2c27f" stroke-width="2.2"/><circle cx="44" cy="58" r="6" fill="#b8402f"/><circle cx="56" cy="63" r="6" fill="#b8402f"/><circle cx="49" cy="70" r="6" fill="#b8402f"/></svg>
+     <strong>The Holly Bush</strong>
+     <em>Belbroughton</em>
+     <p class="est" style="margin-top:12px">Traditional Black Country Pub</p>
+    </div>
+   </div>
+  </div>
  </div>
- <div class="sign" aria-hidden="true">
-  <span class="est">Pub &amp; Restaurant</span>
-  <svg viewBox="0 0 120 120" fill="none"><g stroke="#d9b56b" stroke-width="2"><path d="M60 14c8 14 22 18 34 16-6 10-4 22 4 30-12 0-22 8-26 20-6-10-18-14-28-10 2-12-4-24-16-28 12-4 20-14 20-28 4 0 8 0 12 0z"/></g><circle cx="52" cy="78" r="7" fill="#b98d3e"/><circle cx="66" cy="84" r="7" fill="#b98d3e"/><circle cx="58" cy="94" r="7" fill="#b98d3e"/></svg>
-  <strong>The Holly Bush</strong>
-  <small>Traditional Black Country Pub</small>
- </div>
-</div></section>
-<div class="wrap"><div class="strip">
- <div><b>Food daily</b><span>Served 12:00 to 21:00</span></div>
- <div><b>Real ales</b><span>Plus a fine selection of wines</span></div>
- <div><b>Beer garden</b><span>Family and dog friendly</span></div>
-</div></div>
+ <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70V40c240 30 480 30 720 0s480-30 720 0v30Z" fill="currentColor"/></svg>
+</section>
 
-<section id="pub"><div class="wrap intro">
- <div>
-  <h2>Homemade food, <em>real ales</em>, and a warm welcome</h2>
+<div class="today"><div class="wrap"><div class="tgrid" data-r>
+ <div><small>Right now</small><b class="live"><span class="lamp" id="lp"></span><span id="pubst">Opening hours</span></b></div>
+ <div><small>Kitchen</small><b id="kit">Food 12:00 &ndash; 21:00</b></div>
+ <div><small>On the bar</small><b>Real ales &amp; wines</b></div>
+ <div><small>Outside</small><b>Beer garden</b></div>
+</div></div></div>
+
+<section id="pub"><div class="wrap">
+ <div class="intro">
+  <h2 data-r>A traditional local, <em>at the heart</em> of the village.</h2>
+  <p data-r="100">Hearty, home-cooked food, real ales on the bar and a beer garden for sunny days. Bring the family, and bring the dog.</p>
  </div>
- <ul class="feats">
-  <li>Traditional Black Country pub</li><li>Home-cooked food</li><li>Real ales</li><li>Beer garden</li><li>Family friendly</li><li>Dog friendly</li>
- </ul>
+ <div class="feats">
+  <div class="feat" data-r><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 34V16l14-9 14 9v18M15 34V23h10v11"/></svg><b>Traditional Black Country pub</b></div>
+  <div class="feat" data-r="60"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 20h24a12 12 0 0 1-24 0ZM6 20h28M14 12c0-3 3-3 3-6M21 12c0-3 3-3 3-6"/></svg><b>Home-cooked food</b></div>
+  <div class="feat" data-r="120"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M11 8h16l-2 26H13ZM27 14h4a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-5M12 14h15"/></svg><b>Real ales</b></div>
+  <div class="feat" data-r="180"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 34V20M20 20c-8 0-11-6-11-11 6 0 11 4 11 11Zm0 0c8 0 11-6 11-11-6 0-11 4-11 11ZM8 34h24"/></svg><b>Beer garden</b></div>
+  <div class="feat" data-r="240"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="14" cy="11" r="4"/><circle cx="27" cy="13" r="3"/><path d="M7 34V24a7 7 0 0 1 14 0v10M22 34v-8a5 5 0 0 1 10 0v8"/></svg><b>Family friendly</b></div>
+  <div class="feat" data-r="300"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 14l-2-6 6 3h12l6-3-2 6v8c0 7-5 12-10 12s-10-5-10-12Z"/><circle cx="16" cy="19" r="1.2" fill="currentColor"/><circle cx="24" cy="19" r="1.2" fill="currentColor"/><path d="M18 25h4l-2 2Z"/></svg><b>Dog friendly</b></div>
+ </div>
 </div></section>
 
 <section class="menu" id="menu"><div class="wrap">
- <div class="menu-top"><h2>The <em>menu</em></h2><p>All food is freshly prepared to order. Call the pub with any questions.</p></div>
- <div class="mcols">
-  <div>
-   <div class="mgroup"><h3>Mains</h3>
-    <div class="dish"><h4>Ham &amp; Eggs</h4><span class="p">&pound;15.00</span><p>Hand-carved honey roasted ham, two free-range eggs, homemade chips, peas or beans.</p></div>
-    <div class="dish"><h4>Proper Black Country Faggots</h4><span class="p">&pound;15.90</span><p>Supplied by a local butcher, with homemade chips or mash, peas or mushy peas, and gravy.</p></div>
-    <div class="dish"><h4>The Holly Bush Steak &amp; Mushroom Pie</h4><span class="p">&pound;16.90</span><p>Homemade, served with homemade chips, peas or mushy peas.</p></div>
-    <div class="dish"><h4>The Farmers Chicken &amp; Mushroom Pie</h4><span class="p">&pound;15.90</span><p>Homemade chicken and mushroom pie with homemade chips, peas or mushy peas.</p></div>
-    <div class="dish"><h4>The Bells Burger</h4><span class="p">&pound;17.90</span><p>8oz beef burger topped with homemade chilli, mushrooms, onion and salad.</p></div>
-    <div class="dish"><h4>Breaded Chicken</h4><span class="p">&pound;16.90</span><p>Homemade breadcrumb available, please ask.</p></div>
-    <div class="dish"><h4>Cheese &amp; Potato Pie</h4><span class="p">&pound;15.50</span></div>
-    <div class="dish"><h4>Vegetable Lasagne</h4><span class="p">&pound;16.90</span><p>Roasted Mediterranean vegetables in a rich tomato sauce.</p></div>
-    <div class="dish"><h4>Proper Vegetable Curry</h4><span class="p">&pound;16.90</span><p>Vegetables and spices, served with rice.</p></div>
-    <div class="dish"><h4>Fish &amp; Chips</h4><span class="p">&pound;16.90</span><p>Traditional cod in Heavy Hammer beer batter, with peas, mushy peas or salad.</p></div>
-    <div class="dish"><h4>Fish Combo</h4><span class="p">&pound;15.90</span><p>Battered cod with homemade chips and peas, mushy peas or salad.</p></div>
-    <div class="dish"><h4>Whole Tail Scampi</h4><span class="p">&pound;16.00</span><p>Breaded scampi with homemade chips and peas, mushy peas or salad.</p></div>
-    <div class="dish"><h4>The Holly Bush Lunch Special</h4><span class="p">&pound;17.90</span><p>Finished with homemade chips and peas, mushy peas or salad.</p></div>
-    <div class="dish"><h4>8oz Sirloin Steak</h4><span class="p">&pound;23.00</span><p>From a local butcher, with homemade chips, mushrooms, onion rings and tomato.</p></div>
-   </div>
+ <div class="mtop"><h2 data-r>The <em>menu</em></h2><p data-r="100">All food is freshly prepared to order and served daily from 12:00 to 21:00.</p></div>
+ <div class="tabs" role="tablist" aria-label="Menu sections">
+  <button role="tab" aria-selected="true" aria-controls="m1" id="b1">Mains</button>
+  <button role="tab" aria-selected="false" aria-controls="m2" id="b2">Bostin Cobs</button>
+  <button role="tab" aria-selected="false" aria-controls="m3" id="b3">Sides</button>
+  <button role="tab" aria-selected="false" aria-controls="m4" id="b4">Kids</button>
+ </div>
+ <div class="card">
+  <div class="pane on" id="m1" role="tabpanel" aria-labelledby="b1">
+   <div class="dish"><div class="row"><h4>Ham &amp; Eggs</h4><span class="p">&pound;15.00</span></div><p>Hand-carved honey roasted ham, two free-range eggs, homemade chips, peas or beans.</p></div>
+   <div class="dish"><div class="row"><h4>Proper Black Country Faggots</h4><span class="p">&pound;15.90</span></div><p>From a local butcher, with homemade chips or mash, peas or mushy peas, and gravy.</p></div>
+   <div class="dish"><div class="row"><h4>Holly Bush Steak &amp; Mushroom Pie</h4><span class="p">&pound;16.90</span></div><p>Homemade, with homemade chips, peas or mushy peas.</p></div>
+   <div class="dish"><div class="row"><h4>Farmers Chicken &amp; Mushroom Pie</h4><span class="p">&pound;15.90</span></div><p>Homemade, with homemade chips, peas or mushy peas.</p></div>
+   <div class="dish"><div class="row"><h4>The Bells Burger</h4><span class="p">&pound;17.90</span></div><p>8oz beef burger topped with homemade chilli, mushrooms, onion and salad.</p></div>
+   <div class="dish"><div class="row"><h4>Breaded Chicken</h4><span class="p">&pound;16.90</span></div><p>Homemade breadcrumb available, please ask.</p></div>
+   <div class="dish"><div class="row"><h4>Cheese &amp; Potato Pie</h4><span class="p">&pound;15.50</span></div></div>
+   <div class="dish"><div class="row"><h4>Vegetable Lasagne</h4><span class="p">&pound;16.90</span></div><p>Roasted Mediterranean vegetables in a rich tomato sauce.</p></div>
+   <div class="dish"><div class="row"><h4>Proper Vegetable Curry</h4><span class="p">&pound;16.90</span></div><p>Vegetables and spices, served with rice.</p></div>
+   <div class="dish"><div class="row"><h4>Fish &amp; Chips</h4><span class="p">&pound;16.90</span></div><p>Traditional cod in Heavy Hammer beer batter, with peas, mushy peas or salad.</p></div>
+   <div class="dish"><div class="row"><h4>Fish Combo</h4><span class="p">&pound;15.90</span></div><p>Battered cod with homemade chips and peas, mushy peas or salad.</p></div>
+   <div class="dish"><div class="row"><h4>Whole Tail Scampi</h4><span class="p">&pound;16.00</span></div><p>Breaded scampi with homemade chips and peas, mushy peas or salad.</p></div>
+   <div class="dish"><div class="row"><h4>Holly Bush Lunch Special</h4><span class="p">&pound;17.90</span></div><p>Finished with homemade chips and peas, mushy peas or salad.</p></div>
+   <div class="dish"><div class="row"><h4>8oz Sirloin Steak</h4><span class="p">&pound;23.00</span></div><p>From a local butcher, with homemade chips, mushrooms, onion rings and tomato.</p></div>
   </div>
-  <div>
-   <div class="mgroup"><h3>Bostin Cobs</h3>
-    <div class="dish"><h4>Cheese, Ham or Beef</h4><span class="p">&pound;4.00</span><p>Served with salad.</p></div>
-    <div class="dish"><h4>Hot Pork &amp; Stuffing</h4><span class="p">&pound;5.00</span><p>Served with salad.</p></div>
-    <div class="dish"><h4>Add cheese, mushrooms or beef</h4><span class="p">&pound;2.00</span></div>
-    <div class="dish"><h4>Large Mixed Salad</h4><span class="p">&pound;4.00</span></div>
-    <div class="dish"><h4>Pickled onion, large / small</h4><span class="p">&pound;0.80 / &pound;0.40</span></div>
-    <div class="dish"><h4>Branston pickle, brown or red sauce</h4><span class="p">&pound;0.30</span></div>
-   </div>
-   <div class="mgroup"><h3>Sides</h3>
-    <div class="dish"><h4>Proper Homemade Chips</h4><span class="p">&pound;4.00</span></div>
-    <div class="dish"><h4>Cheesy Homemade Chips</h4><span class="p">&pound;5.00</span></div>
-    <div class="dish"><h4>Large Onion Rings</h4><span class="p">&pound;5.00</span></div>
-    <div class="dish"><h4>Halloumi Fries</h4><span class="p">&pound;5.00</span></div>
-    <div class="dish"><h4>Homemade Sausage Roll</h4><span class="p">&pound;3.50</span></div>
-    <div class="dish"><h4>Butchers Pork &amp; Egg Pie</h4><span class="p">&pound;3.00</span></div>
-    <div class="dish"><h4>Black Country Gravy, large / small jug</h4><span class="p">&pound;2.50 / &pound;1.50</span></div>
-   </div>
-   <div class="mgroup"><h3>Kids</h3>
-    <div class="dish"><h4>Kids Cheese &amp; Potato Pie</h4><span class="p">&pound;7.50</span><p>Homemade, with garlic ciabatta bread.</p></div>
-    <div class="dish"><h4>Kids Spaghetti Bolognese</h4><span class="p">&pound;8.00</span><p>Homemade, with garlic ciabatta bread.</p></div>
-    <div class="dish"><h4>Butchers Sausage</h4><span class="p">&pound;7.00</span></div>
-    <div class="dish"><h4>Chicken Nuggets</h4><span class="p">&pound;7.00</span></div>
-    <div class="dish"><h4>Mini Fish (battered cod)</h4><span class="p">&pound;8.00</span></div>
-    <div class="dish"><h4>Kids Scampi</h4><span class="p">&pound;8.00</span></div>
-   </div>
-   <p class="allergy"><b>Allergies or dietary needs?</b> All food is freshly prepared to order. Please tell our staff about any allergies or dietary requirements.</p>
+  <div class="pane" id="m2" role="tabpanel" aria-labelledby="b2">
+   <div class="dish"><div class="row"><h4>Cheese, Ham or Beef</h4><span class="p">&pound;4.00</span></div><p>Served with salad.</p></div>
+   <div class="dish"><div class="row"><h4>Hot Pork &amp; Stuffing</h4><span class="p">&pound;5.00</span></div><p>Served with salad.</p></div>
+   <div class="dish"><div class="row"><h4>Add cheese, mushrooms or beef</h4><span class="p">&pound;2.00</span></div></div>
+   <div class="dish"><div class="row"><h4>Large Mixed Salad</h4><span class="p">&pound;4.00</span></div></div>
+   <div class="dish"><div class="row"><h4>Large Pickled Onion</h4><span class="p">&pound;0.80</span></div></div>
+   <div class="dish"><div class="row"><h4>Small Pickled Onions</h4><span class="p">&pound;0.40</span></div></div>
+   <div class="dish"><div class="row"><h4>Branston Pickle</h4><span class="p">&pound;0.30</span></div></div>
+   <div class="dish"><div class="row"><h4>Brown or Red Sauce</h4><span class="p">&pound;0.30</span></div></div>
   </div>
+  <div class="pane" id="m3" role="tabpanel" aria-labelledby="b3">
+   <div class="dish"><div class="row"><h4>Proper Homemade Chips</h4><span class="p">&pound;4.00</span></div></div>
+   <div class="dish"><div class="row"><h4>Cheesy Homemade Chips</h4><span class="p">&pound;5.00</span></div></div>
+   <div class="dish"><div class="row"><h4>Large Onion Rings</h4><span class="p">&pound;5.00</span></div></div>
+   <div class="dish"><div class="row"><h4>Halloumi Fries</h4><span class="p">&pound;5.00</span></div></div>
+   <div class="dish"><div class="row"><h4>Homemade Sausage Roll</h4><span class="p">&pound;3.50</span></div></div>
+   <div class="dish"><div class="row"><h4>Butchers Pork &amp; Egg Pie</h4><span class="p">&pound;3.00</span></div></div>
+   <div class="dish"><div class="row"><h4>Black Country Gravy, large jug</h4><span class="p">&pound;2.50</span></div></div>
+   <div class="dish"><div class="row"><h4>Black Country Gravy, small jug</h4><span class="p">&pound;1.50</span></div></div>
+  </div>
+  <div class="pane" id="m4" role="tabpanel" aria-labelledby="b4">
+   <div class="dish"><div class="row"><h4>Kids Cheese &amp; Potato Pie</h4><span class="p">&pound;7.50</span></div><p>Homemade, with garlic ciabatta bread.</p></div>
+   <div class="dish"><div class="row"><h4>Kids Spaghetti Bolognese</h4><span class="p">&pound;8.00</span></div><p>Homemade, with garlic ciabatta bread.</p></div>
+   <div class="dish"><div class="row"><h4>Butchers Sausage</h4><span class="p">&pound;7.00</span></div></div>
+   <div class="dish"><div class="row"><h4>Chicken Nuggets</h4><span class="p">&pound;7.00</span></div></div>
+   <div class="dish"><div class="row"><h4>Mini Fish (battered cod)</h4><span class="p">&pound;8.00</span></div></div>
+   <div class="dish"><div class="row"><h4>Kids Scampi</h4><span class="p">&pound;8.00</span></div></div>
+  </div>
+  <p class="allergy"><b>Allergies or dietary needs?</b> All food is freshly prepared to order. Please tell our staff about any allergies or dietary requirements.</p>
  </div>
 </div></section>
 
-<section id="visit"><div class="wrap visit-grid">
- <div>
-  <h2>Opening <em>hours</em></h2>
-  <ul class="hours">
-   <li><span>Monday to Thursday</span><b>12:00 to 23:00</b></li>
-   <li><span>Friday &amp; Saturday</span><b>12:00 to 00:00</b></li>
-   <li><span>Sunday</span><b>12:00 to 22:30</b></li>
-  </ul>
-  <p class="food">Food served daily, 12:00 to 21:00</p>
+<section><div class="wrap chalk">
+ <div class="board2" data-r>
+  <h3>Bostin Cobs</h3>
+  <ul><li><span>Cheese, ham or beef</span><span>&pound;4</span></li><li><span>Hot pork &amp; stuffing</span><span>&pound;5</span></li><li><span>Add cheese or mushrooms</span><span>&pound;2</span></li></ul>
+  <p>All served with salad</p>
  </div>
  <div>
-  <h2>Find <em>us</em></h2>
-  <p class="addr">The Holly Bush<br>132 High Street<br>Belbroughton DY9 9TQ</p>
-  <div class="ctas"><a class="btn btn-brass" href="tel:01562730296">Call 01562 730 296</a><a class="btn btn-line" style="color:var(--green)" href="https://www.google.com/maps/search/?api=1&amp;query=The%20Holly%20Bush%2C%20132%20High%20Street%2C%20Belbroughton%20DY9%209TQ" rel="noopener">Get directions</a></div>
+  <h2 data-r>A cob, a pint, <em>a proper local.</em></h2>
+  <p style="color:var(--mut);margin-top:20px;font-size:18.5px" data-r="100">From Black Country faggots and homemade pies to a sirloin from the local butcher, there's something on the menu for everyone, kids included.</p>
+  <div class="ctas" data-r="200"><a class="btn btn-dk" href="#menu">Full menu</a></div>
+ </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap vgrid">
+ <div>
+  <h2 data-r>Opening <em>hours</em></h2>
+  <ul class="hours" id="hrs">
+   <li data-d="1"><span>Monday</span><b>12:00 &ndash; 23:00</b></li><li data-d="2"><span>Tuesday</span><b>12:00 &ndash; 23:00</b></li><li data-d="3"><span>Wednesday</span><b>12:00 &ndash; 23:00</b></li><li data-d="4"><span>Thursday</span><b>12:00 &ndash; 23:00</b></li><li data-d="5"><span>Friday</span><b>12:00 &ndash; 00:00</b></li><li data-d="6"><span>Saturday</span><b>12:00 &ndash; 00:00</b></li><li data-d="0"><span>Sunday</span><b>12:00 &ndash; 22:30</b></li>
+  </ul>
+  <p class="food"><span class="lamp" id="lp2"></span>Food served daily, 12:00 to 21:00</p>
+ </div>
+ <div>
+  <h2 data-r>Find <em>us</em></h2>
+  <p class="addr">132 High Street<br>Belbroughton<br>DY9 9TQ</p>
+  <a class="tel" href="tel:01562730296">01562 730 296</a>
+  <div class="ctas"><a class="btn btn-brass" href="tel:01562730296">Call the pub</a><a class="btn btn-dk" href="https://www.google.com/maps/search/?api=1&amp;query=The%20Holly%20Bush%2C%20132%20High%20Street%2C%20Belbroughton%20DY9%209TQ" rel="noopener">Get directions</a></div>
  </div>
 </div></section>
 </main>
@@ -191,5 +270,29 @@ footer{background:var(--green);color:var(--cream);padding:44px 0 120px;font-size
  <div class="foot"><span>The Holly Bush &middot; 132 High Street, Belbroughton DY9 9TQ</span><span>Tel 01562 730 296</span></div>
 </div></footer>
 <nav class="mbar" aria-label="Quick contact"><a class="btn btn-brass" href="tel:01562730296">Call the pub</a><a class="btn btn-line" href="#menu">Menu</a></nav>
+<script>(()=>{const d=document,R=matchMedia('(prefers-reduced-motion: reduce)').matches;d.documentElement.classList.add('js');
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'}):null;
+d.querySelectorAll('[data-r]').forEach((el,i)=>{el.style.setProperty('--rd',(el.dataset.r||0)+'ms');(R||!io)?el.classList.add('in'):io.observe(el)});
+window.__open=function(tz,H){/* H: 0=Sun..6=Sat -> [[startMin,endMin]] ; end may exceed 1440 */
+ const p=new Intl.DateTimeFormat('en-GB',{timeZone:tz,weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());
+ const g=t=>p.find(x=>x.type==t).value,W=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],wd=W.indexOf(g('weekday')),t=(+g('hour'))*60+(+g('minute'));
+ const prev=(wd+6)%7;for(const [s,e] of (H[prev]||[]))if(e>1440&&t<e-1440)return{open:true,day:wd,t};
+ for(const [s,e] of (H[wd]||[]))if(t>=s&&t<e)return{open:true,day:wd,until:e,t};return{open:false,day:wd,t}};
+})();
+</script>
+<script>
+(()=>{const d=document;
+const tabs=[...d.querySelectorAll('[role=tab]')];tabs.forEach(t=>t.addEventListener('click',()=>tabs.forEach(x=>{x.setAttribute('aria-selected',x===t);d.getElementById(x.getAttribute('aria-controls')).classList.toggle('on',x===t)})));
+const H={0:[[720,1350]],1:[[720,1380]],2:[[720,1380]],3:[[720,1380]],4:[[720,1380]],5:[[720,1440]],6:[[720,1440]]};
+const F={0:[[720,1260]],1:[[720,1260]],2:[[720,1260]],3:[[720,1260]],4:[[720,1260]],5:[[720,1260]],6:[[720,1260]]};
+const s=__open('Europe/London',H),f=__open('Europe/London',F);
+const fm=m=>m>=1440?'midnight':String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
+d.getElementById('pubst').textContent=s.open?'Open till '+fm(s.until):(s.t<720?'Opens at 12:00':'Closed, opens 12:00');
+if(s.open)d.getElementById('lp').classList.add('on');
+d.getElementById('kit').textContent=f.open?'Serving till 21:00':(f.t<720?'Food from 12:00':'Food again from 12:00');
+if(f.open)d.getElementById('lp2').classList.add('on');
+const li=d.querySelector(`#hrs li[data-d="${s.day}"]`);li&&li.classList.add('today');
+})();
+</script>
 </body>
 </html>

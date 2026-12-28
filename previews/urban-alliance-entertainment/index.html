@@ -2,130 +2,198 @@
 <html lang="en-US">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Urban Alliance Entertainment LLC | Urban music label, Phoenix AZ</title>
-<meta name="description" content="Urban Alliance Entertainment LLC, Phoenix, Arizona. Artists, Latinos Mundial Records, bookings, collaborations and video production. Email urbanallianceent@gmail.com or call 602-539-0332.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Urban Alliance Entertainment LLC | Urban music, Phoenix AZ</title>
+<meta name="description" content="Urban Alliance Entertainment LLC, Phoenix, Arizona. Artists Rey Jama, DJ Trans, Dario Brooklyn, Drippy KG and Mortal Being, Latinos Mundial Records, bookings, collaborations and video production.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#07070b">
+<meta name="theme-color" content="#06060a">
 <link rel="stylesheet" href="fonts.css">
 <style>
-:root{--bg:#07070b;--bg-2:#0f0f17;--card:#13131d;--line:#24243a;--txt:#f1f0f7;--mut:#9898ad;--neon:#b14bff;--neon-2:#28e0ff;--hot:#ff3d81;--d:'Big Shoulders Display',Impact,sans-serif;--s:'Space Grotesk',system-ui,sans-serif}
+:root{--bg:#06060a;--bg-2:#0d0d15;--card:#12121c;--line:#22223a;--txt:#f2f1f8;--mut:#9696ad;--v:#a855ff;--c:#22e3ff;--p:#ff3d8b;--d:'Big Shoulders Display',Impact,sans-serif;--s:'Space Grotesk',system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{background:var(--bg);color:var(--txt);font-family:var(--s);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1200px,92vw);margin:0 auto}
-header{position:sticky;top:0;z-index:20;background:rgba(7,7,11,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
-.logo{font-family:var(--d);font-weight:900;font-size:26px;letter-spacing:.04em;text-transform:uppercase}
-.logo span{background:linear-gradient(90deg,var(--neon),var(--neon-2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.nav ul{display:flex;gap:28px;list-style:none;font-size:14px;text-transform:uppercase;letter-spacing:.14em;color:var(--mut)}
+body{background:var(--bg);color:var(--txt);font-family:var(--s);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{width:min(1260px,92vw);margin:0 auto}
+.js [data-r]{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.7,.2,1) var(--rd,0ms),transform .8s cubic-bezier(.2,.7,.2,1) var(--rd,0ms)}
+.js [data-r].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.noise{position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+header{position:fixed;top:0;left:0;right:0;z-index:40;transition:background .3s;border-bottom:1px solid transparent}
+header.s{background:rgba(6,6,10,.8);backdrop-filter:blur(12px);border-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{font-family:var(--d);font-weight:900;font-size:27px;letter-spacing:.05em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.logo i{font-style:normal;background:linear-gradient(90deg,var(--v),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo svg{width:26px;height:26px}
+.nav ul{display:flex;gap:30px;list-style:none;font-size:13.5px;text-transform:uppercase;letter-spacing:.16em;color:var(--mut)}
 .nav ul a:hover{color:var(--txt)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 26px;border-radius:999px;font-weight:600;font-size:15px;letter-spacing:.04em;transition:.2s}
-.btn-neon{background:linear-gradient(90deg,var(--neon),var(--hot));color:#fff;box-shadow:0 0 30px -6px rgba(177,75,255,.8)}.btn-neon:hover{filter:brightness(1.15)}
-.btn-line{border:1px solid var(--line);color:var(--txt)}.btn-line:hover{border-color:var(--neon-2);color:var(--neon-2)}
-.hero{position:relative;overflow:hidden;padding:110px 0 100px;background:radial-gradient(50% 60% at 80% 20%,rgba(177,75,255,.35),transparent 70%),radial-gradient(40% 50% at 10% 90%,rgba(40,224,255,.18),transparent 70%)}
-.eq{position:absolute;inset:auto 0 0 0;height:160px;display:flex;align-items:flex-end;gap:6px;padding:0 4vw;opacity:.35;pointer-events:none}
-.eq i{flex:1;background:linear-gradient(180deg,var(--neon),transparent);border-radius:4px 4px 0 0}
-.kick{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--neon-2);font-weight:600}
-h1{font-family:var(--d);font-weight:900;text-transform:uppercase;font-size:clamp(70px,13vw,190px);line-height:.84;letter-spacing:.01em;margin:16px 0 24px}
-h1 span{display:block;-webkit-text-stroke:2px var(--txt);color:transparent}
-.hero p{font-size:20px;color:#c9c8d8;max-width:540px;margin-bottom:34px}
-.ctas{display:flex;gap:12px;flex-wrap:wrap;position:relative}
-section{padding:90px 0}
-.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:36px}
-h2{font-family:var(--d);font-weight:900;text-transform:uppercase;font-size:clamp(46px,6vw,84px);line-height:.9}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 28px;border-radius:999px;font-weight:600;font-size:15px;letter-spacing:.03em;transition:.25s var(--ease)}
+.btn-neon{background:linear-gradient(90deg,var(--v),var(--p));color:#fff;box-shadow:0 0 34px -8px rgba(168,85,255,.9)}.btn-neon:hover{filter:brightness(1.15);transform:translateY(-2px)}
+.btn-line{border:1px solid var(--line);background:rgba(255,255,255,.02)}.btn-line:hover{border-color:var(--c);color:var(--c)}
+/* hero */
+.hero{min-height:100svh;position:relative;overflow:hidden;display:flex;align-items:center;padding:120px 0 80px}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(45% 55% at 75% 45%,rgba(168,85,255,.38),transparent 70%),radial-gradient(35% 45% at 10% 85%,rgba(34,227,255,.16),transparent 70%),radial-gradient(30% 40% at 95% 95%,rgba(255,61,139,.2),transparent 70%)}
+.hgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center;position:relative}
+.kick{font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:var(--c);font-weight:600;display:flex;gap:12px;align-items:center}
+.kick::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--p);box-shadow:0 0 12px var(--p);animation:rec 1.4s ease-in-out infinite}
+@keyframes rec{50%{opacity:.3}}
+h1{font-family:var(--d);font-weight:900;text-transform:uppercase;font-size:clamp(76px,12.5vw,200px);line-height:.82;letter-spacing:.005em;margin:20px 0 26px}
+h1 .o{display:block;-webkit-text-stroke:2px var(--txt);color:transparent}
+h1 .g{display:block;background:linear-gradient(90deg,var(--v),var(--p) 55%,var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:20px;color:#c9c8d8;max-width:520px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.vinyl{position:relative;justify-self:center;width:min(480px,90vw);aspect-ratio:1}
+.disc{position:absolute;inset:0;border-radius:50%;background:repeating-radial-gradient(circle,#0b0b10 0 2px,#16161e 2px 4px);box-shadow:0 0 0 1px #24243a,0 40px 100px -30px rgba(168,85,255,.6),inset 0 0 60px rgba(0,0,0,.8);animation:spin 6s linear infinite}
+.disc::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 30deg,rgba(255,255,255,.12) 45deg,transparent 60deg 210deg,rgba(255,255,255,.08) 225deg,transparent 240deg)}
+.label{position:absolute;inset:33%;border-radius:50%;background:conic-gradient(from 90deg,var(--v),var(--p),var(--c),var(--v));display:grid;place-items:center;text-align:center;font-family:var(--d);font-weight:900;text-transform:uppercase;font-size:clamp(14px,2vw,22px);line-height:.95;color:#fff;letter-spacing:.06em}
+.label::after{content:"";position:absolute;width:12px;height:12px;border-radius:50%;background:var(--bg);box-shadow:0 0 0 2px rgba(255,255,255,.4)}
+.label span{transform:translateY(-26%)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.arm{position:absolute;right:-6%;top:2%;width:38%;height:62%;transform-origin:85% 8%;transform:rotate(18deg);animation:arm 4s ease-in-out infinite alternate}
+@keyframes arm{to{transform:rotate(22deg)}}
+.chip{position:absolute;background:rgba(18,18,28,.85);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px;padding:12px 16px;font-size:13px}
+.chip b{display:block;font-family:var(--d);font-size:22px;text-transform:uppercase;letter-spacing:.04em}
+.chip.a{left:-8%;bottom:14%}
+.chip .eq{display:flex;gap:3px;align-items:flex-end;height:18px;margin-top:6px}
+.chip .eq i{width:4px;background:var(--c);border-radius:2px;animation:eq 1s ease-in-out infinite}
+.chip .eq i:nth-child(2){animation-delay:-.3s;background:var(--v)}.chip .eq i:nth-child(3){animation-delay:-.6s;background:var(--p)}.chip .eq i:nth-child(4){animation-delay:-.15s}.chip .eq i:nth-child(5){animation-delay:-.45s;background:var(--v)}
+@keyframes eq{0%,100%{height:20%}50%{height:100%}}
+/* marquee */
+.mq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;background:var(--bg-2)}
+.mq div{display:flex;gap:44px;width:max-content;padding:22px 0;animation:mq 34s linear infinite;font-family:var(--d);font-weight:900;font-size:clamp(30px,3.4vw,50px);text-transform:uppercase;letter-spacing:.03em;white-space:nowrap}
+.mq span:nth-child(even){-webkit-text-stroke:1px #5a5a78;color:transparent}
+.mq span::after{content:"\25CF";color:var(--p);font-size:.4em;margin-left:44px;vertical-align:middle;-webkit-text-stroke:0}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:120px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+h2{font-family:var(--d);font-weight:900;text-transform:uppercase;font-size:clamp(56px,8vw,128px);line-height:.85}
+h2 .g{background:linear-gradient(90deg,var(--v),var(--p));-webkit-background-clip:text;background-clip:text;color:transparent}
 .sh p{color:var(--mut);max-width:400px}
-.artists{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
-.ar{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:14px;transition:.2s}
-.ar:hover{border-color:var(--neon);transform:translateY(-3px)}
-.ar .av{aspect-ratio:1;border-radius:14px;display:grid;place-items:center;font-family:var(--d);font-weight:900;font-size:56px;color:#fff}
-.ar h3{font-family:var(--d);font-weight:700;font-size:28px;text-transform:uppercase;line-height:1}
-.ar .g{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.12em}
-.ar a{margin-top:auto;font-size:14px;font-weight:600;color:var(--neon-2);display:flex;align-items:center;gap:8px}
-.lm{background:linear-gradient(135deg,#1a0b26,#0b1a26);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.lm-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
-.lm .tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
-.lm .tags span{border:1px solid var(--line);border-radius:99px;padding:8px 16px;font-size:14px;background:rgba(0,0,0,.25)}
-.lm p{color:#c9c8d8;font-size:18px;margin-top:16px}
-.lm .big{font-family:var(--d);font-weight:900;text-transform:uppercase;font-size:clamp(40px,5vw,70px);line-height:.9;color:var(--hot)}
-.serv{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.sv{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}
-.sv b{display:block;font-family:var(--d);font-size:34px;color:var(--neon);line-height:1}
-.sv h3{font-size:19px;margin:12px 0 6px}
-.sv p{color:var(--mut);font-size:15px}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:10px}
-.ci{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}
-.ci small{display:block;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--neon-2);margin-bottom:6px}
-.ci a,.ci span{font-size:22px;font-weight:600;word-break:break-word}
-.ci p{color:var(--mut);font-size:14.5px;margin-top:6px}
-footer{padding:40px 0 120px;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
-.concept{border:1px dashed #3a3a5a;border-radius:12px;padding:14px;text-align:center;margin-bottom:22px;color:var(--txt)}
+/* artists */
+.ar-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.ar{display:block;position:relative}
+.cover{aspect-ratio:1;border-radius:18px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:16px;isolation:isolate;transition:transform .4s var(--ease),box-shadow .4s}
+.cover::before{content:"";position:absolute;inset:0;background:var(--bgc);z-index:-2}
+.cover::after{content:"";position:absolute;inset:0;background:repeating-radial-gradient(circle at var(--x,70%) var(--y,30%),rgba(255,255,255,.08) 0 1px,transparent 1px 9px);z-index:-1}
+.cover .ini{position:absolute;right:12px;top:6px;font-family:var(--d);font-weight:900;font-size:clamp(60px,6vw,92px);line-height:1;color:rgba(255,255,255,.92);letter-spacing:-.02em;mix-blend-mode:overlay}
+.cover .play{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:#fff;display:grid;place-items:center;opacity:0;transform:scale(.7);transition:.3s var(--ease);box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.cover .play svg{width:22px;height:22px;margin-left:3px}
+.ar:hover .cover{transform:translateY(-6px) rotate(-1deg);box-shadow:0 30px 60px -30px var(--glow)}
+.ar:hover .play{opacity:1;transform:none}
+.ar h3{font-family:var(--d);font-weight:900;font-size:30px;text-transform:uppercase;line-height:1;margin-top:16px;letter-spacing:.02em}
+.ar span.g{font-size:12.5px;color:var(--mut);text-transform:uppercase;letter-spacing:.14em}
+.ar .sp{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:13.5px;color:var(--c);font-weight:600}
+.ar .sp svg{width:16px;height:16px}
+/* latinos */
+.lm{background:linear-gradient(130deg,#2a0718,#10061c 55%,#03141c);border-top:1px solid var(--line);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.lm::after{content:"LMR";position:absolute;right:-2vw;bottom:-6vw;font-family:var(--d);font-weight:900;font-size:30vw;line-height:1;color:rgba(255,61,139,.06);pointer-events:none}
+.lg{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;position:relative;z-index:1}
+.lm .kick{color:var(--p)}
+.lm h2{margin-top:16px}
+.lm p{color:#d3cfe0;font-size:19px;margin-top:20px;max-width:560px}
+.tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.tags span{border:1px solid rgba(255,61,139,.35);border-radius:99px;padding:9px 18px;font-size:14.5px;background:rgba(0,0,0,.3)}
+.lm p.big{color:var(--txt);max-width:none;margin:0;font-family:var(--d);font-weight:900;text-transform:uppercase;font-size:clamp(54px,6.4vw,96px);line-height:.88;text-align:right}
+.big span{display:block;color:var(--p)}
+.big span.o{-webkit-text-stroke:1.5px var(--txt);color:transparent}
+/* work + builder */
+.wg{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.op{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;transition:.25s var(--ease);position:relative}
+.op:hover{border-color:#3a3a5e}
+.op[aria-pressed=true]{border-color:var(--v);box-shadow:0 0 0 1px var(--v),0 20px 50px -30px var(--v)}
+.op b{display:block;font-family:var(--d);font-size:34px;color:var(--v);line-height:1}
+.op h3{font-size:19px;margin:12px 0 6px}
+.op p{color:var(--mut);font-size:14.5px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:34px;position:sticky;top:100px}
+.panel small{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--c)}
+.panel h3{font-family:var(--d);font-weight:900;font-size:46px;text-transform:uppercase;line-height:.95;margin:10px 0 14px}
+.panel p{color:var(--mut)}
+.panel .ctas{margin-top:26px}
+.ci{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px;padding-top:24px;border-top:1px solid var(--line)}
+.ci small{color:var(--mut)}
+.ci a,.ci span{display:block;font-weight:600;font-size:16px;word-break:break-word;margin-top:4px}
+footer{padding:44px 0 130px;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
+.concept{border:1px dashed #3a3a5a;border-radius:14px;padding:15px;text-align:center;margin-bottom:22px;color:var(--txt)}
 .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .mbar{display:none}
-@media(max-width:1000px){.artists{grid-template-columns:repeat(3,1fr)}.serv{grid-template-columns:1fr 1fr}}
-@media(max-width:900px){
- header .nav>.btn{display:none}
- .nav ul{display:none}.nav .btn{padding:11px 16px}
- .lm-grid,.contact-grid{grid-template-columns:1fr}
- .hero{padding:70px 0 90px}section{padding:70px 0}
- .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;bottom:0;left:0;right:0;z-index:30;padding:12px 4vw calc(12px + env(safe-area-inset-bottom));background:rgba(7,7,11,.95);border-top:1px solid var(--line)}
+@media(max-width:1040px){.ar-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:960px){
+ .nav ul,header .nav>.btn{display:none}
+ .hero{min-height:auto;padding:110px 0 70px}
+ .hgrid,.lg,.wg{grid-template-columns:1fr;gap:40px}
+ .vinyl{width:min(340px,80vw)}.chip.a{left:0}
+ .big{text-align:left}
+ .panel{position:static}
+ section{padding:84px 0}
+ .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;bottom:0;left:0;right:0;z-index:50;padding:12px 4vw calc(12px + env(safe-area-inset-bottom));background:rgba(6,6,10,.95);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
 }
-@media(max-width:600px){.artists{grid-template-columns:1fr 1fr}.serv{grid-template-columns:1fr}.ar .av{font-size:44px}.ar h3{font-size:22px}}
+@media(max-width:600px){.ar-grid{grid-template-columns:1fr 1fr}.ar h3{font-size:24px}.opts{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header><div class="wrap nav">
- <a class="logo" href="#top">Urban <span>Alliance</span></a>
- <nav aria-label="Main"><ul><li><a href="#artists">Artists</a></li><li><a href="#latinos-mundial">Latinos Mundial</a></li><li><a href="#work">Work with us</a></li><li><a href="#contact">Contact</a></li></ul></nav>
- <a class="btn btn-neon" href="mailto:urbanallianceent@gmail.com?subject=Booking%20enquiry">Book / Enquire</a>
+<div class="noise" aria-hidden="true"></div>
+<header id="hd"><div class="wrap nav">
+ <a class="logo" href="#top"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="none" stroke="#a855ff" stroke-width="1.6"/><circle cx="13" cy="13" r="5" fill="#ff3d8b"/><circle cx="13" cy="13" r="1.5" fill="#06060a"/></svg>Urban <i>Alliance</i></a>
+ <nav aria-label="Main"><ul><li><a href="#artists">Artists</a></li><li><a href="#latinos-mundial">Latinos Mundial</a></li><li><a href="#work">Work with us</a></li></ul></nav>
+ <a class="btn btn-neon" href="#work">Book / Enquire</a>
 </div></header>
-<main>
-<section class="hero" id="top">
- <div class="eq" aria-hidden="true"><i style="height:30%"></i><i style="height:62%"></i><i style="height:44%"></i><i style="height:80%"></i><i style="height:52%"></i><i style="height:94%"></i><i style="height:38%"></i><i style="height:70%"></i><i style="height:48%"></i><i style="height:86%"></i><i style="height:34%"></i><i style="height:60%"></i><i style="height:76%"></i><i style="height:42%"></i><i style="height:90%"></i><i style="height:56%"></i><i style="height:28%"></i><i style="height:66%"></i><i style="height:50%"></i><i style="height:82%"></i></div>
- <div class="wrap">
-  <p class="kick">Urban Alliance Entertainment LLC &middot; Phoenix, Arizona</p>
-  <h1>The pulse <span>of urban</span> music</h1>
-  <p>Discover our artists, beats and vision. Serving artists globally from our Arizona headquarters.</p>
-  <div class="ctas"><a class="btn btn-neon" href="#artists">Meet the artists</a><a class="btn btn-line" href="mailto:urbanallianceent@gmail.com?subject=Booking%20enquiry">Bookings &amp; collabs</a></div>
+<main id="top">
+<section class="hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kick">Urban Alliance Entertainment LLC &middot; Phoenix, AZ</p>
+   <h1>The pulse<span class="o">of urban</span><span class="g">music.</span></h1>
+   <p>Discover our artists, beats and vision. Serving artists globally from our Arizona headquarters.</p>
+   <div class="ctas"><a class="btn btn-neon" href="#artists">Meet the artists</a><a class="btn btn-line" href="#work">Bookings &amp; collabs</a></div>
+  </div>
+  <div class="vinyl" aria-hidden="true">
+   <div class="disc"><div class="label"><span>Urban<br>Alliance<br>Ent.</span></div></div>
+   <svg class="arm" viewBox="0 0 120 220"><circle cx="100" cy="16" r="14" fill="#1d1d2b" stroke="#3a3a5a" stroke-width="2"/><circle cx="100" cy="16" r="5" fill="#a855ff"/><path d="M100 16 L92 150 L60 196" stroke="#c9c8d8" stroke-width="5" fill="none" stroke-linecap="round"/><rect x="44" y="188" width="30" height="18" rx="4" transform="rotate(-35 59 197)" fill="#e6e5ef"/></svg>
+   <div class="chip a"><span style="color:var(--mut)">Now featuring</span><b>5 artists</b><span class="eq"><i></i><i></i><i></i><i></i><i></i></span></div>
+  </div>
  </div>
 </section>
 
+<div class="mq" aria-hidden="true"><div><span>Rey Jama</span><span>DJ Trans</span><span>Dario Brooklyn</span><span>Drippy KG</span><span>Mortal Being</span><span>Latinos Mundial</span><span>Rey Jama</span><span>DJ Trans</span><span>Dario Brooklyn</span><span>Drippy KG</span><span>Mortal Being</span><span>Latinos Mundial</span></div></div>
+
 <section id="artists"><div class="wrap">
- <div class="sh"><h2>Featured artists</h2><p>Discover the talent that defines our sound. Tap through to listen on Spotify.</p></div>
- <div class="artists">
-  <article class="ar"><div class="av" style="background:linear-gradient(135deg,#b14bff,#ff3d81)" aria-hidden="true">RJ</div><div><h3>Rey Jama</h3><span class="g">Urban</span></div><a href="https://open.spotify.com/artist/7F5tXHGKGtH5ME1poPzwy4" rel="noopener">Listen on Spotify &rarr;</a></article>
-  <article class="ar"><div class="av" style="background:linear-gradient(135deg,#28e0ff,#4b5bff)" aria-hidden="true">DT</div><div><h3>DJ Trans</h3><span class="g">Electronic / Hip hop</span></div><a href="https://open.spotify.com/artist/4NTn9vwZFDL7oniG9hz7pq" rel="noopener">Listen on Spotify &rarr;</a></article>
-  <article class="ar"><div class="av" style="background:linear-gradient(135deg,#ff3d81,#ff9a3d)" aria-hidden="true">DB</div><div><h3>Dario Brooklyn</h3><span class="g">Urban</span></div><a href="https://open.spotify.com/artist/6gcNzZqQVAEGWSZjlDKZb4" rel="noopener">Listen on Spotify &rarr;</a></article>
-  <article class="ar"><div class="av" style="background:linear-gradient(135deg,#7a3dff,#28e0ff)" aria-hidden="true">KG</div><div><h3>Drippy KG</h3><span class="g">Urban</span></div><a href="https://open.spotify.com/artist/41ZyLVQztTuVxu1Q22rJy0" rel="noopener">Listen on Spotify &rarr;</a></article>
-  <article class="ar"><div class="av" style="background:linear-gradient(135deg,#1d1d2e,#b14bff)" aria-hidden="true">MB</div><div><h3>Mortal Being</h3><span class="g">Urban</span></div><a href="https://open.spotify.com/artist/6L0DFu6ZgB1cF6z83mrm7u" rel="noopener">Listen on Spotify &rarr;</a></article>
+ <div class="sh"><h2 data-r>Featured<br><span class="g">artists</span></h2><p data-r="100">The talent that defines our sound. Tap a cover to listen on Spotify.</p></div>
+ <div class="ar-grid">
+  <a class="ar" data-r href="https://open.spotify.com/artist/7F5tXHGKGtH5ME1poPzwy4" rel="noopener" style="--bgc:linear-gradient(140deg,#a855ff,#ff3d8b);--glow:#a855ff"><div class="cover"><span class="ini">RJ</span><span class="play"><svg viewBox="0 0 24 24" fill="#06060a"><path d="M6 4l14 8-14 8Z"/></svg></span></div><h3>Rey Jama</h3><span class="g">Urban</span><span class="sp"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10" opacity=".2"/><path d="M7 9.5c3.5-1 7.5-.6 10.5 1M7.5 12.5c3-.8 6-.4 8.5.9M8 15.3c2.3-.5 4.5-.3 6.5.7" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>Listen on Spotify</span></a>
+  <a class="ar" data-r="60" href="https://open.spotify.com/artist/4NTn9vwZFDL7oniG9hz7pq" rel="noopener" style="--bgc:linear-gradient(140deg,#22e3ff,#3b3bff);--glow:#22e3ff;--x:20%;--y:80%"><div class="cover"><span class="ini">DT</span><span class="play"><svg viewBox="0 0 24 24" fill="#06060a"><path d="M6 4l14 8-14 8Z"/></svg></span></div><h3>DJ Trans</h3><span class="g">Electronic / Hip hop</span><span class="sp"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10" opacity=".2"/><path d="M7 9.5c3.5-1 7.5-.6 10.5 1M7.5 12.5c3-.8 6-.4 8.5.9M8 15.3c2.3-.5 4.5-.3 6.5.7" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>Listen on Spotify</span></a>
+  <a class="ar" data-r="120" href="https://open.spotify.com/artist/6gcNzZqQVAEGWSZjlDKZb4" rel="noopener" style="--bgc:linear-gradient(140deg,#ff3d8b,#ff9a3d);--glow:#ff3d8b;--x:50%;--y:50%"><div class="cover"><span class="ini">DB</span><span class="play"><svg viewBox="0 0 24 24" fill="#06060a"><path d="M6 4l14 8-14 8Z"/></svg></span></div><h3>Dario Brooklyn</h3><span class="g">Urban</span><span class="sp"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10" opacity=".2"/><path d="M7 9.5c3.5-1 7.5-.6 10.5 1M7.5 12.5c3-.8 6-.4 8.5.9M8 15.3c2.3-.5 4.5-.3 6.5.7" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>Listen on Spotify</span></a>
+  <a class="ar" data-r="180" href="https://open.spotify.com/artist/41ZyLVQztTuVxu1Q22rJy0" rel="noopener" style="--bgc:linear-gradient(140deg,#6d3dff,#22e3ff);--glow:#6d3dff;--x:85%;--y:85%"><div class="cover"><span class="ini">KG</span><span class="play"><svg viewBox="0 0 24 24" fill="#06060a"><path d="M6 4l14 8-14 8Z"/></svg></span></div><h3>Drippy KG</h3><span class="g">Urban</span><span class="sp"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10" opacity=".2"/><path d="M7 9.5c3.5-1 7.5-.6 10.5 1M7.5 12.5c3-.8 6-.4 8.5.9M8 15.3c2.3-.5 4.5-.3 6.5.7" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>Listen on Spotify</span></a>
+  <a class="ar" data-r="240" href="https://open.spotify.com/artist/6L0DFu6ZgB1cF6z83mrm7u" rel="noopener" style="--bgc:linear-gradient(140deg,#1a1a2a,#a855ff);--glow:#a855ff;--x:30%;--y:20%"><div class="cover"><span class="ini">MB</span><span class="play"><svg viewBox="0 0 24 24" fill="#06060a"><path d="M6 4l14 8-14 8Z"/></svg></span></div><h3>Mortal Being</h3><span class="g">Urban</span><span class="sp"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10" opacity=".2"/><path d="M7 9.5c3.5-1 7.5-.6 10.5 1M7.5 12.5c3-.8 6-.4 8.5.9M8 15.3c2.3-.5 4.5-.3 6.5.7" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>Listen on Spotify</span></a>
  </div>
 </div></section>
 
-<section class="lm" id="latinos-mundial"><div class="wrap lm-grid">
+<section class="lm" id="latinos-mundial"><div class="wrap lg">
  <div>
-  <p class="kick">Our Latin division</p>
-  <h2 style="margin-top:12px">Latinos Mundial Records</h2>
-  <p>From the heart of Puerto Rico to the world. Latin urban music including reggaeton, Latin trap and fusion, with full artist development, production and promotion.</p>
-  <div class="tags"><span>Reggaeton</span><span>Latin trap</span><span>Fusion</span><span>Artist development</span><span>Production</span><span>Promotion</span></div>
+  <p class="kick" data-r>Our Latin division</p>
+  <h2 data-r="80">Latinos<br>Mundial <span class="g">Records</span></h2>
+  <p data-r="160">From the heart of Puerto Rico to the world. Latin urban music including reggaeton, Latin trap and fusion, with full artist development, production and promotion.</p>
+  <div class="tags" data-r="220"><span>Reggaeton</span><span>Latin trap</span><span>Fusion</span><span>Artist development</span><span>Production</span><span>Promotion</span></div>
  </div>
- <p class="big" aria-hidden="true">Puerto Rico<br>to the<br>world</p>
+ <p class="big" aria-hidden="true" data-r="120">Puerto Rico<span>to the</span><span class="o">world</span></p>
 </div></section>
 
 <section id="work"><div class="wrap">
- <div class="sh"><h2>Work with us</h2><p>Bookings, collaborations, partnerships and video production.</p></div>
- <div class="serv">
-  <div class="sv"><b>01</b><h3>Booking &amp; shows</h3><p>Book an artist for your event. Send your event details, dates and location.</p></div>
-  <div class="sv"><b>02</b><h3>Collaboration</h3><p>Features, productions and partnerships. Tell us about your proposal.</p></div>
-  <div class="sv"><b>03</b><h3>Video production</h3><p>Talk to us about music videos and visuals.</p></div>
-  <div class="sv"><b>04</b><h3>Demo submissions</h3><p>New talent welcome. Send your demo with a short bio and allow 2 to 3 weeks for review.</p></div>
- </div>
-</div></section>
-
-<section id="contact" style="padding-top:0"><div class="wrap">
- <div class="sh"><h2>Get in touch</h2><p>Ready to work together? Reach out and let's create something.</p></div>
- <div class="contact-grid">
-  <div class="ci"><small>Email</small><a href="mailto:urbanallianceent@gmail.com">urbanallianceent@gmail.com</a><p>We aim to reply within 24 hours.</p></div>
-  <div class="ci"><small>Phone</small><a href="tel:+16025390332">602-539-0332</a><p>Mon to Fri, 9am to 6pm PST</p></div>
+ <div class="sh"><h2 data-r>Work<br><span class="g">with us</span></h2><p data-r="100">Ready to work together? Choose what you're reaching out about and your email arrives ready to go.</p></div>
+ <div class="wg">
+  <div class="opts" role="group" aria-label="Enquiry type" id="op">
+   <button class="op" aria-pressed="true" data-k="0"><b>01</b><h3>Booking &amp; shows</h3><p>Book an artist for your event.</p></button>
+   <button class="op" aria-pressed="false" data-k="1"><b>02</b><h3>Collaboration</h3><p>Features, productions and partnerships.</p></button>
+   <button class="op" aria-pressed="false" data-k="2"><b>03</b><h3>Video production</h3><p>Music videos and visuals.</p></button>
+   <button class="op" aria-pressed="false" data-k="3"><b>04</b><h3>Demo submission</h3><p>New talent welcome.</p></button>
+  </div>
+  <div class="panel" data-r>
+   <small id="pk">Booking &amp; shows</small>
+   <h3 id="pt">Book an artist</h3>
+   <p id="pd">Send your event details, dates and location.</p>
+   <div class="ctas"><a class="btn btn-neon" id="pm" href="mailto:urbanallianceent@gmail.com">Email us</a><a class="btn btn-line" href="tel:+16025390332">Call 602-539-0332</a></div>
+   <div class="ci"><div><small>Email</small><a href="mailto:urbanallianceent@gmail.com">urbanallianceent@gmail.com</a><small>Reply within 24 hours</small></div><div><small>Phone</small><a href="tel:+16025390332">602-539-0332</a><small>Mon&ndash;Fri, 9am&ndash;6pm PST</small></div></div>
+  </div>
  </div>
 </div></section>
 </main>
@@ -133,6 +201,28 @@ footer{padding:40px 0 120px;color:var(--mut);font-size:14px;border-top:1px solid
  <p class="concept">Concept preview prepared for Urban Alliance Entertainment LLC, not their official site yet.</p>
  <div class="foot"><span>Urban Alliance Entertainment LLC &middot; Phoenix, Arizona</span><span>602-539-0332</span></div>
 </div></footer>
-<nav class="mbar" aria-label="Quick contact"><a class="btn btn-neon" href="mailto:urbanallianceent@gmail.com?subject=Booking%20enquiry">Email</a><a class="btn btn-line" href="tel:+16025390332">Call</a></nav>
+<nav class="mbar" aria-label="Quick contact"><a class="btn btn-neon" href="#work">Enquire</a><a class="btn btn-line" href="tel:+16025390332">Call</a></nav>
+<script>(()=>{const d=document,R=matchMedia('(prefers-reduced-motion: reduce)').matches;d.documentElement.classList.add('js');
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'}):null;
+d.querySelectorAll('[data-r]').forEach((el,i)=>{el.style.setProperty('--rd',(el.dataset.r||0)+'ms');(R||!io)?el.classList.add('in'):io.observe(el)});
+window.__open=function(tz,H){/* H: 0=Sun..6=Sat -> [[startMin,endMin]] ; end may exceed 1440 */
+ const p=new Intl.DateTimeFormat('en-GB',{timeZone:tz,weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());
+ const g=t=>p.find(x=>x.type==t).value,W=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],wd=W.indexOf(g('weekday')),t=(+g('hour'))*60+(+g('minute'));
+ const prev=(wd+6)%7;for(const [s,e] of (H[prev]||[]))if(e>1440&&t<e-1440)return{open:true,day:wd,t};
+ for(const [s,e] of (H[wd]||[]))if(t>=s&&t<e)return{open:true,day:wd,until:e,t};return{open:false,day:wd,t}};
+})();
+</script>
+<script>
+(()=>{const d=document,hd=d.getElementById('hd');addEventListener('scroll',()=>hd.classList.toggle('s',scrollY>30),{passive:true});
+const K=[['Booking & shows','Book an artist','Send your event details, dates and location.','Booking enquiry','Event:\nDate(s):\nLocation:\nArtist:\n'],
+['Collaboration','Let\u2019s collaborate','Features, productions and partnerships. Tell us about your proposal.','Collaboration proposal','About you:\nProposal:\n'],
+['Video production','Make the visuals','Talk to us about music videos and visuals.','Video production enquiry','Project:\nTimeline:\n'],
+['Demo submission','Send your demo','Send your demo along with a brief bio. Please allow 2 to 3 weeks for review.','Demo submission','Artist name:\nShort bio:\nLink to demo:\n']];
+const op=d.getElementById('op');
+function set(k){const t=K[k];d.getElementById('pk').textContent=t[0];d.getElementById('pt').textContent=t[1];d.getElementById('pd').textContent=t[2];
+ d.getElementById('pm').href='mailto:urbanallianceent@gmail.com?subject='+encodeURIComponent(t[3])+'&body='+encodeURIComponent('Hi Urban Alliance,\n\n'+t[4]+'\nThanks')}
+op.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;op.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));set(+b.dataset.k)});set(0);
+})();
+</script>
 </body>
 </html>
